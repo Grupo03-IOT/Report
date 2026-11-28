@@ -81,6 +81,7 @@
 | 0.47 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Secciones 6.1.2, 6.1.3, 6.1.4, 6.2.1.3, 6.2.2.3, 6.2.2.6 y 6.2.2.9: repositorios, despliegue vigente, URL del tablero del Sprint 1, Sprint Backlog 2 con sus estados, evidencia de ejecución del Sprint 2 y conteo de commits. |
 | 0.48 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Sección 6.2.3 (Sprint 3): planning, líderes y colaboradores, Sprint Backlog 3, evidencias de desarrollo, pruebas, ejecución, servicios y despliegue, y analíticos de colaboración. |
 | 0.49 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Secciones 6.3.3 y 6.4, Student Outcome, Conclusiones, Recomendaciones, Bibliografía, Anexos, Registro de Versiones, Project Report Collaboration Insights y tabla de contenidos de TB2. |
+| 0.50 | 28/11/2026 | Huarcaya Matias, Gilbert Alonso | Sección 6.2.3 (Sprint 3): fecha, asistentes y retrospectiva del Sprint Planning 3, Sprint Backlog 3 con todas sus tareas estimadas y asignadas, commits, pruebas y campos de servicio integrados en develop, despliegue vigente y conteo de commits; figuras de las pruebas de AV2 y de la evaluación heurística. |
 | AV1 | 18/09/2026 | Huarcaya Matias, Gilbert Alonso | Versión consolidada para la primera entrega, con los Capítulos I a IV. |
 | TB2 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Versión final del informe, con los Capítulos I a VI, Conclusiones, Bibliografía y Anexos. |
 
@@ -6009,7 +6010,13 @@ Las pruebas del Sprint 2 acompañan a cada rebanada vertical del RESTful API y s
 | Integración | CredentialsControllerTest | Listado sin la clave, revocación, credencial inexistente y revocación por un miembro | TS7 | 4 |
 | Integración | UsersControllerTest | Listado de cuentas para el administrador y rechazo para un miembro | US10 | 2 |
 
+<p align="center"><em>Figura 115.</em> Ejecución de las pruebas en Visual Studio Code.</p>
+
 <p align="center"><img src="assets/testing/av3-cloud-api-test-report.png" alt="Testing report in visual studio" width="900"></p>
+
+<p align="center"><em>Figura 116.</em> Ejecución del workflow de integración continua en GitHub Actions.</p>
+
+<p align="center"><img src="assets/testing/av2-ci-workflow-runs.png" alt="Ejecuciones del workflow de CI y del despliegue en GitHub Actions" width="900"></p>
 
 Los commits que incorporaron estas pruebas son los siguientes:
 
@@ -6033,31 +6040,31 @@ La evidencia de ejecución del Sprint 2 muestra que una lectura recorre la caden
 
 El firmware se ejecutó en el simulador Wokwi con el mismo código y los mismos pines del montaje físico, acompañado de dispositivos de prueba que publican con el mismo contrato de lotes. En la figura siguiente el simulador ya conectó a la red y al broker, superó la autoprueba de la red neuronal frente a Keras y quedó suscrito al tópico de comandos de su sala.
 
-<p align="center"><em>Figura 115.</em> Firmware del dispositivo en ejecución: autoprueba del modelo, conexión a la red y suscripción al broker MQTT.</p>
+<p align="center"><em>Figura 117.</em> Firmware del dispositivo en ejecución: autoprueba del modelo, conexión a la red y suscripción al broker MQTT.</p>
 
 <p align="center"><img src="assets/execution/sprint2-1.jpg" alt="Simulación del firmware con la salida serie de la autoprueba y la conexión MQTT" width="800"></p>
 
 La Web Application del administrador muestra las salas con su estado de confort, su última lectura y su ocupación. Cada sala toma su estado de las lecturas que llegaron por la cadena, y las que no tienen una lectura reciente se marcan como tales.
 
-<p align="center"><em>Figura 116.</em> Resumen del local en la Web Application con tres salas alimentadas por el dispositivo y por dispositivos de prueba.</p>
+<p align="center"><em>Figura 118.</em> Resumen del local en la Web Application con tres salas alimentadas por el dispositivo y por dispositivos de prueba.</p>
 
 <p align="center"><img src="assets/execution/sprint2-2.jpg" alt="Resumen del local con tres salas en la Web Application" width="900"></p>
 
 La pantalla de dispositivos lista cada dispositivo con su sala, su estado de conexión, su última conexión, la versión de firmware y los lotes perdidos. El estado conectado se calcula con el último mensaje retenido de cada dispositivo, que el broker actualiza solo cuando el dispositivo se cae.
 
-<p align="center"><em>Figura 117.</em> Dispositivos del local con su estado de conexión, firmware y lotes perdidos.</p>
+<p align="center"><em>Figura 119.</em> Dispositivos del local con su estado de conexión, firmware y lotes perdidos.</p>
 
 <p align="center"><img src="assets/execution/sprint2-3.jpg" alt="Pantalla de dispositivos de la Web Application" width="900"></p>
 
 El análisis de una sala combina el ruido, la temperatura y la presencia del periodo elegido con la temperatura exterior, y marca cuándo los datos son suficientes para que una correlación sea confiable.
 
-<p align="center"><em>Figura 118.</em> Análisis de una sala por periodo en la Web Application, con correlación y comparación de salas.</p>
+<p align="center"><em>Figura 120.</em> Análisis de una sala por periodo en la Web Application, con correlación y comparación de salas.</p>
 
 <p align="center"><img src="assets/execution/sprint2-4.jpg" alt="Pantalla de análisis de una sala con la correlación y la comparación de salas" width="800"></p>
 
 La Mobile Application del miembro lista las salas con el semáforo de confort y sus filtros, y muestra el ruido, la temperatura y la presencia de cada una con los mismos datos que la Web Application.
 
-<p align="center"><em>Figura 119.</em> Lista de salas en la Mobile Application del miembro.</p>
+<p align="center"><em>Figura 121.</em> Lista de salas en la Mobile Application del miembro.</p>
 
 <p align="center"><img src="assets/execution/sprint2-5.jpg" alt="Lista de salas con filtros en la Mobile Application" width="260"></p>
 
@@ -6121,51 +6128,51 @@ El parámetro `period` acepta un mes (`2026-10`), una semana ISO (`2026-W42`) o 
 
 Las figuras siguientes muestran las respuestas del servicio desplegado, obtenidas desde la documentación publicada con el usuario administrador. En la comparación de salas, cada sala se mide contra el umbral de su propio tipo: la cabina telefónica registra el ruido más alto, pero no ocupa el primer lugar porque su umbral es más estricto.
 
-<p align="center"><em>Figura 120.</em> Inicio de sesión del administrador en el servicio desplegado.</p>
+<p align="center"><em>Figura 122.</em> Inicio de sesión del administrador en el servicio desplegado.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-login.png" alt="Respuesta 200 de POST /api/v1/auth/login con el token difuminado" width="700"></p>
 
-<p align="center"><em>Figura 121.</em> Consulta de los locales registrados.</p>
+<p align="center"><em>Figura 123.</em> Consulta de los locales registrados.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-sites.png" alt="Respuesta 200 de GET /api/v1/sites con el local coworking-lima-centro" width="700"></p>
 
-<p align="center"><em>Figura 122.</em> Consulta de las salas con su última lectura.</p>
+<p align="center"><em>Figura 124.</em> Consulta de las salas con su última lectura.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-rooms.png" alt="Respuesta 200 de GET /api/v1/rooms con el tipo de sala y el resumen de la última lectura" width="700"></p>
 
-<p align="center"><em>Figura 123.</em> Consulta de los dispositivos de una sala.</p>
+<p align="center"><em>Figura 125.</em> Consulta de los dispositivos de una sala.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-devices.png" alt="Respuesta 200 de GET /api/v1/devices con la última conexión del dispositivo" width="700"></p>
 
-<p align="center"><em>Figura 124.</em> Consulta de los Edge y su latido.</p>
+<p align="center"><em>Figura 126.</em> Consulta de los Edge y su latido.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-edges.png" alt="Respuesta 200 de GET /api/v1/edges con el Edge en estado online" width="700"></p>
 
-<p align="center"><em>Figura 125.</em> Análisis de una sala en un periodo: cobertura y hallazgos.</p>
+<p align="center"><em>Figura 127.</em> Análisis de una sala en un periodo: cobertura y hallazgos.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-insights-1.png" alt="Primera parte de la respuesta de GET /api/v1/insights/rooms/{roomId} con la cobertura y los hallazgos" width="700"></p>
 
-<p align="center"><em>Figura 126.</em> Análisis de una sala en un periodo: medidas, episodios y distribución.</p>
+<p align="center"><em>Figura 128.</em> Análisis de una sala en un periodo: medidas, episodios y distribución.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-insights-2.png" alt="Segunda parte de la respuesta con las medidas, los episodios de ruido y la distribución" width="700"></p>
 
-<p align="center"><em>Figura 127.</em> Perfil horario de una sala: primeras franjas.</p>
+<p align="center"><em>Figura 129.</em> Perfil horario de una sala: primeras franjas.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-hourly-1.png" alt="Primera parte de la respuesta de GET /api/v1/insights/rooms/{roomId}/hourly-profile" width="700"></p>
 
-<p align="center"><em>Figura 128.</em> Perfil horario de una sala: últimas franjas.</p>
+<p align="center"><em>Figura 130.</em> Perfil horario de una sala: últimas franjas.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-hourly-2.png" alt="Segunda parte de la respuesta del perfil horario con las franjas de las 21 a las 23 horas" width="700"></p>
 
-<p align="center"><em>Figura 129.</em> Comparación de las salas de un local: primeras posiciones.</p>
+<p align="center"><em>Figura 131.</em> Comparación de las salas de un local: primeras posiciones.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-ranking-1.png" alt="Primera parte de la respuesta de GET /api/v1/insights/sites/{siteId}/rooms" width="700"></p>
 
-<p align="center"><em>Figura 130.</em> Comparación de las salas de un local: últimas posiciones.</p>
+<p align="center"><em>Figura 132.</em> Comparación de las salas de un local: últimas posiciones.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-ranking-2.png" alt="Segunda parte de la comparación con la sala de mejor cumplimiento al final" width="700"></p>
 
-<p align="center"><em>Figura 131.</em> Respuesta de error con el código del catálogo.</p>
+<p align="center"><em>Figura 133.</em> Respuesta de error con el código del catálogo.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-error-404.png" alt="Respuesta 404 con el código MONITORING_SITE_NOT_FOUND" width="700"></p>
 
@@ -6188,35 +6195,35 @@ Las actividades realizadas fueron las siguientes:
 7. **Verificación.** El servicio responde `UP` en `/actuator/health`, Flyway aplicó las migraciones de los cuatro esquemas en la base de datos de Azure, la documentación OpenAPI está publicada y las pruebas de humo confirmaron el registro, el inicio de sesión, el rechazo de peticiones sin token (401), el rechazo por rol (403) y la redirección de HTTP a HTTPS.
 8. **Despliegue continuo.** Se creó la identidad `id-github-cloud-api`, con los roles `AcrPush` sobre el registro y *Container Apps Contributor* sobre el grupo de recursos, y una credencial federada que solo acepta al repositorio `cloud-api` en su entorno `production`. Con ella, el flujo `deploy.yml` desplegó el release `v1.3.0` sin intervención manual y comprobó el estado `UP` del servicio.
 
-<p align="center"><em>Figura 132.</em> Cómputo y almacenamiento del servidor de Azure Database for PostgreSQL.</p>
+<p align="center"><em>Figura 134.</em> Cómputo y almacenamiento del servidor de Azure Database for PostgreSQL.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-postgres-compute.png" alt="Configuración del servidor PostgreSQL con el nivel Burstable B1ms y 32 GiB de almacenamiento" width="700"></p>
 
-<p align="center"><em>Figura 133.</em> Reglas de red del servidor PostgreSQL.</p>
+<p align="center"><em>Figura 135.</em> Reglas de red del servidor PostgreSQL.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-postgres-networking.png" alt="Configuración de red del servidor PostgreSQL con acceso público restringido por firewall" width="700"></p>
 
-<p align="center"><em>Figura 134.</em> Modo de permisos del Azure Container Registry.</p>
+<p align="center"><em>Figura 136.</em> Modo de permisos del Azure Container Registry.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-acr-rbac.png" alt="Modo de asignación de roles RBAC del registro de contenedores" width="700"></p>
 
-<p align="center"><em>Figura 135.</em> Creación del entorno de Container Apps.</p>
+<p align="center"><em>Figura 137.</em> Creación del entorno de Container Apps.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-containerapps-environment.png" alt="Datos básicos del entorno de Container Apps cafecito-env" width="700"></p>
 
-<p align="center"><em>Figura 136.</em> Red del entorno de Container Apps.</p>
+<p align="center"><em>Figura 138.</em> Red del entorno de Container Apps.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-containerapps-networking.png" alt="Configuración de red del entorno con acceso público y sin red virtual propia" width="700"></p>
 
-<p align="center"><em>Figura 137.</em> Creación de la identidad administrada de la aplicación.</p>
+<p align="center"><em>Figura 139.</em> Creación de la identidad administrada de la aplicación.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-managed-identity.png" alt="Creación de la identidad administrada id-cafecito-app" width="700"></p>
 
-<p align="center"><em>Figura 138.</em> Asignación del rol AcrPull a la identidad administrada.</p>
+<p align="center"><em>Figura 140.</em> Asignación del rol AcrPull a la identidad administrada.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-acrpull-assignment.png" alt="Asignación del rol AcrPull sobre el registro cafecitoacr a la identidad id-cafecito-app" width="800"></p>
 
-<p align="center"><em>Figura 139.</em> Revisiones y réplicas de la aplicación desplegada.</p>
+<p align="center"><em>Figura 141.</em> Revisiones y réplicas de la aplicación desplegada.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-revisions-replicas.png" alt="Pantalla de revisiones y réplicas de la Container App cafecito-app" width="800"></p>
 
@@ -6249,32 +6256,32 @@ El conteo es menor que el de Project Report Collaboration Insights de AV2 porque
 
 Las figuras siguientes muestran los analíticos de colaboración de GitHub de cada repositorio entre el 9 de octubre y el 10 de noviembre de 2026. Los analíticos cuentan los commits de la rama por defecto de cada repositorio, que es `main` en todos salvo en el firmware, cuya rama por defecto es `TF`, y no incluyen las fusiones. Como la Web Application todavía no integra `develop` en `main`, de ella se muestra el historial de commits de `develop`.
 
-**Figura 140**  
+**Figura 142**  
 *Analíticos de colaboración del repositorio `zenroom-landing` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115500.png" alt="Analíticos de colaboración de zenroom-landing" width="800"></p>
 
-**Figura 141**  
+**Figura 143**  
 *Historial de commits de la rama `develop` del repositorio `zenroom-web-app` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115519.png" alt="Historial de commits de develop en zenroom-web-app" width="800"></p>
 
-**Figura 142**  
+**Figura 144**  
 *Analíticos de colaboración del repositorio `zenroom-mobile-app` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115533.png" alt="Analíticos de colaboración de zenroom-mobile-app" width="800"></p>
 
-**Figura 143**  
+**Figura 145**  
 *Analíticos de colaboración del repositorio `cloud-api` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115545.png" alt="Analíticos de colaboración de cloud-api" width="800"></p>
 
-**Figura 144**  
+**Figura 146**  
 *Analíticos de colaboración del repositorio `edge-api` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115557.png" alt="Analíticos de colaboración de edge-api" width="800"></p>
 
-**Figura 145**  
+**Figura 147**  
 *Analíticos de colaboración del repositorio `zenroom-embedded-app` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115609.png" alt="Analíticos de colaboración de zenroom-embedded-app" width="800"></p>
@@ -6289,17 +6296,17 @@ El Sprint Planning 3 fija lo que SenseWork se propuso entregar en el tercer spri
 | Sprint \# | Sprint 3 |
 | :---- | :---- |
 | **Sprint Planning Background**  | — |
-| Date | — |
-| Time | — |
-| Location | — |
-| Prepared By | — |
-| Attendees (to planning meeting)  | — |
-| Sprint 2 Review Summary  | El Sprint 2 cerró con la cadena de mediciones integrada: la Edge API consolida y sube los agregados por minuto, la Cloud API desplegada en Azure los analiza y la Web Application y la Mobile Application consultan esos datos. Pasaron al Sprint 3 el armado y la prueba del dispositivo físico (T34 y T36), la instalación de la Edge API en el equipo del local (T32), la publicación de la Mobile Application (T20), los textos de los hallazgos (T10), los contenidos de la Landing Page (T01 y T02) y las pruebas de aceptación sobre las aplicaciones desplegadas (T40). |
-| Sprint 2 Retrospective Summary  | — |
+| Date | 2026-11-18 |
+| Time | 07:00 PM |
+| Location | Reunión virtual del equipo en Discord |
+| Prepared By | Huarcaya Matias, Gilbert Alonso |
+| Attendees (to planning meeting)  | Espino Flores, Alejandro / Huarcaya Matias, Gilbert Alonso / Lang Nassi, Werner Khalil / Llamccaya Arone, Juan Paul / Luyo Correa, Sandra Paula / Solis Santa Cruz, Giancarlo Rafael |
+| Sprint 2 Review Summary  | La entrega AV2 se presentó el 10 y el 11 de noviembre de 2026. El Sprint 2 cerró con la cadena de mediciones integrada: la Edge API consolida y sube los agregados por minuto, la Cloud API desplegada en Azure los analiza y la Web Application y la Mobile Application consultan esos datos. Pasaron al Sprint 3 el armado y la prueba del dispositivo físico (T34 y T36), la instalación de la Edge API en el equipo del local (T32), la publicación de la Mobile Application (T20), los textos de los hallazgos (T10), los contenidos de la Landing Page (T01 y T02) y las pruebas de aceptación sobre las aplicaciones desplegadas (T40). |
+| Sprint 2 Retrospective Summary  | La retrospectiva partió de la revisión de la entrega AV2, recibida el 17 de noviembre de 2026. Como aciertos, el equipo reconoció la cadena completa desplegada, desde el dispositivo hasta las aplicaciones conectadas a la Cloud API en Azure; la integración y el despliegue continuos, con versiones etiquetadas con SemVer, y que las tres mejoras de la retrospectiva del Sprint 1 se aplicaron. Para el Sprint 3 acordó seis mejoras: actualizar el tablero de Trello al cierre de cada sprint con el estado real de cada tarea; publicar el APK con Firebase App Distribution y enlazarlo desde la Landing Page; armar el dispositivo físico y ejecutar su prueba de aceptación; repartir el código entre todos los integrantes, con pull requests revisados por otro integrante; integrar `develop` en `main` en cada repositorio y publicar su versión; y completar de punta a punta las alertas y los reportes de incomodidad en la Web Application y la Mobile Application. |
 | **Sprint Goal & User Stories**  | — |
-| Sprint 3 Goal  | Nuestro enfoque es que una superación sostenida de un umbral y una molestia de un miembro lleguen al administrador y se puedan atender: que la Edge API suba sus alertas a la Cloud API, que el administrador las reconozca con una acción correctiva y revise su historial desde la Web Application y la Mobile Application, que el miembro reporte ruido, calor o frío y el administrador vea el reporte junto con la lectura de ese momento, y que la aplicación móvil se pueda descargar desde la Landing Page. Creemos que esto permite al administrador intervenir antes de que el problema se repita y le da al miembro un canal para informar lo que percibe. Esto se confirmará cuando las versiones publicadas de la Cloud API, la Edge API y las dos aplicaciones recorran el ciclo de una alerta y de un reporte de incomodidad. |
-| Sprint 3 Velocity  | 21 Story Points. Se calcula sumando los Story Points del Product Backlog de las historias del sprint que quedaron en Done: TS7 (5), TS11 (5), US20 (5), US21 (3), US36 (3). Las historias en In-Process no suman puntos. |
-| Sum of Story Points  | 93 Story Points, de 26 historias: 18 de usuario (55 puntos) y 8 técnicas (38 puntos). Incluye las historias terminadas (TS7 (5), TS11 (5), US20 (5), US21 (3), US36 (3)) y las que quedaron en In-Process (TS1 (8), TS8 (5), TS10 (5), TS13 (5), TS24 (3), TS25 (2), US03 (1), US05 (1), US06 (2), US08 (2), US10 (3), US11 (3), US19 (3), US22 (5), US23 (5), US26 (5), US27 (3), US28 (3), US29 (2), US33 (3), US37 (3)). |
+| Sprint 3 Goal  | Nuestro enfoque es que una superación sostenida de un umbral y una molestia de un miembro lleguen al administrador y se puedan atender: que la Edge API suba sus alertas a la Cloud API, que el administrador las reconozca con una acción correctiva y revise su historial desde la Web Application y la Mobile Application, que el miembro reporte ruido, calor o frío y el administrador vea el reporte junto con la lectura de ese momento, y que la aplicación móvil se pueda descargar desde la Landing Page. Creemos que esto permite al administrador intervenir antes de que el problema se repita y le da al miembro un canal para informar lo que percibe. Esto se confirmará cuando las versiones publicadas de la Cloud API, la Edge API y las dos aplicaciones recorran el ciclo de una alerta y de un reporte de incomodidad. Métrica de cumplimiento: 26 de 26 historias con sus criterios de aceptación verificados sobre las versiones publicadas. |
+| Sprint 3 Velocity  | 28 Story Points. Se calcula sumando los Story Points del Product Backlog de las historias del sprint que quedaron en Done: US03 (1), TS7 (5), US10 (3), TS11 (5), US20 (5), US21 (3), US27 (3) y US36 (3). Las historias integradas en `develop` a la espera de su versión y las que siguen en In-Process no suman puntos. |
+| Sum of Story Points  | 93 Story Points, de 26 historias: 18 de usuario (55 puntos) y 8 técnicas (38 puntos). Comprende las 8 historias terminadas (28 puntos), las 7 integradas en `develop` a la espera de su versión (US19 (3), US22 (5), US26 (5), US28 (3), US37 (3), TS13 (5) y TS25 (2), 26 puntos) y las 11 que siguen en In-Process (TS1 (8), TS8 (5), TS10 (5), TS24 (3), US05 (1), US06 (2), US08 (2), US11 (3), US23 (5), US29 (2) y US33 (3), 39 puntos). |
 
 #### 6.2.3.2. Aspect Leaders and Collaborators.
 
@@ -6318,9 +6325,9 @@ L: Leader (líder del aspecto). C: Collaborator (colaborador). Una celda vacía 
 
 #### 6.2.3.3. Sprint Backlog 3.
 
-El Sprint Backlog 3 reúne las 26 historias del sprint y 31 tareas obtenidas de los pull requests de cada repositorio, junto con las tareas que pasaron del Sprint 2. Una tarea está en Done cuando su cambio forma parte de una versión publicada, y en In-Process cuando su pull request sigue en revisión o todavía no tiene entrega. Las historias sin tarea asignada permanecen en In-Process. El avance de las historias se sigue en el Product Backlog, con la etiqueta Sprint 3, cuyo estado al cierre muestra la figura siguiente.
+El Sprint Backlog 3 reúne las 26 historias del sprint en 46 tareas con 167 horas estimadas. Las tareas salen de los pull requests de cada repositorio, de las que pasaron del Sprint 2 y del trabajo que cada historia necesita para cumplir sus criterios de aceptación. Una tarea está en Done cuando su cambio forma parte de una versión publicada; en To-Review cuando su pull request ya está integrado en `develop` y espera la versión que lo lleve a `main`; en In-Process cuando el trabajo empezó y no está integrado, y en To-Do cuando todavía no empieza. La tabla incluye también US13, que no suma Story Points al sprint: el registro automático de un dispositivo con su primera lectura ya está construido, y su tarea comprende el alta manual y el aviso antes de reasignar un dispositivo. El avance de las historias se sigue en el Product Backlog, con la etiqueta Sprint 3, cuyo estado al cierre muestra la figura siguiente.
 
-<p align="center"><em>Figura 146.</em> Historias del Sprint 3 en el tablero del Product Backlog al cierre del sprint.</p>
+<p align="center"><em>Figura 148.</em> Historias del Sprint 3 en el tablero del Product Backlog al cierre del sprint.</p>
 
 <p align="center"><img src="assets/product-backlog/trello-pb-sprint3.png" alt="Tablero del Product Backlog con 43 historias en Done, 21 en In Progress y US13 sin iniciar" width="700"></p>
 
@@ -6332,53 +6339,59 @@ URL del tablero: https://trello.com/b/nn477GGQ
 
 | Sprint \# | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---: | :---- | :---- |
-| Sprint 3 | US03 | Conocer la aplicación móvil | T01 | Descarga y capturas en la Landing Page | Enlazar el inicio de sesión de la Web Application y la descarga del APK, y mostrar capturas reales de las aplicaciones. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T02 | Sección de la aplicación móvil | Describir la lista de salas, el histórico de tranquilidad por hora y la garantía de que no se graba audio. | — | Huarcaya, Gilbert | In-Process |
-|  | US05 | Consultar los planes disponibles | — | — | — | — | — | In-Process |
-|  | US06 | Solicitar una demostración | T03 | Recepción de solicitudes de demostración | Guardar en la Cloud API las solicitudes enviadas desde la Landing Page con validación, consentimiento y límite por dirección. | — | Huarcaya, Gilbert | In-Process |
-|  |  |  | T04 | Envío del formulario y redes sociales | Enviar el formulario de demostración a la Cloud API y agregar los enlaces a redes sociales. | — | Huarcaya, Gilbert | In-Process |
-|  | TS7 | Autenticación y emisión de tokens | T05 | Rechazo de credenciales y cuentas desactivadas | Responder 401 ante credenciales inválidas y rechazar el inicio de sesión y los tokens de cuentas desactivadas. | — | Huarcaya, Gilbert | Done |
-|  | US08 | Registrarse como administrador | — | — | — | — | — | In-Process |
-|  | US10 | Gestionar cuentas de miembros | T06 | Cierre de sesión de cuentas desactivadas | Mostrar el motivo del rechazo y cerrar la sesión en la Web Application y la Mobile Application cuando la cuenta está desactivada. | — | Huarcaya, Gilbert | Done |
-|  | TS11 | Gestión de alertas | T07 | Alertas en la Cloud API | Registrar los eventos de la Edge sin duplicados, listar y consultar alertas, reconocerlas con una acción correctiva y cerrarlas automáticamente. | — | Huarcaya, Gilbert | Done |
-|  | US20 | Recibir alertas por superación sostenida | T08 | Subida de alertas desde la Edge API | Enviar cada alerta abierta o cerrada a la Cloud API con una clave de origen y reintentar ante cortes de conexión. | — | Huarcaya, Gilbert | Done |
-|  | US21 | Reconocer alertas y registrar la acción correctiva | T09 | Atención de alertas en la Web Application | Pantalla de alertas con contador, filtros y diálogo para registrar la acción correctiva. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T10 | Atención de alertas en la Mobile Application | Lista de alertas con contador y registro de la acción correctiva desde el celular. | — | Huarcaya, Gilbert | Done |
-|  | US22 | Cierre automático de alertas normalizadas | T11 | Cierre sostenido de alertas | Cerrar una alerta solo después de una ventana continua de minutos normales según el umbral de la sala. | — | Huarcaya, Gilbert | In-Process |
-|  | US36 | Consultar el historial de alertas | T12 | Historial de alertas | Consultar las alertas atendidas y cerradas con filtros por sala y fechas en la web y en el móvil. | — | Huarcaya, Gilbert | Done |
-|  | US37 | Consultar acciones correctivas realizadas | T13 | Responsable de la atención | Mostrar el nombre de quien atendió cada alerta junto con la acción correctiva. | — | Huarcaya, Gilbert | In-Process |
-|  | TS13 | Registro y consulta de reportes de disconfort | T14 | Reportes de incomodidad en la Cloud API | Registrar el reporte con la lectura de la sala en ese momento, listar, resumir por sala y limitar los envíos repetidos. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T15 | Marca de discrepancia | Señalar los reportes cuya lectura se encuentra dentro de los umbrales vigentes. | — | Huarcaya, Gilbert | In-Process |
-|  | US27 | Reportar una molestia ambiental | T16 | Envío de reportes de incomodidad | Permitir que el miembro reporte ruido, calor o frío desde la Web Application y la Mobile Application. | — | Huarcaya, Gilbert | Done |
-|  | US28 | Consultar los reportes de disconfort del local | T17 | Consulta de reportes del local | Mostrar al administrador los reportes y el resumen por sala en la web y en el móvil. | — | Huarcaya, Gilbert | Done |
-|  | US19 | Consultar la serie por minuto de una sala | T18 | Selector de rango de la serie | Elegir el rango de la serie por minuto en el detalle de una sala, con la línea del umbral. | — | Huarcaya, Gilbert | In-Process |
-|  | US26 | Generar reportes históricos por sala | T19 | Comparación contra umbrales en el reporte | Incluir en el reporte histórico los minutos y el porcentaje sobre el umbral. | — | Huarcaya, Gilbert | In-Process |
-|  | TS25 | Registro de eventos de procesamiento | T20 | Registro de eventos de procesamiento | Registrar cada lote procesado, fallido o rechazado con su sala y su minuto. | — | Huarcaya, Gilbert | In-Process |
-|  | TS1 | Captura de mediciones en el dispositivo | T21 | Lotes alineados del firmware | Publicar seis lotes por minuto alineados a la hora UTC, conservar el lote ante una lectura fallida y documentar la lista de aceptación del dispositivo. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T22 | Prueba del dispositivo físico | Armar y probar el dispositivo según la lista de aceptación, con registro fotográfico y en video. | — | — | In-Process |
-|  | TS8 | Gestión de locales, salas y dispositivos | — | — | — | — | — | In-Process |
-|  | TS10 | Consulta de mediciones y series por minuto | — | — | — | — | — | In-Process |
-|  | TS24 | Consulta del estado de los dispositivos | — | — | — | — | — | In-Process |
-|  | US11 | Registrar locales y salas | — | — | — | — | — | In-Process |
-|  | US23 | Detección de dispositivos fuera de línea | — | — | — | — | — | In-Process |
-|  | US29 | Consultar la ocupación de una sala | — | — | — | — | — | In-Process |
-|  | US33 | Supervisar la ocupación del local | — | — | — | — | — | In-Process |
-|  | Transversal | Tareas generales de las aplicaciones | T23 | Textos de los hallazgos | Mostrar en inglés y en español cada hallazgo y veredicto del análisis de una sala. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T24 | Estado de sala con alerta activa | Impedir que una sala con una alerta activa aparezca como óptima y ajustar las pantallas del sprint a la guía de estilos. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T25 | Correcciones de la Mobile Application | Corregir el motivo de atención, las unidades de los reportes, el diálogo de atención y la hora local. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T26 | Publicación de la Mobile Application | Publicar el APK como release del repositorio, apuntando a la Cloud API desplegada. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T27 | Idioma por defecto | Iniciar las aplicaciones en inglés (en_US) y conservar el idioma que elija el usuario. | — | Huarcaya, Gilbert | In-Process |
-|  | Transversal | Tareas generales de la Edge API y el dispositivo | T28 | Límite de temperatura al dispositivo | Enviar a cada dispositivo el límite de temperatura según los umbrales de su sala. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T29 | Ejecución en el local | Instalar la Edge API en el equipo del local con su credencial de máquina y verificar la subida a Azure. | — | — | In-Process |
-|  | Transversal | Tareas generales de documentación y pruebas | T30 | Guías de ejecución por repositorio | Documentar la ejecución, las variables de entorno y el contrato de alertas en los README. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T31 | Pruebas de aceptación | Verificar los escenarios Gherkin de las historias sobre las versiones publicadas. | — | — | In-Process |
-| | | | | **Total** | | — | | |
+| Sprint 3 | US03 | Conocer la aplicación móvil | T01 | Descarga y capturas en la Landing Page | Enlazar el inicio de sesión de la Web Application y la descarga del APK, y mostrar capturas reales de las aplicaciones (zenroom-landing #1). | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T02 | Sección de la aplicación móvil | Describir la lista de salas, el histórico de tranquilidad por hora y la garantía de que no se graba audio (zenroom-landing #2). | 2 | Huarcaya, Gilbert | Done |
+|  | US05 | Consultar los planes disponibles | T03 | Comparación de planes | Mostrar en la sección de planes las funcionalidades que incluye cada plan, junto con sus condiciones de contratación, para compararlos. | 3 | Llamccaya, Juan Paul | To-Do |
+|  | US06 | Solicitar una demostración | T04 | Enlaces a redes sociales | Enlazar en el pie de la Landing Page la organización de GitHub del equipo y el canal de YouTube del video del producto (zenroom-landing #3 y #4). | 1 | Huarcaya, Gilbert | Done |
+|  |  |  | T05 | Cuentas de redes sociales del producto | Crear las cuentas de ZenRoom en redes sociales y enlazarlas en el pie de la Landing Page. | 2 | Llamccaya, Juan Paul | To-Do |
+|  | TS7 | Autenticación y emisión de tokens | T06 | Rechazo de credenciales y cuentas desactivadas | Responder 401 ante credenciales inválidas y rechazar el inicio de sesión y los tokens de cuentas desactivadas (cloud-api #30). | 3 | Huarcaya, Gilbert | Done |
+|  | US08 | Registrarse como administrador | T07 | Aceptación del registro | Verificar sobre la Web Application desplegada los dos escenarios de la historia: registro exitoso con acceso al panel y registro rechazado con su causa. | 2 | Solis, Giancarlo | To-Do |
+|  | US10 | Gestionar cuentas de miembros | T08 | Cierre de sesión de cuentas desactivadas | Mostrar el motivo del rechazo y cerrar la sesión en la Web Application y la Mobile Application cuando la cuenta está desactivada. | 4 | Huarcaya, Gilbert | Done |
+|  | TS11 | Gestión de alertas | T09 | Alertas en la Cloud API | Registrar los eventos de la Edge sin duplicados, listar y consultar alertas, reconocerlas con una acción correctiva y cerrarlas automáticamente (cloud-api #29). | 8 | Huarcaya, Gilbert | Done |
+|  | US20 | Recibir alertas por superación sostenida | T10 | Subida de alertas desde la Edge API | Enviar cada alerta abierta o cerrada a la Cloud API con una clave de origen y reintentar ante cortes de conexión (edge-api #11). | 5 | Huarcaya, Gilbert | Done |
+|  | US21 | Reconocer alertas y registrar la acción correctiva | T11 | Atención de alertas en la Web Application | Pantalla de alertas con contador, filtros y diálogo para registrar la acción correctiva (zenroom-web-app #11). | 5 | Huarcaya, Gilbert | Done |
+|  |  |  | T12 | Atención de alertas en la Mobile Application | Lista de alertas con contador y registro de la acción correctiva desde el celular (zenroom-mobile-app #7). | 4 | Huarcaya, Gilbert | Done |
+|  | US22 | Cierre automático de alertas normalizadas | T13 | Cierre sostenido de alertas | Cerrar una alerta solo después de una ventana continua de minutos normales igual a la ventana sostenida del umbral de la sala (edge-api #13). | 4 | Huarcaya, Gilbert | To-Review |
+|  | US36 | Consultar el historial de alertas | T14 | Historial de alertas | Consultar las alertas atendidas y cerradas con filtros por sala y fechas en la web y en el móvil. | 4 | Huarcaya, Gilbert | Done |
+|  | US37 | Consultar acciones correctivas realizadas | T15 | Responsable de la atención | Exponer en la Cloud API el nombre de quien atendió cada alerta y mostrarlo junto con la acción correctiva en la web y en el móvil (cloud-api #32, zenroom-web-app #14 y zenroom-mobile-app #9). | 4 | Huarcaya, Gilbert | To-Review |
+|  | TS13 | Registro y consulta de reportes de disconfort | T16 | Reportes de incomodidad en la Cloud API | Registrar el reporte con la lectura de la sala en ese momento, listar, resumir por sala y limitar los envíos repetidos (cloud-api #29). | 6 | Huarcaya, Gilbert | Done |
+|  |  |  | T17 | Marca de discrepancia en la Cloud API | Calcular al consultar si la lectura del reporte está dentro de los umbrales vigentes del tipo de sala, filtrar por discrepancia y contarlas en el resumen por sala (cloud-api #32). | 4 | Huarcaya, Gilbert | To-Review |
+|  | US27 | Reportar una molestia ambiental | T18 | Envío de reportes de incomodidad | Permitir que el miembro reporte ruido, calor o frío desde la Web Application y la Mobile Application. | 4 | Huarcaya, Gilbert | Done |
+|  | US28 | Consultar los reportes de disconfort del local | T19 | Consulta de reportes del local | Mostrar al administrador los reportes y el resumen por sala en la web y en el móvil. | 4 | Huarcaya, Gilbert | Done |
+|  |  |  | T20 | Discrepancias en las aplicaciones | Señalar en la Web Application y la Mobile Application los reportes que la lectura del momento no respalda (zenroom-web-app #14 y zenroom-mobile-app #9). | 3 | Huarcaya, Gilbert | To-Review |
+|  | US19 | Consultar la serie por minuto de una sala | T21 | Selector de rango de la serie | Elegir el rango de la serie por minuto en el detalle de una sala, con la línea del umbral (zenroom-web-app #14). | 3 | Huarcaya, Gilbert | To-Review |
+|  | US26 | Generar reportes históricos por sala | T22 | Comparación contra umbrales en el reporte | Incluir en el reporte histórico los minutos y el porcentaje sobre el umbral (zenroom-web-app #14). | 3 | Huarcaya, Gilbert | To-Review |
+|  | TS25 | Registro de eventos de procesamiento | T23 | Registro de eventos de procesamiento | Registrar cada lote procesado, fallido o rechazado con su sala y su minuto (edge-api #13). | 3 | Huarcaya, Gilbert | To-Review |
+|  | TS1 | Captura de mediciones en el dispositivo | T24 | Lotes alineados del firmware | Publicar seis lotes por minuto alineados a la hora UTC, conservar el lote ante una lectura fallida y documentar la lista de aceptación del dispositivo (zenroom-embedded-app #9). | 4 | Huarcaya, Gilbert | Done |
+|  |  |  | T25 | Prueba del dispositivo físico | Armar y probar el dispositivo según la lista de aceptación, con registro fotográfico y en video. | 6 | Luyo, Sandra | In-Process |
+|  | TS8 | Gestión de locales, salas y dispositivos | T26 | Alta manual de salas y dispositivos | Exponer el registro de salas y de dispositivos con respuesta 201, 404 ante un local o una sala inexistente y 400 ante datos inválidos, como complemento del alta automática con la primera lectura. | 6 | Espino, Alejandro | To-Do |
+|  | TS10 | Consulta de mediciones y series por minuto | T27 | Escenarios de aceptación de la serie por minuto | Automatizar con Cucumber los tres escenarios de la historia: consulta exitosa, rango inválido y sala inexistente o ajena. | 3 | Solis, Giancarlo | To-Do |
+|  | TS24 | Consulta del estado de los dispositivos | T28 | Estado de los dispositivos por local | Filtrar GET /api/v1/devices por local y responder 404 cuando el local no existe. | 2 | Espino, Alejandro | To-Do |
+|  | US11 | Registrar locales y salas | T29 | Registro manual de salas | Registrar las salas de un local desde la Web Application y rechazar un nombre repetido dentro del mismo local. | 4 | Luyo, Sandra | To-Do |
+|  | US23 | Detección de dispositivos fuera de línea | T30 | Aviso de dispositivo fuera de línea | Avisar al administrador cuando un dispositivo pasa a fuera de línea, además del estado que muestra el detalle de la sala, y presentar la sala sin datos vigentes en lugar de silenciosa. | 4 | Luyo, Sandra | In-Process |
+|  | US29 | Consultar la ocupación de una sala | T31 | Ocupación de una sala en la Mobile Application | Informar al miembro la cantidad de personas de la sala o que la ocupación no está disponible. El dispositivo registra el porcentaje del minuto con presencia, no un conteo de personas. | 5 | Llamccaya, Juan Paul | To-Do |
+|  | US33 | Supervisar la ocupación del local | T32 | Ocupación del local en la Web Application | Mostrar la cantidad de personas por sala a partir de un conteo en el dispositivo y marcar la ocupación que no está vigente. | 5 | Luyo, Sandra | To-Do |
+|  | US13 | Registrar dispositivos y asociarlos a salas | T33 | Registro de dispositivos | El dispositivo queda registrado y asociado a su sala con su primera lectura. La tarea comprende el alta manual desde la Web Application y el aviso antes de reasignar un dispositivo ya vinculado. | 4 | Luyo, Sandra | In-Process |
+|  | Transversal | Tareas generales de las aplicaciones | T34 | Textos de los hallazgos | Mostrar en inglés y en español cada hallazgo y veredicto del análisis de una sala. | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T35 | Estado de sala con alerta activa | Impedir que una sala con una alerta activa aparezca como óptima. | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T36 | Revisión de la guía de estilos | Ajustar los filtros, los contadores de resumen y la cabecera de las pantallas del Sprint 3 a la guía de estilos (zenroom-web-app #12). | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T37 | Correcciones de la Mobile Application | Corregir el motivo de atención, las unidades de los reportes, el diálogo de atención y la hora local. | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T38 | Publicación de la Mobile Application | Publicar el APK como release del repositorio, apuntando a la Cloud API desplegada. | 2 | Huarcaya, Gilbert | Done |
+|  |  |  | T39 | Idioma por defecto | Iniciar las aplicaciones en inglés (en_US) y conservar el idioma que elija el usuario (zenroom-web-app #15 y zenroom-mobile-app #10). | 2 | Huarcaya, Gilbert | To-Review |
+|  |  |  | T40 | Términos del Servicio y Política de Privacidad | Reemplazar el texto provisional por los documentos completos, en inglés y en español, en la Web Application y la Mobile Application (zenroom-web-app #17 y zenroom-mobile-app #11). | 4 | Huarcaya, Gilbert | To-Review |
+|  |  |  | T41 | Actualización silenciosa | Actualizar los datos de la Web Application en cada ciclo sin mostrar la barra de carga ni redibujar la pantalla (zenroom-web-app #16). | 2 | Huarcaya, Gilbert | To-Review |
+|  | Transversal | Tareas generales de la Edge API y el dispositivo | T42 | Límite de temperatura al dispositivo | Enviar a cada dispositivo el límite de temperatura según los umbrales de su sala (edge-api #10). | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T43 | Ejecución en el local | Instalar la Edge API en el equipo del local con su credencial de máquina y verificar la subida a Azure. | 4 | Lang, Werner | In-Process |
+|  | Transversal | Tareas generales de la Cloud API | T44 | Credencial de la Edge y versión de la Cloud API | Emitir en Azure la credencial de máquina de la Edge del local con el permiso alerts:write y publicar la versión de la Cloud API que integra `develop` en `main`. | 2 | Espino, Alejandro | To-Do |
+|  | Transversal | Tareas generales de documentación y pruebas | T45 | Guías de ejecución por repositorio | Documentar la ejecución, las variables de entorno y el contrato de alertas en los README. | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T46 | Pruebas de aceptación | Verificar los escenarios Gherkin de las historias sobre las versiones publicadas. | 6 | Solis, Giancarlo | In-Process |
+| | | | | **Total** | | **167** | | |
 
-De las 31 tareas, 18 están en **Done** y 13 en **In-Process**. En el tablero, 5 historias del sprint quedaron en Done y 21 en In Progress. US13, el registro de dispositivos por el administrador, no formó parte del sprint.
+De las 46 tareas, 21 están en **Done**, 10 en **To-Review**, 5 en **In-Process** y 10 en **To-Do**. Por historia, 8 quedaron en Done (28 Story Points), 7 tienen su trabajo integrado en `develop` a la espera de su versión (26 Story Points) y 11 siguen en In-Process (39 Story Points).
 
 #### 6.2.3.4. Development Evidence for Sprint Review.
 
-En el Sprint 3 el desarrollo se concentró en las alertas, los reportes de incomodidad y la autenticación. En la Cloud API se creó el ciclo de una alerta y el registro de reportes con la lectura del momento. La Edge API empezó a subir las alertas que abre y cierra, la Web Application y la Mobile Application incorporaron sus pantallas, el firmware alineó sus lotes y la Landing Page enlazó las dos aplicaciones. La tabla siguiente muestra los commits de contenido desde el 12 de noviembre de 2026 integrados en la rama `main` de cada repositorio. La Edge API incluye además el envío del límite de temperatura a los dispositivos, confirmado el 11 de noviembre e integrado en este sprint.
+En el Sprint 3 el desarrollo se concentró en las alertas, los reportes de incomodidad y la autenticación. En la Cloud API se creó el ciclo de una alerta y el registro de reportes con la lectura del momento. La Edge API empezó a subir las alertas que abre y cierra, la Web Application y la Mobile Application incorporaron sus pantallas, el firmware alineó sus lotes y la Landing Page enlazó las dos aplicaciones. La tabla siguiente muestra los commits de contenido del sprint integrados en la rama `main` de cada repositorio y publicados en sus versiones. La Edge API incluye además el envío del límite de temperatura a los dispositivos, confirmado el 11 de noviembre e integrado en este sprint.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
@@ -6406,37 +6419,44 @@ En el Sprint 3 el desarrollo se concentró en las alertas, los reportes de incom
 | Grupo03-IOT/zenroom-embedded-app | fix/sprint-3-batches-and-acceptance | `43a7f55` | fix(sketch): keep the 10-second batch on a single failed DHT22 read | — | 26/11/2026 |
 | Grupo03-IOT/zenroom-embedded-app | fix/sprint-3-batches-and-acceptance | `3b834df` | docs: add the real-device acceptance checklist and build and flash steps | — | 26/11/2026 |
 | Grupo03-IOT/zenroom-landing | feature/sprint-3-app-download | `cf7e1eb` | feat(landing): add web app login, Android app download and real app screenshots | — | 26/11/2026 |
+| Grupo03-IOT/zenroom-landing | feature/sprint-3-r2-app-section | `d4a2c33` | feat(landing): describe room map, hourly quiet history and no-audio guarantee in mobile app section | — | 27/11/2026 |
+| Grupo03-IOT/zenroom-landing | feature/sprint-3-r2-app-section | `158caeb` | fix(landing): describe the mobile room list accurately | — | 27/11/2026 |
+| Grupo03-IOT/zenroom-landing | feature/sprint-3-demo-form-social | `1c379d8` | feat(landing): send demo requests to the Cloud API and add social links | The footer links the GitHub organization and the YouTube channel of the product video. | 27/11/2026 |
+| Grupo03-IOT/zenroom-landing | fix/demo-form-local-only | `77834fd` | fix(landing): keep the demo request local and keep the social links | The demo request is generated as a local download. | 28/11/2026 |
 
-Los commits siguientes pertenecen a pull requests en revisión al 27 de noviembre de 2026 y todavía no forman parte de una versión publicada.
+Los commits siguientes están integrados en la rama `develop` de cada repositorio y pasan a `main` con la siguiente versión de cada producto.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
 | Grupo03-IOT/cloud-api | feature/sprint-3-r2-acknowledger-discrepancy-report | `ca09342` | feat(alerting): expose the name of who acknowledged an alert | Alert resources carry acknowledged_by_name. | 27/11/2026 |
 | Grupo03-IOT/cloud-api | feature/sprint-3-r2-acknowledger-discrepancy-report | `0d3df71` | feat(monitoring): flag discomfort reports that the reading does not back | Reports carry discrepancy and discrepancy_reason. | 27/11/2026 |
-| Grupo03-IOT/cloud-api | feature/sprint-3-demo-requests | `88927b1` | feat(iam): accept public demo requests from the landing page | POST /api/v1/demo-requests stores the request. | 27/11/2026 |
 | Grupo03-IOT/edge-api | feature/sprint-3-r2-sustained-close-and-log | `44cb81c` | feat(edge): close alerts after a sustained normal window and log processing events | Processing events carry room_id and the measurement minute. | 27/11/2026 |
-| Grupo03-IOT/edge-api | feature/sprint-3-r2-sustained-close-and-log | `5083390` | fix(edge): close alerts with the room's sustained window | The close window follows the room threshold. | 27/11/2026 |
+| Grupo03-IOT/edge-api | feature/sprint-3-r2-sustained-close-and-log | `5083390` | fix(edge): close alerts with the room's sustained window | The close window follows the room threshold sustained_minutes. | 27/11/2026 |
 | Grupo03-IOT/zenroom-web-app | feature/sprint-3-r2-range-acknowledger-discrepancy | `fb9a5f5` | feat: add series range selector, alert acknowledger, discrepancies and threshold comparison | — | 27/11/2026 |
 | Grupo03-IOT/zenroom-web-app | feature/sprint-3-r2-range-acknowledger-discrepancy | `a8a4f0c` | fix(web): word alert acknowledgement as "Atendida" like mobile | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-web-app | fix/default-language-en | `0db0426` | fix(i18n): use English as the default interface language | — | 27/11/2026 |
+| Grupo03-IOT/zenroom-web-app | fix/default-language-en | `0db0426` | fix(i18n): use English as the default interface language | Ignores the browser locale unless the user chose Spanish. | 27/11/2026 |
+| Grupo03-IOT/zenroom-web-app | fix/silent-refresh | `591e074` | fix(web): refresh data silently without flashing the screen | — | 28/11/2026 |
+| Grupo03-IOT/zenroom-web-app | feature/legal-pages | `0316a6d` | feat(web): add Terms of Service and Privacy Policy pages | Full documents in English and Spanish, readable without a session. | 28/11/2026 |
 | Grupo03-IOT/zenroom-mobile-app | feature/sprint-3-r2-acknowledger-discrepancy | `b4e54b5` | feat: show alert acknowledger name and flag discomfort discrepancies | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-mobile-app | fix/default-language-en | `7b5d9bb` | fix(i18n): use en_US as the default app language | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-landing | feature/sprint-3-r2-app-section | `d4a2c33` | feat(landing): describe room map, hourly quiet history and no-audio guarantee in mobile app section | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-landing | feature/sprint-3-r2-app-section | `158caeb` | fix(landing): describe the mobile room list accurately | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-landing | feature/sprint-3-demo-form-social | `1c379d8` | feat(landing): send demo requests to the Cloud API and add social links | — | 27/11/2026 |
+| Grupo03-IOT/zenroom-mobile-app | fix/default-language-en | `7b5d9bb` | fix(i18n): use en_US as the default app language | Persists the language chosen by the user. | 27/11/2026 |
+| Grupo03-IOT/zenroom-mobile-app | feature/legal-pages | `0e8da20` | feat(mobile): complete Terms of Service and Privacy Policy screens | Same text file as the web application. | 28/11/2026 |
 
-Las versiones publicadas en el sprint son `v1.5.0` de cloud-api, `v1.3.0` de edge-api, `v1.0.0` de zenroom-web-app, `v1.0.0` y `v1.1.0` de zenroom-mobile-app y `v1.0.0` de zenroom-embedded-app.
+El pull request #33 de cloud-api, que guardaba en la Cloud API las solicitudes de demostración, se cerró sin integrar. La Landing Page genera la solicitud como una descarga en el dispositivo del visitante.
+
+Las versiones publicadas en el sprint son `v1.5.0` de cloud-api, `v1.3.0` de edge-api, `v1.0.0` de zenroom-web-app, `v1.0.0` y `v1.1.0` de zenroom-mobile-app y `v1.0.0` de zenroom-embedded-app. La Landing Page se publica desde su rama `main`.
 
 #### 6.2.3.5. Testing Suite Evidence for Sprint Review.
 
 Cada función del Sprint 3 se integró con sus pruebas. En la Cloud API las pruebas unitarias cubren las reglas de las alertas, de los reportes de incomodidad y de la autenticación, y las de integración levantan los controladores con su seguridad real y comprueban el ciclo de una alerta y el registro de un reporte sobre PostgreSQL. La suite de la versión `v1.5.0` tiene 157 pruebas y todas aprobaron en la integración continua, incluidos los tres escenarios de aceptación de US11. La Edge API tiene 41 pruebas aprobadas en `v1.3.0` y la Mobile Application 41 en `v1.1.0`. La Web Application se verifica con la comprobación de tipos y la compilación de producción (`npm run build`), que terminó sin errores en `v1.0.0`.
 
-| Producto | Herramienta | Pruebas en la versión | Pruebas incorporadas en el Sprint 3 |
-|---|---|---:|---:|
-| Cloud API `v1.5.0` | JUnit 5 y Cucumber | 157 | 69 |
-| Edge API `v1.3.0` | unittest y pytest | 41 | 21 |
-| Mobile Application `v1.1.0` | flutter test | 41 | 34 |
-| Web Application `v1.0.0` | TypeScript y Vite (compilación) | — | — |
+| Producto | Herramienta | Pruebas en la versión publicada | Pruebas en `develop` | Pruebas incorporadas en el Sprint 3 |
+|---|---|---:|---:|---:|
+| Cloud API `v1.5.0` | JUnit 5 y Cucumber | 157 | 186 | 98 |
+| Edge API `v1.3.0` | unittest y pytest | 41 | 60 | 40 |
+| Mobile Application `v1.1.0` | flutter test | 41 | 58 | 51 |
+| Web Application `v1.0.0` | TypeScript y Vite (compilación) | — | — | — |
+
+En `develop`, la integración continua de la Cloud API ejecutó 186 pruebas sin fallos sobre el commit `268b0c7`. Las 29 nuevas comprueban el nombre de quien atendió una alerta y la marca de discrepancia, en `ExternalAlertingServiceTest`, `ComfortThresholdsTest` y casos nuevos de las clases de alertas y de reportes de incomodidad. La Edge API suma 19 pruebas en `tests/test_sustained_close_and_log.py`, para el cierre sostenido y el registro de eventos, y la Mobile Application suma 17 para el idioma por defecto, los términos y la privacidad, el responsable de la atención y las discrepancias. La compilación de producción de la Web Application terminó sin errores en la vista previa de Vercel de cada pull request integrado en `develop`.
 
 Las clases de prueba incorporadas en la Cloud API son las siguientes.
 
@@ -6458,7 +6478,7 @@ Las clases de prueba incorporadas en la Cloud API son las siguientes.
 
 En la Edge API, `tests/test_alert_upload.py` (14 pruebas) comprueba la subida de alertas, los reintentos y los rechazos definitivos, y `tests/test_device_commands.py` (7 pruebas) el envío del límite de temperatura. En la Mobile Application, las pruebas nuevas cubren las alertas, los reportes de incomodidad, los errores de inicio de sesión y la conversión a la hora local.
 
-<p align="center"><em>Figura 147.</em> Informe de pruebas de la Cloud API v1.5.0 en la integración continua.</p>
+<p align="center"><em>Figura 149.</em> Informe de pruebas de la Cloud API v1.5.0 en la integración continua.</p>
 
 <p align="center"><img src="assets/testing/sprint3-cloud-api-test-report.png" alt="Informe de Gradle con 157 pruebas, cero fallos y 100 % de éxito" width="900"></p>
 
@@ -6469,40 +6489,46 @@ En la Edge API, `tests/test_alert_upload.py` (14 pruebas) comprueba la subida de
 | cloud-api | fix/sprint-3-auth-gaps | `fcf98c8` | fix(iam): answer 401 to bad sign-ins and reject tokens of deactivated accounts | Unit and web layer tests. | 27/11/2026 |
 | edge-api | feature/sprint-3-alert-upload | `a2e43da` | feat(edge): upload opened and closed alerts to Cloud with source_key idempotency | — | 26/11/2026 |
 | zenroom-mobile-app | feature/sprint-3-alerts-and-discomfort | `e1d779c` | feat: add Cloud alerts and discomfort reports | — | 26/11/2026 |
+| cloud-api | feature/sprint-3-r2-acknowledger-discrepancy-report | `ca09342` | feat(alerting): expose the name of who acknowledged an alert | Use case, anti-corruption layer and web layer tests. | 27/11/2026 |
+| cloud-api | feature/sprint-3-r2-acknowledger-discrepancy-report | `0d3df71` | feat(monitoring): flag discomfort reports that the reading does not back | Threshold, use case, web layer and PostgreSQL tests. | 27/11/2026 |
+| edge-api | feature/sprint-3-r2-sustained-close-and-log | `44cb81c` | feat(edge): close alerts after a sustained normal window and log processing events | — | 27/11/2026 |
+| zenroom-mobile-app | feature/sprint-3-r2-acknowledger-discrepancy | `b4e54b5` | feat: show alert acknowledger name and flag discomfort discrepancies | — | 27/11/2026 |
+| zenroom-mobile-app | fix/default-language-en | `7b5d9bb` | fix(i18n): use en_US as the default app language | — | 27/11/2026 |
+| zenroom-mobile-app | feature/legal-pages | `0e8da20` | feat(mobile): complete Terms of Service and Privacy Policy screens | — | 28/11/2026 |
 
 #### 6.2.3.6. Execution Evidence for Sprint Review.
 
 La evidencia de ejecución del Sprint 3 corresponde a las aplicaciones en funcionamiento con dispositivos de prueba. Recorre el ciclo de una alerta, desde que aparece en el resumen del local hasta que se atiende y se cierra, y el de un reporte de incomodidad, desde que el miembro lo envía hasta que el administrador lo consulta.
 
-<p align="center"><em>Figura 148.</em> Resumen del local en la Web Application con una alerta activa en una sala.</p>
+<p align="center"><em>Figura 150.</em> Resumen del local en la Web Application con una alerta activa en una sala.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-resumen.png" alt="Resumen del local con una sala marcada por una alerta de ruido" width="900"></p>
 
-<p align="center"><em>Figura 149.</em> Alertas activas con su sala, regla, severidad y valor medido.</p>
+<p align="center"><em>Figura 151.</em> Alertas activas con su sala, regla, severidad y valor medido.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-alertas.png" alt="Pantalla de alertas activas" width="900"></p>
 
-<p align="center"><em>Figura 150.</em> Alerta reconocida con su acción correctiva.</p>
+<p align="center"><em>Figura 152.</em> Alerta reconocida con su acción correctiva.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-alerta-atendida.png" alt="Alerta reconocida con la acción correctiva registrada" width="900"></p>
 
-<p align="center"><em>Figura 151.</em> Historial de alertas cerradas automáticamente.</p>
+<p align="center"><em>Figura 153.</em> Historial de alertas cerradas automáticamente.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-alerta-cerrada.png" alt="Historial con una alerta cerrada" width="900"></p>
 
-<p align="center"><em>Figura 152.</em> Reporte de incomodidad del miembro y la lista de sus reportes.</p>
+<p align="center"><em>Figura 154.</em> Reporte de incomodidad del miembro y la lista de sus reportes.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-reporte-miembro.png" alt="Formulario de reporte de incomodidad del miembro" width="900"></p>
 
-<p align="center"><em>Figura 153.</em> Reportes de incomodidad del local con el resumen por sala y la lectura de cada momento.</p>
+<p align="center"><em>Figura 155.</em> Reportes de incomodidad del local con el resumen por sala y la lectura de cada momento.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-reportes-admin.png" alt="Reportes de incomodidad con resumen por sala" width="900"></p>
 
-<p align="center"><em>Figura 154.</em> Rechazo del inicio de sesión de una cuenta desactivada.</p>
+<p align="center"><em>Figura 156.</em> Rechazo del inicio de sesión de una cuenta desactivada.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-cuenta-desactivada.png" alt="Mensaje de cuenta desactivada en el inicio de sesión" width="900"></p>
 
-<p align="center"><em>Figura 155.</em> Alertas en la Mobile Application: activa, atendida y cerrada.</p>
+<p align="center"><em>Figura 157.</em> Alertas en la Mobile Application: activa, atendida y cerrada.</p>
 
 <p align="center">
   <img src="assets/execution/sprint3-mobile-alerta-activa.png" alt="Alerta activa en la aplicación móvil" width="230">
@@ -6510,7 +6536,7 @@ La evidencia de ejecución del Sprint 3 corresponde a las aplicaciones en funcio
   <img src="assets/execution/sprint3-mobile-alertas-cerradas.png" alt="Alertas cerradas" width="230">
 </p>
 
-<p align="center"><em>Figura 156.</em> Detalle de una sala y reportes de incomodidad en la Mobile Application.</p>
+<p align="center"><em>Figura 158.</em> Detalle de una sala y reportes de incomodidad en la Mobile Application.</p>
 
 <p align="center">
   <img src="assets/execution/sprint3-mobile-detalle.png" alt="Detalle de una sala" width="230">
@@ -6540,6 +6566,8 @@ La versión `v1.5.0` del RESTful API añade los servicios de alertas y de report
 | GET | `/api/v1/discomfort-reports/summary` | Cuenta los reportes por sala y categoría | Consulta: `from`, `to` (opcionales) | ADMIN | 200 con las salas con más reportes primero; 400, 403 |
 
 Además, el inicio de sesión cambió: un correo desconocido o una contraseña incorrecta responden 401 con `IAM_INVALID_CREDENTIALS`, y una cuenta desactivada recibe 401 con `IAM_ACCOUNT_DISABLED`. Con las operaciones de las secciones 6.2.1.7 y 6.2.2.7 y `PATCH /api/v1/users/{userId}`, que desactiva o reactiva una cuenta, se completan las 35 operaciones.
+
+La rama `develop` del RESTful API, que pasa a producción con la siguiente versión, agrega campos a estas respuestas. Cada alerta incluye `acknowledged_by_name`, el nombre de quien la atendió, que es `null` mientras la alerta no se atiende o si la cuenta ya no existe. Cada reporte de incomodidad incluye `discrepancy` y `discrepancy_reason`, que se calculan al consultar con los umbrales vigentes del tipo de sala: un reporte de ruido es discrepante si el LAeq está dentro del valor de advertencia, uno de calor si la temperatura está dentro del suyo y uno de frío si la temperatura está en el mínimo de confort o por encima. `GET /api/v1/discomfort-reports` acepta el filtro `discrepancy`, y el resumen por sala cuenta las discrepancias.
 
 Una alerta cerrada se consulta así:
 
@@ -6577,39 +6605,39 @@ El registro de un reporte responde 201 con la lectura de la sala, y un segundo e
 
 Las figuras siguientes muestran la documentación publicada de cada operación nueva.
 
-<p align="center"><em>Figura 157.</em> Registro de eventos de alerta de la Edge API.</p>
+<p align="center"><em>Figura 159.</em> Registro de eventos de alerta de la Edge API.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-events.png" alt="Documentación publicada: registro de eventos de alerta de la edge api" width="800"></p>
 
-<p align="center"><em>Figura 158.</em> Listado de alertas con sus filtros.</p>
+<p align="center"><em>Figura 160.</em> Listado de alertas con sus filtros.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-list.png" alt="Documentación publicada: listado de alertas con sus filtros" width="800"></p>
 
-<p align="center"><em>Figura 159.</em> Consulta de una alerta.</p>
+<p align="center"><em>Figura 161.</em> Consulta de una alerta.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-get.png" alt="Documentación publicada: consulta de una alerta" width="800"></p>
 
-<p align="center"><em>Figura 160.</em> Reconocimiento de una alerta con su acción correctiva.</p>
+<p align="center"><em>Figura 162.</em> Reconocimiento de una alerta con su acción correctiva.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-ack.png" alt="Documentación publicada: reconocimiento de una alerta con su acción correctiva" width="800"></p>
 
-<p align="center"><em>Figura 161.</em> Registro de un reporte de incomodidad.</p>
+<p align="center"><em>Figura 163.</em> Registro de un reporte de incomodidad.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-dpost.png" alt="Documentación publicada: registro de un reporte de incomodidad" width="800"></p>
 
-<p align="center"><em>Figura 162.</em> Listado de reportes de incomodidad.</p>
+<p align="center"><em>Figura 164.</em> Listado de reportes de incomodidad.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-dlist.png" alt="Documentación publicada: listado de reportes de incomodidad" width="800"></p>
 
-<p align="center"><em>Figura 163.</em> Reportes del usuario autenticado.</p>
+<p align="center"><em>Figura 165.</em> Reportes del usuario autenticado.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-dmine.png" alt="Documentación publicada: reportes del usuario autenticado" width="800"></p>
 
-<p align="center"><em>Figura 164.</em> Resumen de reportes por sala y categoría.</p>
+<p align="center"><em>Figura 166.</em> Resumen de reportes por sala y categoría.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-dsum.png" alt="Documentación publicada: resumen de reportes por sala y categoría" width="800"></p>
 
-Los commits que documentan estas operaciones son `129b284`, `fdca09a`, `087b24d`, `cf31b8e` y `fcf98c8`.
+Los commits que documentan estas operaciones son `129b284`, `fdca09a`, `087b24d`, `cf31b8e` y `fcf98c8`, y los de los campos nuevos, `ca09342` y `0d3df71`.
 
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review.
 
@@ -6619,7 +6647,7 @@ En el Sprint 3 se publicó una versión de cada producto. La tabla resume el des
 |---|---|---|---|
 | Cloud API | `v1.5.0` | Azure Container Apps | https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io |
 | Web Application | `v1.0.0` | Vercel | https://zenroom-web-app.vercel.app |
-| Mobile Application | `v1.1.0` | GitHub Releases y Firebase App Distribution | https://github.com/Grupo03-IOT/zenroom-mobile-app/releases/tag/v1.1.0 |
+| Mobile Application | `v1.1.0` | GitHub Releases | https://github.com/Grupo03-IOT/zenroom-mobile-app/releases/tag/v1.1.0 |
 | Landing Page | rama `main` | GitHub Pages | https://grupo03-iot.github.io/zenroom-landing/ |
 | Edge API | `v1.3.0` | Release para el equipo del local | https://github.com/Grupo03-IOT/edge-api/releases/tag/v1.3.0 |
 | Embedded Application | `v1.0.0` | Release para la placa ESP32 | https://github.com/Grupo03-IOT/zenroom-embedded-app/releases/tag/v1.0.0 |
@@ -6630,49 +6658,50 @@ Las actividades realizadas fueron las siguientes:
 2. **Cloud API.** La publicación del release `v1.5.0` ejecutó el flujo `deploy.yml`, que construyó la imagen, la subió a Azure Container Registry, actualizó la Container App y esperó a que el servicio respondiera `UP`. La versión incorpora las migraciones `V2__alerts` de Alerting y `V5__discomfort_reports` de Monitoring.
 3. **Credenciales de la Edge.** La subida de alertas exige el permiso `alerts:write`, por lo que las credenciales emitidas antes de esta versión deben volver a crearse.
 4. **Web Application.** Vercel publicó la rama `main` con la versión `v1.0.0`, que consume la Cloud API a través de la ruta `/cloud`.
-5. **Mobile Application.** El APK se compiló con el modo de demostración desactivado y apuntando a la Cloud API desplegada, se adjuntó al release `v1.1.0` y se distribuye a los testers con Firebase App Distribution. La versión mínima es Android 7.0.
-6. **Landing Page.** GitHub Pages publicó la rama `main`, con el acceso a la Web Application y la descarga del APK.
+5. **Mobile Application.** El APK se compiló con el modo de demostración desactivado y apuntando a la Cloud API desplegada y se adjuntó al release `v1.1.0`, enlazado desde la Landing Page. La versión mínima es Android 7.0.
+6. **Landing Page.** GitHub Pages publicó la rama `main`, con el acceso a la Web Application, la descarga del APK, la sección de la aplicación móvil y los enlaces a la organización de GitHub y al canal de YouTube del video del producto. La solicitud de demostración se genera como una descarga en el dispositivo.
 7. **Edge API y firmware.** Las versiones `v1.3.0` y `v1.0.0` quedaron publicadas como releases, con las guías de instalación en cada repositorio.
+8. **Cambios en `develop`.** Los pull requests integrados en `develop` después de estas versiones, listados en la sección 6.2.3.4, se despliegan con la siguiente versión de cada producto.
 
-<p align="center"><em>Figura 165.</em> Flujo de despliegue en Azure disparado por el release v1.5.0.</p>
+<p align="center"><em>Figura 167.</em> Flujo de despliegue en Azure disparado por el release v1.5.0.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-cloud-api-deploy.png" alt="Ejecución correcta del flujo Deploy to Azure" width="800"></p>
 
-<p align="center"><em>Figura 166.</em> Release v1.5.0 de la Cloud API.</p>
+<p align="center"><em>Figura 168.</em> Release v1.5.0 de la Cloud API.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-release-cloud-api.png" alt="Release Cloud API v1.5.0" width="800"></p>
 
-<p align="center"><em>Figura 167.</em> Web Application publicada en Vercel.</p>
+<p align="center"><em>Figura 169.</em> Web Application publicada en Vercel.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-web-app-vercel.png" alt="Pantalla de inicio de sesión de la Web Application publicada" width="800"></p>
 
-<p align="center"><em>Figura 168.</em> Release v1.0.0 de la Web Application.</p>
+<p align="center"><em>Figura 170.</em> Release v1.0.0 de la Web Application.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-release-web-app.png" alt="Release ZenRoom Web App v1.0.0" width="800"></p>
 
-<p align="center"><em>Figura 169.</em> Release v1.1.0 de la Mobile Application con las instrucciones de instalación.</p>
+<p align="center"><em>Figura 171.</em> Release v1.1.0 de la Mobile Application con las instrucciones de instalación.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-release-mobile-app.png" alt="Release ZenRoom Mobile v1.1.0" width="800"></p>
 
-<p align="center"><em>Figura 170.</em> Landing Page publicada en GitHub Pages.</p>
+<p align="center"><em>Figura 172.</em> Landing Page publicada en GitHub Pages.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-landing.png" alt="Landing Page de ZenRoom con la descarga de la aplicación" width="800"></p>
 
-<p align="center"><em>Figura 171.</em> Sección de la aplicación móvil con el enlace de descarga.</p>
+<p align="center"><em>Figura 173.</em> Sección de la aplicación móvil con el enlace de descarga.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-landing-mobile.png" alt="Sección de la aplicación móvil de la Landing Page" width="800"></p>
 
-<p align="center"><em>Figura 172.</em> Release v1.3.0 de la Edge API.</p>
+<p align="center"><em>Figura 174.</em> Release v1.3.0 de la Edge API.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-release-edge-api.png" alt="Release Edge API v1.3.0" width="800"></p>
 
-<p align="center"><em>Figura 173.</em> Release v1.0.0 del firmware del dispositivo.</p>
+<p align="center"><em>Figura 175.</em> Release v1.0.0 del firmware del dispositivo.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-release-embedded-app.png" alt="Release ZenRoom Embedded v1.0.0" width="800"></p>
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint.
 
-En el Sprint 3 el trabajo de código siguió el mismo flujo de los sprints anteriores: una rama por unidad de trabajo, pull request hacia `develop` y, al cierre, un pull request de `develop` a `main` en cada repositorio antes de publicar la versión. La Landing Page integra directamente en `main`. La tabla cuenta los commits de contenido de cada integrante entre el 12 y el 27 de noviembre de 2026, sin fusiones, en todas las ramas publicadas de cada repositorio, incluidas las de los pull requests en revisión.
+En el Sprint 3 el trabajo de código siguió el mismo flujo de los sprints anteriores: una rama por unidad de trabajo, pull request hacia `develop` y, al cierre, un pull request de `develop` a `main` en cada repositorio antes de publicar la versión. La Landing Page integra directamente en `main`. La tabla cuenta los commits de contenido de cada integrante entre el 18 y el 28 de noviembre de 2026, sin fusiones, en todas las ramas de cada repositorio, incluida la del pull request cerrado sin integrar.
 
 **Tabla 5**
 
@@ -6681,29 +6710,29 @@ En el Sprint 3 el trabajo de código siguió el mismo flujo de los sprints anter
 | Integrante | Report | cloud-api | edge-api | Web | Móvil | embedded | Landing | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Espino Flores, Alejandro | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Huarcaya Matias, Gilbert Alonso | 8 | 9 | 4 | 10 | 7 | 3 | 4 | 45 |
+| Huarcaya Matias, Gilbert Alonso | 13 | 9 | 4 | 12 | 8 | 3 | 5 | 54 |
 | Lang Nassi, Werner Khalil | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Llamccaya Arone, Juan Paul | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Luyo Correa, Sandra Paula | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| Solis Santa Cruz, Giancarlo Rafael | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| **Total** | **12** | **9** | **4** | **10** | **7** | **3** | **4** | **49** |
+| Luyo Correa, Sandra Paula | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Solis Santa Cruz, Giancarlo Rafael | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **13** | **9** | **4** | **12** | **8** | **3** | **5** | **54** |
 
-<p align="center"><em>Figura 174.</em> Commits por integrante y repositorio durante el Sprint 3, obtenidos del historial de cada repositorio.</p>
+<p align="center"><em>Figura 176.</em> Commits por integrante y repositorio durante el Sprint 3, obtenidos del historial de cada repositorio.</p>
 
 <p align="center"><img src="assets/collaboration/tb2-commits-por-integrante.png" alt="Gráfico de barras con los commits de cada integrante por repositorio en el Sprint 3" width="800"></p>
 
-Los 37 commits de los repositorios de código del sprint son de Huarcaya Matias, y los pull requests del sprint no registran revisiones de otros integrantes. En el repositorio del informe, Luyo Correa y Solis Santa Cruz cerraron el 12 de noviembre las secciones About-the-Team y de evaluación heurística, y Huarcaya Matias integró el informe final. La concentración del código en un integrante es el punto que el equipo debe corregir: repartir las historias según la matriz de la sección 6.2.3.2 y revisar cada pull request desde otra cuenta haría visible la participación de todos en cada producto.
+Los 41 commits de los repositorios de código del sprint y los 13 del repositorio del informe son de Huarcaya Matias, y los pull requests del sprint no registran revisiones de otros integrantes. La concentración del código en un integrante es el punto que el equipo debe corregir: repartir las historias según la matriz de la sección 6.2.3.2 y revisar cada pull request desde otra cuenta haría visible la participación de todos en cada producto. Las tareas de campo del Sprint Backlog 3, como la prueba del dispositivo físico, la instalación de la Edge API en el local y las pruebas de aceptación, quedaron asignadas a otros integrantes con ese fin.
 
 Los pull requests del sprint fueron los siguientes:
 
-| Repositorio | Pull request integrado | Pull request en revisión |
-|---|---|---|
-| cloud-api | #29, #30, #31 | #32, #33 |
-| edge-api | #10, #11, #12 | #13 |
-| zenroom-web-app | #10, #11, #12, #13 | #14, #15 |
-| zenroom-mobile-app | #7, #8 | #9, #10 |
-| zenroom-embedded-app | #9, #10 | — |
-| zenroom-landing | #1 | #2, #3 |
+| Repositorio | Integrado en `main` | Integrado en `develop` | Cerrado sin integrar |
+|---|---|---|---|
+| cloud-api | #29, #30, #31 | #32 | #33 |
+| edge-api | #10, #11, #12 | #13 | — |
+| zenroom-web-app | #10, #11, #12, #13 | #14, #15, #16, #17 | — |
+| zenroom-mobile-app | #7, #8 | #9, #10, #11 | — |
+| zenroom-embedded-app | #9, #10 | — | — |
+| zenroom-landing | #1, #2, #3, #4 | — | — |
 
 <a id="63--Validation-Interviews"></a>
 ## 6.3. Validation Interviews.
@@ -6950,6 +6979,11 @@ Se recomienda reemplazar los términos técnicos por expresiones sencillas y rel
 
 Asimismo, se sugiere incorporar pequeños íconos de ayuda junto a las métricas, que permitan consultar una explicación breve cuando sea necesario. De esta manera, los administradores podrán interpretar la información con mayor facilidad y tomar decisiones sin requerir conocimientos técnicos.
 
+<p align="center"><em>Figura 177.</em> Detalle de sala con términos sencillos, como el ruido habitual por hora.</p>
+
+<p align="center"><img src="assets/heuristics/propuesta-terminos-sencillos.png" alt="Detalle de una sala con el ruido habitual por hora" width="260"></p>
+
+
 
 
 ---
@@ -6978,6 +7012,11 @@ Se recomienda mejorar la sección de planes de la landing page incorporando info
 Sería conveniente especificar si la tarifa corresponde a una sede completa, a una cantidad determinada de salas o a los sensores utilizados. También se sugiere mostrar precios referenciales, cuando estén definidos, e incluir ejemplos sencillos que permitan estimar el costo de implementación según las necesidades de cada coworking.
 
 De esta manera, los administradores podrán comprender mejor la propuesta comercial y tomar decisiones con mayor confianza.
+
+<p align="center"><em>Figura 178.</em> Pantalla de perfil de la Web Application.</p>
+
+<p align="center"><img src="assets/heuristics/propuesta-perfil.png" alt="Perfil del miembro en la Web Application" width="700"></p>
+
 
 
 ---
@@ -7011,6 +7050,11 @@ Finalmente, se sugiere incluir una explicación del parámetro "minutos sostenid
 
 Estas mejoras facilitarían la configuración inicial de la plataforma y reducirían la posibilidad de establecer parámetros incorrectos.
 
+<p align="center"><em>Figura 179.</em> Formulario de reporte de incomodidad.</p>
+
+<p align="center"><img src="assets/heuristics/propuesta-reporte.png" alt="Formulario para reportar una molestia en una sala" width="280"></p>
+
+
 ---
 
 **CONCLUSIONES DE LA EVALUACIÓN**
@@ -7034,7 +7078,7 @@ El video About-the-Product de ZenRoom está dirigido a los visitantes de la Land
 
 El video se organiza en seis intervenciones de los miembros del equipo: el problema ambiental, la solución de monitoreo, los beneficios de consultar y comparar salas desde la aplicación móvil, la revisión de mediciones, historial y límites de confort desde el panel web, el modelo comercial y la invitación a solicitar una demostración. La propuesta comercial combina dispositivos por sala con una suscripción mensual según los espacios monitoreados y destaca la privacidad mediante la medición del nivel de ruido sin grabar conversaciones. También contempla testimonios de un miembro y un administrador participantes en las entrevistas de validación, ambos brindan una opinión positiva sobre la utilidad de la solución.
 
-**Figura 175**
+**Figura 180**
 
 *Participación del equipo SenseWork en el video About-the-Product de ZenRoom*
 
@@ -7099,7 +7143,7 @@ Completar la aceptación del dispositivo sobre la placa e instalar la Edge API e
 
 El video About-the-Team presenta el proceso de trabajo de SenseWork durante el desarrollo de ZenRoom y los aprendizajes alcanzados como equipo. Se organiza en una retroalimentación grupal, narrada por Sandra Paula Luyo Correa, seguida de los testimonios individuales de los seis integrantes en orden alfabético de apellido. Las intervenciones describen las actividades realizadas, el liderazgo compartido, la colaboración y el desarrollo de competencias vinculadas con el Student Outcome 5.
 
-**Figura 176**
+**Figura 181**
 
 *Reunión grupal de SenseWork incluida en el video About-the-Team*
 
