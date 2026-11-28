@@ -1515,7 +1515,7 @@ La estimación se expresa en Story Points de la sucesión 1, 2, 3, 5 y 8. Mide e
 
 **Total estimado: 269 Story Points** distribuidos en 70 historias.
 
-El tablero público del Product Backlog se puede consultar en https://trello.com/b/nn477GGQ. Contiene las 65 historias de la línea base, ordenadas en las listas User Stories, In Progress y Done y etiquetadas por épica y por sprint. Al cierre del Sprint 3 registra 43 historias en Done, 21 en In Progress y una, US13, sin iniciar. US41 y TS26 a TS29 no se asignaron a ningún sprint.
+El tablero público del Product Backlog se puede consultar en https://trello.com/b/nn477GGQ. Contiene las 70 historias del Product Backlog, ordenadas en las listas User Stories, In Progress y Done y etiquetadas por épica y por sprint. Al cierre del Sprint 3 registra 46 historias en Done y 19 en In Progress. Las cinco restantes, US41 y TS26 a TS29, siguen en la lista User Stories porque no se asignaron a ningún sprint.
 
 <p align="center"><em>Figura 10.</em> Estado del Product Backlog al cierre del Sprint 3.</p>
 
@@ -6329,7 +6329,7 @@ El Sprint Backlog 3 reúne las 26 historias del sprint en 46 tareas con 167 hora
 
 <p align="center"><em>Figura 148.</em> Historias del Sprint 3 en el tablero del Product Backlog al cierre del sprint.</p>
 
-<p align="center"><img src="assets/product-backlog/trello-pb-sprint3.png" alt="Tablero del Product Backlog con 43 historias en Done, 21 en In Progress y US13 sin iniciar" width="700"></p>
+<p align="center"><img src="assets/product-backlog/trello-pb-sprint3.png" alt="Tablero del Product Backlog con 46 historias en Done, 19 en In Progress y 5 sin asignar a un sprint" width="700"></p>
 
 URL del tablero: https://trello.com/b/nn477GGQ
 
@@ -6647,7 +6647,7 @@ En el Sprint 3 se publicó una versión de cada producto. La tabla resume el des
 |---|---|---|---|
 | Cloud API | `v1.5.0` | Azure Container Apps | https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io |
 | Web Application | `v1.0.0` | Vercel | https://zenroom-web-app.vercel.app |
-| Mobile Application | `v1.1.0` | GitHub Releases | https://github.com/Grupo03-IOT/zenroom-mobile-app/releases/tag/v1.1.0 |
+| Mobile Application | `v1.1.0` | GitHub Releases y Firebase App Distribution | https://github.com/Grupo03-IOT/zenroom-mobile-app/releases/tag/v1.1.0 |
 | Landing Page | rama `main` | GitHub Pages | https://grupo03-iot.github.io/zenroom-landing/ |
 | Edge API | `v1.3.0` | Release para el equipo del local | https://github.com/Grupo03-IOT/edge-api/releases/tag/v1.3.0 |
 | Embedded Application | `v1.0.0` | Release para la placa ESP32 | https://github.com/Grupo03-IOT/zenroom-embedded-app/releases/tag/v1.0.0 |
@@ -6658,7 +6658,7 @@ Las actividades realizadas fueron las siguientes:
 2. **Cloud API.** La publicación del release `v1.5.0` ejecutó el flujo `deploy.yml`, que construyó la imagen, la subió a Azure Container Registry, actualizó la Container App y esperó a que el servicio respondiera `UP`. La versión incorpora las migraciones `V2__alerts` de Alerting y `V5__discomfort_reports` de Monitoring.
 3. **Credenciales de la Edge.** La subida de alertas exige el permiso `alerts:write`, por lo que las credenciales emitidas antes de esta versión deben volver a crearse.
 4. **Web Application.** Vercel publicó la rama `main` con la versión `v1.0.0`, que consume la Cloud API a través de la ruta `/cloud`.
-5. **Mobile Application.** El APK se compiló con el modo de demostración desactivado y apuntando a la Cloud API desplegada y se adjuntó al release `v1.1.0`, enlazado desde la Landing Page. La versión mínima es Android 7.0.
+5. **Mobile Application.** El APK se compiló con el modo de demostración desactivado y apuntando a la Cloud API desplegada y se adjuntó al release `v1.1.0`, enlazado desde la Landing Page. La misma versión se distribuyó a los testers del equipo con Firebase App Distribution, en el proyecto `zenroom-sensework`. La versión mínima es Android 7.0.
 6. **Landing Page.** GitHub Pages publicó la rama `main`, con el acceso a la Web Application, la descarga del APK, la sección de la aplicación móvil y los enlaces a la organización de GitHub y al canal de YouTube del video del producto. La solicitud de demostración se genera como una descarga en el dispositivo.
 7. **Edge API y firmware.** Las versiones `v1.3.0` y `v1.0.0` quedaron publicadas como releases, con las guías de instalación en cada repositorio.
 8. **Cambios en `develop`.** Los pull requests integrados en `develop` después de estas versiones, listados en la sección 6.2.3.4, se despliegan con la siguiente versión de cada producto.
