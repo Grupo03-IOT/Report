@@ -1549,7 +1549,7 @@ La estimación se expresa en Story Points de la sucesión 1, 2, 3, 5 y 8. Mide e
 
 **Total estimado: 269 Story Points** distribuidos en 70 historias.
 
-El tablero público del Product Backlog se puede consultar en https://trello.com/b/nn477GGQ. Contiene las 70 historias del Product Backlog, ordenadas en las listas User Stories, In Progress y Done y etiquetadas por épica y por sprint. Al cierre del Sprint 3 registra 46 historias en Done y 19 en In Progress. Las cinco restantes, US41 y TS26 a TS29, siguen en la lista User Stories porque no se asignaron a ningún sprint.
+El tablero público del Product Backlog se puede consultar en https://trello.com/b/nn477GGQ. Contiene las 70 historias del Product Backlog, ordenadas en las listas User Stories, In Progress y Done y etiquetadas por épica y por sprint. Al cierre del Sprint 3 registra 53 historias en Done y 12 en In Progress. Las cinco restantes, US41 y TS26 a TS29, siguen en la lista User Stories porque no se asignaron a ningún sprint.
 
 <p align="center"><em>Figura 10.</em> Estado del Product Backlog al cierre del Sprint 3.</p>
 
@@ -6363,7 +6363,7 @@ El Sprint Backlog 3 reúne las 26 historias del sprint en 46 tareas con 167 hora
 
 <p align="center"><em>Figura 148.</em> Historias del Sprint 3 en el tablero del Product Backlog al cierre del sprint.</p>
 
-<p align="center"><img src="assets/product-backlog/trello-pb-sprint3.png" alt="Tablero del Product Backlog con 46 historias en Done, 19 en In Progress y 5 sin asignar a un sprint" width="700"></p>
+<p align="center"><img src="assets/product-backlog/trello-pb-sprint3.png" alt="Tablero del Product Backlog con 53 historias en Done, 12 en In Progress y 5 sin asignar a un sprint" width="700"></p>
 
 URL del tablero: https://trello.com/b/nn477GGQ
 
@@ -6743,18 +6743,18 @@ En el Sprint 3 el trabajo de código siguió el mismo flujo de los sprints anter
 | Integrante | Report | cloud-api | edge-api | Web | Móvil | embedded | Landing | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Espino Flores, Alejandro | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Huarcaya Matias, Gilbert Alonso | 14 | 8 | 4 | 12 | 8 | 3 | 5 | 54 |
+| Huarcaya Matias, Gilbert Alonso | 17 | 8 | 4 | 12 | 8 | 3 | 5 | 57 |
 | Lang Nassi, Werner Khalil | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Llamccaya Arone, Juan Paul | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Luyo Correa, Sandra Paula | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Solis Santa Cruz, Giancarlo Rafael | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **14** | **8** | **4** | **12** | **8** | **3** | **5** | **54** |
+| **Total** | **17** | **8** | **4** | **12** | **8** | **3** | **5** | **57** |
 
 <p align="center"><em>Figura 176.</em> Commits por integrante y repositorio durante el Sprint 3, obtenidos del historial de cada repositorio.</p>
 
 <p align="center"><img src="assets/collaboration/tb2-commits-por-integrante.png" alt="Gráfico de barras con los commits de cada integrante por repositorio en el Sprint 3" width="800"></p>
 
-Los 40 commits de los repositorios de código del sprint y los 14 del repositorio del informe son de Huarcaya Matias, y los pull requests del sprint no registran revisiones de otros integrantes. La concentración del código en un integrante es el punto que el equipo debe corregir: repartir las historias según la matriz de la sección 6.2.3.2 y revisar cada pull request desde otra cuenta haría visible la participación de todos en cada producto. Las tareas de campo del Sprint Backlog 3, como la prueba del dispositivo físico, la instalación de la Edge API en el local y las pruebas de aceptación, quedaron asignadas a otros integrantes con ese fin.
+Los 40 commits de los repositorios de código del sprint y los 17 del repositorio del informe son de Huarcaya Matias, y los pull requests del sprint no registran revisiones de otros integrantes. La concentración del código en un integrante es el punto que el equipo debe corregir: repartir las historias según la matriz de la sección 6.2.3.2 y revisar cada pull request desde otra cuenta haría visible la participación de todos en cada producto. Las tareas de campo del Sprint Backlog 3, como la prueba del dispositivo físico, la instalación de la Edge API en el local y las pruebas de aceptación, quedaron asignadas a otros integrantes con ese fin.
 
 Los pull requests del sprint fueron los siguientes:
 
