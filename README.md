@@ -7000,6 +7000,7 @@ Validar la usabilidad, comprensión y utilidad de ZenRoom mediante la interacci�
 | Edad | 25 años |
 | Cargo | Desarrollador de software |
 | Distrito | Miraflores / San Isidro |
+| Fecha | 11/11/2026 |
 | Duración | 06:24 |
 | Captura de la sesión | <img src="./assets/entrevistas-validacion/entrevista3-seg1.png" alt="Captura de la entrevista de validación con Franklin Segovia" width="250" /> |
 | Enlace de la grabación | [Ver video en YouTube](https://youtu.be/PM8U96r0DIk?si=sAW8AcfWuoa7MJdM) |
@@ -7039,7 +7040,7 @@ Ante una alerta, revisaría el indicador afectado y la hora de la última lectur
 | Edad | 41 años                                                                                                    |
 | Cargo | Administrador de sede de coworking                                                                            |
 | Distrito | Miraflores / San Isidro                                                                                    |
-| Fecha | 13/09/2026                                                                                                 |
+| Fecha | 10/11/2026 |
 | Duración | 09:05 |
 | Captura de la sesión | <img src="./assets/entrevistas-needfinding/entrevista5-seg2.png" alt="Captura de la sesión" width="250" /> |
 | Enlace de la grabación | [Ver video en YouTube](https://youtu.be/PM8U96r0DIk?si=sAW8AcfWuoa7MJdM) |
@@ -7056,6 +7057,7 @@ Ante una alerta, revisaría el indicador afectado y la hora de la última lectur
 | Edad | 29 años |
 | Cargo | Coordinadora administrativa |
 | Distrito | Pueblo Libre |
+| Fecha | 10/11/2026 |
 | Duración | 12:10 |
 | Captura de la sesión | <img src="./assets/entrevistas-validacion/entrevista6-fiorella-seg2.png" alt="Captura de la entrevista de validación con Fiorella Grisel Cordova Pinchi" width="250" /> |
 | Enlace de la grabación | [Ver video en YouTube](https://youtu.be/PM8U96r0DIk?si=sAW8AcfWuoa7MJdM) |
