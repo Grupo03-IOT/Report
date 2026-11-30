@@ -7298,9 +7298,9 @@ Finalmente, se sugiere incluir una explicación del parámetro "minutos sostenid
 
 Estas mejoras facilitarían la configuración inicial de la plataforma y reducirían la posibilidad de establecer parámetros incorrectos.
 
-<p align="center"><em>Figura 207.</em> Pantalla Comfort Thresholds de la Web Application, donde se configuran los límites de aviso y crítico.</p>
+<p align="center"><em>Figura 207.</em> Pantalla de configuración Comfort Thresholds de la Web Application, donde se configuran los límites de aviso y crítico.</p>
 
-<p align="center"><img src="assets/mockups/web-thresholds.png" alt="Pantalla Comfort Thresholds de la Web Application" width="700"></p>
+<p align="center"><img src="assets/execution/web-umbrales-real.png" alt="Pantalla de configuración Comfort Thresholds de la Web Application con los umbrales de ruido y disconfort de una sala de reuniones" width="700"></p>
 
 
 ---
