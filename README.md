@@ -6411,11 +6411,11 @@ L: Leader (líder del aspecto). C: Collaborator (colaborador). Una celda vacía 
 
 El Sprint Backlog 3 reúne las 26 historias del sprint en 46 tareas con 167 horas estimadas. Las tareas salen de los pull requests de cada repositorio, de las que pasaron del Sprint 2 y del trabajo que cada historia necesita para cumplir sus criterios de aceptación. Una tarea está en Done cuando su cambio forma parte de una versión publicada; en To-Review cuando su pull request está abierto para revisión; en In-Process cuando el trabajo empezó y no está integrado, y en To-Do cuando todavía no empieza. La tabla incluye también US13, que no suma Story Points al sprint: el registro automático de un dispositivo con su primera lectura ya estaba construido, y su tarea comprende el alta manual y la reasignación con aviso. El avance de las historias se sigue en el Product Backlog, con la etiqueta Sprint 3, cuyo estado al cierre muestra la figura siguiente.
 
-<p align="center"><em>Figura 155.</em> Historias del Sprint 3 en el tablero del Product Backlog al cierre del sprint.</p>
+<p align="center"><em>Figura 155.</em> Tareas del Sprint 3 en su tablero al cierre del sprint.</p>
 
-<p align="center"><img src="assets/product-backlog/trello-pb-sprint3.png" alt="Tablero del Product Backlog con las 65 historias en Done al cierre del Sprint 3" width="700"></p>
+<p align="center"><img src="assets/product-backlog/trello-sprint-backlog-3.png" alt="Tablero del Sprint Backlog 3 con las 46 tareas en Done" width="700"></p>
 
-URL del tablero: https://trello.com/b/nn477GGQ
+URL del tablero: https://trello.com/b/W7rfLS0a
 
 **Tabla 4**
 
@@ -6425,9 +6425,9 @@ URL del tablero: https://trello.com/b/nn477GGQ
 | :---- | :---- | :---- | :---- | :---- | :---- | :---: | :---- | :---- |
 | Sprint 3 | US03 | Conocer la aplicación móvil | T01 | Descarga y capturas en la Landing Page | Enlazar el inicio de sesión de la Web Application y la descarga del APK, y mostrar capturas reales de las aplicaciones (zenroom-landing #1). | 3 | Huarcaya, Gilbert | Done |
 |  |  |  | T02 | Sección de la aplicación móvil | Describir la lista de salas, el histórico de tranquilidad por hora y la garantía de que no se graba audio (zenroom-landing #2). | 2 | Huarcaya, Gilbert | Done |
-|  | US05 | Conocer el modelo de contratación | T03 | Comparación de planes | Mostrar el modelo de contratación por acuerdo comercial por local y lo que incluye el servicio (zenroom-landing #5). | 3 | Llamccaya, Juan Paul | Done |
+|  | US05 | Conocer el modelo de contratación | T03 | Modelo de contratación | Mostrar el modelo de contratación por acuerdo comercial por local y lo que incluye el servicio (zenroom-landing #5). | 3 | Llamccaya, Juan Paul | Done |
 |  | US06 | Solicitar una demostración | T04 | Enlaces a redes sociales | Enlazar en el pie de la Landing Page la organización de GitHub del equipo y el canal de YouTube del video del producto (zenroom-landing #3 y #4). | 1 | Huarcaya, Gilbert | Done |
-|  |  |  | T05 | Cuentas de redes sociales del producto | Enlazar en el pie de la Landing Page las redes sociales de SenseWork (zenroom-landing #5). | 2 | Llamccaya, Juan Paul | Done |
+|  |  |  | T05 | Enlaces a las redes de SenseWork | Enlazar en el pie de la Landing Page las redes sociales de SenseWork (zenroom-landing #5). | 2 | Llamccaya, Juan Paul | Done |
 |  | TS7 | Autenticación y emisión de tokens | T06 | Rechazo de credenciales y cuentas desactivadas | Responder 401 ante credenciales inválidas y rechazar el inicio de sesión y los tokens de cuentas desactivadas (cloud-api #30). | 3 | Huarcaya, Gilbert | Done |
 |  | US08 | Registrarse como administrador | T07 | Aceptación del registro | Verificar sobre la versión desplegada los dos escenarios de la historia: registro exitoso con acceso al panel y registro rechazado con su causa, con el registro de administrador en POST /api/v1/auth/sign-up/admin (cloud-api #35 y zenroom-web-app #19). | 2 | Solis, Giancarlo | Done |
 |  | US10 | Gestionar cuentas de miembros | T08 | Cierre de sesión de cuentas desactivadas | Mostrar el motivo del rechazo y cerrar la sesión en la Web Application y la Mobile Application cuando la cuenta está desactivada. | 4 | Huarcaya, Gilbert | Done |
