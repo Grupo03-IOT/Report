@@ -5697,7 +5697,7 @@ En esta primera iteración, la evidencia de ejecución se concentra en la Landin
 
 ![SenseWork Landing Page](img/deploy-landing.jpeg)
 
-Video de navegación del sprint: —
+Video de navegación del sprint: [Video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQApKdl_nCa5Sry5fl6EBTaIAUxUhTQcy5_xNagXYjsmesg)
 
 #### 6.2.1.7. Services Documentation Evidence for Sprint Review.
 
@@ -6154,7 +6154,7 @@ La Mobile Application del miembro lista las salas con el semáforo de confort y 
 
 <p align="center"><img src="assets/execution/sprint2-5.jpg" alt="Lista de salas con filtros en la Mobile Application" width="260"></p>
 
-Video de navegación del sprint: —
+Video de navegación del sprint: [Video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQCJ7rEnlNBWT6K6WSRo9ETcAZUtElh-aiJ405Am0GDYjtI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TU3znu)
 
 #### 6.2.2.7. Services Documentation Evidence for Sprint Review.
 
@@ -6720,7 +6720,7 @@ En la tercera ronda, la Web Application incorporó el registro de administrador,
 
 <p align="center"><img src="assets/execution/sprint3-r3-ocupacion-resumen.png" alt="Ocupación por sala en el resumen del local" width="800"></p>
 
-Video de navegación del sprint: —
+Video de navegación del sprint: [Video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQBo7o134HTGTJHaHCkWI0S8AeMM_x5EnycFx7Ko1OxHNsc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=mEjeBu)
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review.
 
@@ -7557,8 +7557,8 @@ La relación de videos se amplía con cada entrega del proyecto.
 |:---|:---|
 | upc-pre-202620-1asi0572-8721-SenseWork-prototype-navigation-web-app-sprint-1 | [Video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQApKdl_nCa5Sry5fl6EBTaIAUxUhTQcy5_xNagXYjsmesg) |
 | upc-pre-202620-1asi0572-8721-SenseWork-prototype-navigation-mobile-app-sprint-1 | [Video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQARuX3oebjMRYvuatooiXC3AdzcCuIQ4ueNtBSkStwst_U) |
-| upc-pre-202620-1asi0572-8721-SenseWork-navigation-sprint-2 | — |
-| upc-pre-202620-1asi0572-8721-SenseWork-navigation-sprint-3 | — |
+| upc-pre-202620-1asi0572-8721-SenseWork-navigation-sprint-2 | [Video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQCJ7rEnlNBWT6K6WSRo9ETcAZUtElh-aiJ405Am0GDYjtI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TU3znu) |
+| upc-pre-202620-1asi0572-8721-SenseWork-navigation-sprint-3 | [Video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQBo7o134HTGTJHaHCkWI0S8AeMM_x5EnycFx7Ko1OxHNsc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=mEjeBu) |
 | Landing Page | [https://grupo03-iot.github.io/zenroom-landing/](https://grupo03-iot.github.io/zenroom-landing/) |
 | Web Application | [https://zenroom-web-app.vercel.app](https://zenroom-web-app.vercel.app) |
 | Mobile Application (APK) | [https://github.com/Grupo03-IOT/zenroom-mobile-app/releases/latest](https://github.com/Grupo03-IOT/zenroom-mobile-app/releases/latest) |
