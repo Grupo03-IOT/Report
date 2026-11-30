@@ -5483,7 +5483,7 @@ El seguimiento del sprint se realiza en un tablero de Trello con las columnas To
 
 <p align="center"><img src="img/sprint-1-board.png" alt="Tablero del Sprint 1 en Trello" width="900"></p>
 
-URL del Board: https://trello.com/b/6ac5df06fd8b13362fc43983
+URL del Board: https://trello.com/b/z9rHE4cK
 
 La siguiente tabla especifica las historias asignadas al Sprint 1 y las tareas resultantes de su descomposición. Las filas de la sección "Tareas generales" corresponden a tareas que no dependen de una historia en particular, sino de una restricción general del proyecto, como el despliegue, la documentación de la API o las pruebas. Cada tarea se asignó según la matriz de líderes y colaboradores de la sección 6.2.1.2, y su estado parte en To-Do.
 
@@ -5888,7 +5888,7 @@ El seguimiento se hace en un tablero de Trello con las columnas To-Do, In-Proces
 
 <p align="center"><img src="assets/sprint-backlog/trello-sprint-backlog-2.png" alt="Tablero del Sprint Backlog 2 con 43 tareas en Done, 3 en In-Process, 1 en To-Review y 4 en To-Do" width="900"></p>
 
-El tablero del sprint se puede consultar en https://trello.com/b/WcwRBQlk
+El tablero del sprint se puede consultar en https://trello.com/b/Eyjh2ztP
 
 En la tabla están las historias del Sprint 2 con sus tareas. Las filas de "Tareas generales" son tareas que el proyecto necesita aunque no correspondan a una historia, como el despliegue, las pruebas o las entrevistas de validación.
 
@@ -7411,4 +7411,4 @@ La relación de videos se amplía con cada entrega del proyecto.
 | Documentación de la Cloud API | [https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io/swagger-ui.html](https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io/swagger-ui.html) |
 | Simulación del dispositivo | [https://wokwi.com/projects/481710853765583873](https://wokwi.com/projects/481710853765583873) |
 | Product Backlog | [https://trello.com/b/nn477GGQ](https://trello.com/b/nn477GGQ) |
-| Sprint Backlog 2 | [https://trello.com/b/WcwRBQlk](https://trello.com/b/WcwRBQlk) |
+| Sprint Backlog 2 | [https://trello.com/b/Eyjh2ztP](https://trello.com/b/Eyjh2ztP) |
