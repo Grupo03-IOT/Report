@@ -23,7 +23,7 @@
 <h4 align="center">U202314513 - Luyo Correa, Sandra Paula</h4>
 <h4 align="center">U202318615 - Solis Santa Cruz, Giancarlo Rafael</h4>
 
-<h4 align="center"><i>OCTUBRE 2026</i></h4>
+<h4 align="center"><i>NOVIEMBRE 2026</i></h4>
 
 <hr>
 
@@ -61,7 +61,7 @@
 | 0.27 | 07/10/2026 | Lang Nassi, Werner Khalil | Secciones 6.1.2, 6.1.3, 6.1.4 y 6.2.1.3: gestión del código fuente, guía de estilo y convenciones, configuración de despliegue y Sprint Backlog 1. |
 | 0.28 | 07/10/2026 | Huarcaya Matias, Gilbert Alonso | Secciones 6.2.1.5 y 6.2.1.9: suite de pruebas de los servicios web y analíticos de colaboración del Sprint 1. Project Report Collaboration Insights de TB1, renumeración de figuras y entradas de los Capítulos V y VI en la tabla de contenidos. |
 | 0.29 | 14/10/2026 | Espino Flores, Alejandro | Sección 6.2.2 (Sprint 2): evidencias de desarrollo, suite de pruebas, documentación de servicios y despliegue del RESTful API en Microsoft Azure. Sección 6.1.4 actualizada con el procedimiento de despliegue en Azure y el diagrama de despliegue de producción; PostgreSQL 18 en las secciones 4.1.3 y 6.1.1. Integración y despliegue continuos con GitHub Actions y capturas de la documentación de servicios desplegada. |
-| 0.30 | 27/10/2026 | Espino Flores, Alejandro | Sección 6.2.2.1: Sprint Planning 2, con el resumen de la revisión y la retrospectiva del Sprint 1, el Sprint Goal y las 17 historias del Sprint 2 (85 Story Points). Se corrigió el Sprint 1 Velocity de la sección 6.2.1.1, que indicaba las horas estimadas en lugar de los Story Points. |
+| 0.30 | 27/10/2026 | Espino Flores, Alejandro | Sección 6.2.2.1: Sprint Planning 2, con el resumen de la revisión y la retrospectiva del Sprint 1, el Sprint Goal y las 17 historias del Sprint 2 (85 Story Points). La tabla de la sección 6.2.2.3 lista 24 historias y 103 Story Points porque agrega las seis historias del Sprint 1 que se conectan con la Cloud API y TS16, que no suman Story Points al sprint. Se corrigió el Sprint 1 Velocity de la sección 6.2.1.1, que indicaba las horas estimadas en lugar de los Story Points. |
 | 0.31 | 28/10/2026 | Lang Nassi, Werner Khalil | Sección 6.2.2.2: líderes y colaboradores de los seis aspectos del Sprint 2 y matriz LACX con los integrantes y sus usuarios de GitHub. |
 | 0.32 | 28/10/2026 | Solis Santa Cruz, Giancarlo Rafael | Sección 6.3.1: diseño de las entrevistas de validación, con el objetivo y las preguntas de presentación y de validación por segmento objetivo. |
 | 0.33 | 10/11/2026 | Solis Santa Cruz, Giancarlo Rafael | Sección 6.3.2: registro de la entrevista de validación #1 del segmento de miembros. Se corrigió el enunciado de una pregunta de la sección 6.3.1. |
@@ -75,14 +75,14 @@
 | 0.41 | 11/11/2026 | Luyo Correa, Sandra Paula | Video About-the-Team y entradas del índice de AV2 para las secciones 6.2.2.3, 6.2.2.6, 6.2.2.9 y 6.3.3. |
 | 0.42 | 11/11/2026 | Llamccaya Arone, Juan Paul | Sección 6.2.2.3: Sprint Backlog 2 con las historias y tareas del sprint, el balance de su estado y el alcance del siguiente sprint. |
 | 0.43 | 11/11/2026 | Espino Flores, Alejandro | Registro de Versiones y Project Report Collaboration Insights de AV2. |
-| 0.44 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Secciones 3.1, 3.2 y 3.3: historias US41 y TS26 a TS29, descripciones de las historias en el Impact Mapping, Product Backlog de 70 historias (269 Story Points) y captura y URL del tablero público. |
+| 0.44 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Secciones 3.1, 3.2 y 3.3: descripciones de las historias en el Impact Mapping, Product Backlog de 65 historias (246 Story Points) y captura y URL del tablero público. |
 | 0.45 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Sección 4.2: alertas, reportes de incomodidad y control de cuentas desactivadas en los bounded contexts Alerting, IAM y Monitoring, con sus tablas. |
 | 0.46 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Secciones 5.1.2, 5.2.3 y 5.6: inglés como idioma por defecto, metadatos de la Landing Page publicada y componentes, pines y circuito del montaje físico. |
 | 0.47 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Secciones 6.1.2, 6.1.3, 6.1.4, 6.2.1.3, 6.2.2.3, 6.2.2.6 y 6.2.2.9: repositorios, despliegue vigente, URL del tablero del Sprint 1, Sprint Backlog 2 con sus estados, evidencia de ejecución del Sprint 2 y conteo de commits. |
 | 0.48 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Sección 6.2.3 (Sprint 3): planning, líderes y colaboradores, Sprint Backlog 3, evidencias de desarrollo, pruebas, ejecución, servicios y despliegue, y analíticos de colaboración. |
 | 0.49 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Secciones 6.3.3 y 6.4, Student Outcome, Conclusiones, Recomendaciones, Bibliografía, Anexos, Registro de Versiones, Project Report Collaboration Insights y tabla de contenidos de TB2. |
-| AV1 | 18/09/2026 | Huarcaya Matias, Gilbert Alonso | Versión consolidada para la primera entrega, con los Capítulos I a IV. |
-| TB2 | 27/11/2026 | Huarcaya Matias, Gilbert Alonso | Versión final del informe, con los Capítulos I a VI, Conclusiones, Bibliografía y Anexos. |
+| 0.50 | 28/11/2026 | Huarcaya Matias, Gilbert Alonso | Sección 6.2.3 (Sprint 3): fecha, asistentes y retrospectiva del Sprint Planning 3, Sprint Backlog 3 con todas sus tareas estimadas y asignadas, commits, pruebas y campos de servicio integrados en develop, despliegue vigente y conteo de commits; figuras de las pruebas de AV2 y de la evaluación heurística. |
+| 0.51 | 30/11/2026 | Huarcaya Matias, Gilbert Alonso | Versión final del informe para TB2. Se incorporan los términos de servicio y la ética profesional en la sección 5.1.2, los user flows de validación en 6.3.1, los escenarios Gherkin y el informe de pruebas de la versión `v1.7.0` en 6.2.3.5, las 31 rutas y 39 operaciones del OpenAPI en 6.2.3.7 y los hallazgos con su cambio en 6.3.3. Se actualizan el canvas de Alerting, el diagrama de containers, el contrato del lote de 5.6, las Conclusiones y Recomendaciones y la Bibliografía, y se unifica el periodo de los commits del Project Report Collaboration Insights. |
 
 <hr>
 
@@ -206,11 +206,45 @@ Las capturas muestran el historial de commits del informe en develop durante la 
 
 **TB2**
 
-En esta entrega el informe se integró en una sola rama, `docs/tb2-final-report`, abierta desde `main` y llevada a `main` mediante un pull request. Cada bloque de cambios es un commit propio: el Capítulo III con las historias del refinamiento y el tablero público del Product Backlog, el Capítulo IV con el diseño táctico vigente de Alerting, IAM y Monitoring, el Capítulo V con el idioma por defecto y el montaje del dispositivo, el Capítulo VI con la configuración y las evidencias de los Sprints 1, 2 y 3, y las secciones de cierre. Entre el 12 y el 27 de noviembre de 2026 el repositorio del informe registró 2 commits de Luyo Correa, 2 de Solis Santa Cruz y 8 de Huarcaya Matias, y los repositorios de código, 37 commits de Huarcaya Matias. El detalle por repositorio y la interpretación se presentan en la sección 6.2.3.9.
+En esta entrega el informe se integró en una sola rama, `docs/tb2-final-report`, abierta desde `main` y llevada a `main` mediante un pull request. Cada bloque de cambios es un commit propio: el Capítulo III con las historias del refinamiento y el tablero público del Product Backlog, el Capítulo IV con el diseño táctico vigente de Alerting, IAM y Monitoring, el Capítulo V con el idioma por defecto y el montaje del dispositivo, el Capítulo VI con la configuración y las evidencias de los Sprints 1, 2 y 3, y las secciones de cierre. El 12 de noviembre de 2026 el repositorio del informe registró 2 commits de Luyo Correa y 2 de Solis Santa Cruz. Entre el 18 y el 28 de noviembre, el periodo del Sprint 3, registró 20 commits de Huarcaya Matias y los repositorios de código, 47 commits del mismo integrante. El trabajo de redacción de TB2 y el de código del sprint se concentraron así en una sola cuenta. El detalle por repositorio y la interpretación se presentan en la sección 6.2.3.9.
 
 <p align="center"><img src="assets/collaboration/tb2-commits-por-integrante.png" alt="Commits por integrante y repositorio durante TB2" width="800"></p>
 
 <p align="center"><em>Commits por integrante y repositorio durante TB2.</em></p>
+
+Las capturas muestran el historial de commits del informe en `main` durante la entrega, los pull requests del repositorio del informe y los analíticos de colaboración de los repositorios de código.
+
+<p align="center"><img src="assets/collaboration/tb2-Report-commits.png" alt="Commits del repositorio del informe en main durante TB2" width="900"></p>
+
+<p align="center"><em>Commits del repositorio del informe en main durante TB2.</em></p>
+
+<p align="center"><img src="assets/collaboration/tb2-Report-pulls.png" alt="Pull requests del repositorio del informe integrados durante TB2" width="900"></p>
+
+<p align="center"><em>Pull requests del repositorio del informe integrados durante TB2.</em></p>
+
+<p align="center"><img src="assets/collaboration/tb2-cloud-api-contributors.png" alt="Analíticos de colaboración del repositorio cloud-api en GitHub durante TB2" width="700"></p>
+
+<p align="center"><em>Analíticos de colaboración del repositorio cloud-api en GitHub durante TB2.</em></p>
+
+<p align="center"><img src="assets/collaboration/tb2-edge-api-contributors.png" alt="Analíticos de colaboración del repositorio edge-api en GitHub durante TB2" width="700"></p>
+
+<p align="center"><em>Analíticos de colaboración del repositorio edge-api en GitHub durante TB2.</em></p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-web-app-contributors.png" alt="Analíticos de colaboración del repositorio zenroom-web-app en GitHub durante TB2" width="700"></p>
+
+<p align="center"><em>Analíticos de colaboración del repositorio zenroom-web-app en GitHub durante TB2.</em></p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-mobile-app-contributors.png" alt="Analíticos de colaboración del repositorio zenroom-mobile-app en GitHub durante TB2" width="700"></p>
+
+<p align="center"><em>Analíticos de colaboración del repositorio zenroom-mobile-app en GitHub durante TB2.</em></p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-embedded-app-contributors.png" alt="Analíticos de colaboración del repositorio zenroom-embedded-app en GitHub durante TB2" width="700"></p>
+
+<p align="center"><em>Analíticos de colaboración del repositorio zenroom-embedded-app en GitHub durante TB2.</em></p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-landing-contributors.png" alt="Analíticos de colaboración del repositorio zenroom-landing en GitHub durante TB2" width="700"></p>
+
+<p align="center"><em>Analíticos de colaboración del repositorio zenroom-landing en GitHub durante TB2.</em></p>
 
 <hr>
 
@@ -476,8 +510,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | --- | --- | --- |
-| **Trabaja en equipo para proporcionar liderazgo en forma conjunta.** | **Espino Flores, Alejandro**<br>*AV1*<br>Asumí el liderazgo técnico en el diseño de la arquitectura del servicio RESTful interno, definiendo la separación en cuatro bounded contexts, la arquitectura por capas y el esquema de persistencia. También orienté la integración del trabajo técnico mediante la revisión de pull requests y documenté las principales decisiones de diseño estratégico y táctico. Además, participé en la elaboración del Impact Mapping y Product Backlog, contribuyendo a establecer prioridades y objetivos comunes para el desarrollo de SenseWork.<br><br>*TB1*<br>Asumí responsabilidades de liderazgo técnico al definir las guías de estilo generales y específicas para web, móvil e IoT, así como los sistemas de organización y etiquetado de la información. Además, desarrollé el diseño del dispositivo IoT y documenté la configuración del entorno de desarrollo. Elaboré los Project Report Collaboration Insights, aportando una referencia sobre la participación del equipo y conectando las decisiones de diseño con la preparación técnica de la solución.<br><br>*AV2*<br>Asumí el liderazgo del aspecto RESTful Web Services en el Sprint 2, ampliando el Cloud API con el análisis de una sala por periodo con nombre y veredictos, el perfil horario, la comparación entre las salas de un local, el listado de dispositivos, el latido de los Edge y la gestión y revocación de credenciales de máquina. También preparé el Sprint Planning 2, conduciendo con el equipo la definición de la meta del sprint y el compromiso de 85 Story Points. Colaboré además en el dispositivo y la Edge API, la Web Application, la automatización del despliegue y las pruebas, orientando la integración de la cadena completa de mediciones.<br><br>*TB2*<br>—<br><br>**Huarcaya Matias, Gilbert Alonso**<br>*AV1*<br>Asumí el liderazgo en las actividades de investigación y modelado del dominio, desarrollando el análisis competitivo y organizando las entrevistas dirigidas a ambos segmentos objetivo. Asimismo, elaboré los principales artefactos de Needfinding y desarrollé el Big Picture EventStorming, Design-Level EventStorming, Candidate Context Discovery, Domain Message Flows y Bounded Context Canvases. Con estas actividades contribuí a que el equipo tuviera una comprensión compartida del dominio y de la estructura de la solución.<br><br>*TB1*<br>Participé en el liderazgo compartido del diseño de las aplicaciones junto con Sandra Paula, desarrollando los wireframes, mock-ups y prototipos de ZenRoom. Asimismo, documenté los Aspect Leaders and Collaborators y los Team Collaboration Insights del Sprint 1, haciendo explícitas las responsabilidades y los aportes de cada integrante. Con ello contribuí a vincular el trabajo de diseño con la organización de las actividades del sprint.<br><br>*AV2*<br>Asumí el liderazgo del aspecto Mobile Application en el Sprint 2, conectando la aplicación a la Cloud API desplegada para que el miembro consulte con datos reales el semáforo de confort, el detalle de cada sala y su comportamiento por hora del día. Con ello la aplicación dejó el modo demostración del Sprint 1 y pasó a presentar mediciones que llegan desde la Edge API. Colaboré además en los Web Services, la Web Application, el despliegue y la suite de pruebas, apoyando la revisión de los endpoints que la aplicación consume.<br><br>*TB2*<br>Lideré la implementación del Sprint 3 en los seis repositorios de código: el ciclo de las alertas y los reportes de incomodidad en la Cloud API, la subida de alertas desde la Edge API, sus pantallas en la Web Application y en la Mobile Application, los lotes alineados del firmware y la descarga de la aplicación desde la Landing Page. Publiqué las versiones v1.5.0 de la Cloud API, v1.3.0 de la Edge API, v1.0.0 de la Web Application, v1.1.0 de la Mobile Application y v1.0.0 del firmware, e integré el informe final con el Sprint 3 documentado.<br><br>**Lang Nassi, Werner Khalil**<br>*AV1*<br>Contribuí al liderazgo conjunto mediante la investigación y definición de la problemática del proyecto, aplicando la técnica de las 5W y 2H y utilizando información proveniente de fuentes oficiales. Asimismo, asumí la responsabilidad de elaborar las Epics y User Stories con sus respectivos criterios de aceptación en formato Gherkin, proporcionando al equipo una base clara para orientar la definición y posterior implementación de las funcionalidades.<br><br>*TB1*<br>Contribuí al liderazgo conjunto mediante la elaboración de los wireflow diagrams de las aplicaciones y la documentación de la gestión del código fuente, las convenciones de programación y la configuración del despliegue. Además, desarrollé el Sprint Planning 1 y colaboré con Giancarlo en el Sprint Backlog 1 y las evidencias de la suite de pruebas, proporcionando una base organizada para planificar y revisar el trabajo del primer sprint.<br><br>*AV2*<br>Asumí el liderazgo del aspecto Configuration & Deployment en el Sprint 2, automatizando la integración continua con GitHub Actions y el despliegue continuo del RESTful API en Azure Container Apps a partir de cada release publicado. Configuré la base de datos PostgreSQL, el registro de imágenes, las identidades administradas y las credenciales federadas, y resolví las incidencias del primer despliegue hasta dejar el servicio verificado y en línea. Con ello la solución contó por primera vez con servicios en la nube, accesibles públicamente para las aplicaciones. Colaboré además en el dispositivo y la Edge API y en la Mobile Application.<br><br>*TB2*<br>—<br><br>**Llamccaya Arone, Juan Paul**<br>*AV1*<br>Participé en el liderazgo compartido mediante la elaboración del Lean UX Canvas y su respectiva descripción. También amplié y corregí las User Stories y Technical Stories del proyecto, ayudando a precisar los requisitos que guían el desarrollo de la solución. Además, participé en una entrevista correspondiente al primer segmento objetivo, aportando información directa de los usuarios para respaldar las decisiones tomadas por el equipo.<br><br>*TB1*<br>Asumí la responsabilidad del diseño y desarrollo de la Landing Page, elaborando sus wireframes y mock-up. También definí los SEO Tags and Meta Tags y los sistemas de búsqueda y navegación. Mediante estos aportes contribuí al liderazgo compartido en la presentación de la solución y en la definición de recorridos claros para acceder a su información, complementando el diseño de las aplicaciones realizado por el equipo.<br><br>*AV2*<br>Asumí el liderazgo del aspecto IoT Device & Edge API en el Sprint 2, implementando la captura de sonido, temperatura y humedad en el dispositivo y la consolidación de agregados por minuto en la Edge API, con el envío a la Cloud API sin perder lecturas ante un corte de conexión y el latido que informa cada minuto que el Edge sigue en línea. Con ello las mediciones recorrieron por primera vez la cadena completa de la solución. Colaboré además en los Web Services y en las dos aplicaciones, integrando el consumo de los datos producidos por el Edge.<br><br>*TB2*<br>—<br><br>**Luyo Correa, Sandra Paula**<br>*AV1*<br>Asumí responsabilidades de liderazgo organizacional y documental al crear el repositorio del informe y establecer su estructura inicial, incluyendo la carátula, tabla de contenidos y registro de versiones. También desarrollé la descripción de la startup y parte del Lean UX Process, además de documentar las cuatro capas correspondientes a cada bounded context. Asimismo, elaboré los capítulos I, II y parte del IV del keynote, integrando y organizando los principales resultados desarrollados por el equipo para su presentación.<br><br>*TB1*<br>Participé en el liderazgo compartido del diseño de ZenRoom junto con Gilbert, elaborando los wireframes, mock-ups y prototipos de las aplicaciones. Asimismo, actualicé el registro de versiones del informe y desarrollé la sección Student Outcome y las conclusiones de la entrega. Con estas actividades contribuí a integrar los resultados del equipo y a mantener la continuidad documental entre los avances del proyecto.<br><br>*AV2*<br>Asumí el liderazgo del aspecto Web Application en el Sprint 2, conectando la aplicación del administrador a la Cloud API desplegada para que analice cada sala por periodo con veredictos, compare las salas de su local, relacione las condiciones interiores con el clima exterior, revise el estado de sus dispositivos y Edge y gestione las cuentas de los miembros. Con ello el panel dejó los datos de demostración y pasó a operar con mediciones reales. Colaboré además en los Web Services y en la Mobile Application, apoyando la coherencia de la información presentada en ambas aplicaciones.<br><br>*TB2*<br>—<br><br>**Solis Santa Cruz, Giancarlo Rafael**<br>*AV1*<br>Contribuí al liderazgo conjunto mediante la elaboración de la sección correspondiente a los segmentos objetivo y la creación de una plantilla común para los perfiles de los integrantes. También participé en una entrevista del primer segmento objetivo y colaboré en la elaboración del Impact Mapping, aportando a la relación entre los objetivos del negocio, las necesidades identificadas y las funcionalidades propuestas para SenseWork.<br><br>*TB1*<br>Contribuí al liderazgo conjunto mediante la elaboración de los user flow diagrams de las aplicaciones y colaboré con Werner en el Sprint Backlog 1 y las evidencias de la suite de pruebas. Además, documenté las evidencias de desarrollo, ejecución, servicios y despliegue para la revisión del Sprint 1, proporcionando al equipo información organizada para sustentar el avance de la implementación.<br><br>*AV2*<br>Asumí el liderazgo del aspecto Testing Suite en el Sprint 2, elaborando las pruebas unitarias y de integración que acompañan cada rebanada vertical del RESTful API —57 pruebas nuevas que, junto a las del Sprint 1, completan una suite de 71— y configurando su ejecución automática en GitHub Actions contra un servicio PostgreSQL 18 en cada pull request. Verifiqué además los endpoints contra la aplicación en ejecución y contra el servicio desplegado en Azure. Colaboré en los Web Services, las dos aplicaciones y el despliegue, aportando la verificación continua del avance del sprint.<br><br>*TB2*<br>— | Durante AV1, los integrantes de SenseWork asumimos responsabilidades complementarias en investigación, requisitos, modelado de dominio, arquitectura, documentación y organización del proyecto. Esta distribución permitió ejercer un liderazgo compartido, donde diferentes integrantes asumieron responsabilidad sobre aspectos específicos e integraron posteriormente sus resultados para mantener una visión común de la solución.<br><br>Durante TB1, ejercimos un liderazgo compartido mediante responsabilidades complementarias en diseño UX/UI, Landing Page, dispositivo IoT, configuración de software, planificación del sprint y documentación de evidencias. El trabajo conjunto en los prototipos, el backlog y las pruebas permitió integrar aportes de distintos integrantes. Asimismo, la identificación de líderes y colaboradores y el registro de las contribuciones ayudaron a hacer visibles las responsabilidades asumidas y a mantener una visión común de ZenRoom.<br><br>Durante AV2, ejercimos un liderazgo compartido a través de los seis aspectos del Sprint 2, con un líder por producto o actividad de soporte y colaboradores en los demás. Cada integrante condujo su aspecto los Web Services, la Mobile Application, el despliegue en la nube, el dispositivo y la Edge API, la Web Application y la suite de pruebas, de modo que las mediciones recorrieron por primera vez la cadena completa de ZenRoom, desde el dispositivo y la Edge API hasta las aplicaciones conectadas a la Cloud API desplegada en Azure.<br><br>TB2: — |
-| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Espino Flores, Alejandro**<br>*AV1*<br>Contribuí al trabajo colaborativo estableciendo una estructura técnica organizada para el servicio RESTful y coordinando la integración de los diferentes aportes mediante la revisión de pull requests. Documenté los diagramas de componentes, clases y base de datos para que el equipo contara con una referencia técnica común. Asimismo, mediante el Impact Mapping y Product Backlog, colaboré en la definición y priorización de los objetivos y actividades necesarias para avanzar con el proyecto.<br><br>*TB1*<br>Contribuí al trabajo colaborativo mediante la definición de guías de estilo y sistemas de organización y etiquetado que sirvieron como referencia común para el diseño de la solución. Documenté el entorno de desarrollo y el diseño del dispositivo IoT para facilitar la comprensión técnica compartida. Asimismo, elaboré los Project Report Collaboration Insights, reuniendo información sobre las contribuciones al informe y apoyando el seguimiento del trabajo realizado para TB1.<br><br>*AV2*<br>Organicé el trabajo del sprint al preparar el Sprint Planning 2, documentando con el equipo la meta del periodo, el compromiso de 85 Story Points en 17 historias y la nueva forma de medir la velocity acordada en la retrospectiva. Lideré el aspecto RESTful Web Services coordinando sus historias con las de las aplicaciones que las consumen, e integré los aportes mediante la revisión de pull requests. Con ello las historias de análisis y de estado de dispositivos quedaron disponibles para las aplicaciones dentro del plazo de la entrega AV2.<br><br>*TB2*<br>—<br><br>**Huarcaya Matias, Gilbert Alonso**<br>*AV1*<br>Promoví el trabajo colaborativo integrando la información obtenida del análisis competitivo, las entrevistas y los artefactos de Needfinding. Organicé los resultados obtenidos para que sirvieran como base de las decisiones posteriores del equipo. Además, desarrollé de manera estructurada los artefactos de EventStorming y Domain-Driven Design, y unifiqué el formato de figuras y la bibliografía bajo normas APA 7, contribuyendo a mantener consistencia en el informe grupal.<br><br>*TB1*<br>Trabajé de manera conjunta con Sandra Paula en los wireframes, mock-ups y prototipos de las aplicaciones, integrando nuestros aportes en el diseño de ZenRoom. Documenté los líderes y colaboradores por aspecto y los Team Collaboration Insights del Sprint 1, contribuyendo a hacer visibles las responsabilidades y la participación de los integrantes. Estas actividades facilitaron la articulación del trabajo de diseño con los objetivos y tareas de la entrega.<br><br>*AV2*<br>Cumplí las metas del sprint conectando la Mobile Application a la Cloud API desplegada al inicio del periodo, según lo acordado en la retrospectiva para dejar atrás el modo demostración. Coordiné con el líder de Web Services el consumo de los endpoints de análisis para que la aplicación presentara las respuestas reales del servicio, y colaboré en las pruebas y el despliegue. Con ello el semáforo de confort, el detalle de la sala y el perfil horario se verificaron sobre las aplicaciones desplegadas, como establecía la meta del sprint.<br><br>*TB2*<br>Organicé el trabajo del sprint en pull requests por repositorio, cada uno con sus pruebas y una descripción de qué cambia y cómo se comprobó, para que el equipo pudiera revisarlos. Dejé abiertos para revisión los pull requests de la segunda ronda (cloud-api #32 y #33, edge-api #13, web #14 y #15, móvil #9 y #10, landing #2 y #3) y documenté en el Sprint Backlog 3 qué tareas quedaron terminadas y cuáles siguen en curso, con su historia y su estado.<br><br>**Lang Nassi, Werner Khalil**<br>*AV1*<br>Contribuí al cumplimiento de los objetivos del equipo mediante la investigación de los antecedentes y la problemática, brindando información necesaria para delimitar correctamente el problema abordado. También organicé los requisitos mediante Epics y User Stories con criterios de aceptación en formato Gherkin, facilitando que el equipo contara con requisitos claros y verificables para planificar las siguientes actividades del proyecto.<br><br>*TB1*<br>Apoyé la planificación de las tareas mediante el Sprint Planning 1 y la elaboración del Sprint Backlog 1 junto con Giancarlo. Documenté la gestión del código fuente, las convenciones de programación y la configuración de despliegue para proporcionar pautas comunes de trabajo. Además, desarrollé los wireflow diagrams y colaboré en las evidencias de la suite de pruebas, contribuyendo a organizar los recorridos de las aplicaciones y la revisión de los resultados del sprint.<br><br>*AV2*<br>Cumplí el objetivo de dejar la Cloud API desplegada al inicio del sprint para que las aplicaciones la consuman desde el principio, según lo acordado en la retrospectiva del Sprint 1. Automatizé la ejecución de la suite de pruebas en cada pull request y el despliegue continuo desde cada release, dando al equipo un camino común y verificable para integrar cambios. Resolví junto a los integrantes involucrados las incidencias del despliegue —la identidad administrada, la clave de firma en PKCS#8 y la credencial federada—, documentándolas para referencia futura del equipo.<br><br>*TB2*<br>—<br><br>**Llamccaya Arone, Juan Paul**<br>*AV1*<br>Apoyé la planificación del trabajo mediante la elaboración del Lean UX Canvas y el refinamiento de las User Stories y Technical Stories. Estas actividades permitieron mejorar la definición de los requisitos antes de continuar con las siguientes etapas del proyecto. Asimismo, colaboré en la recolección de información mediante una entrevista al primer segmento objetivo, incorporando la perspectiva de los usuarios al análisis realizado por el equipo.<br><br>*TB1*<br>Contribuí al cumplimiento de los objetivos de TB1 mediante el diseño y desarrollo de la Landing Page y la documentación de sus wireframes y mock-up. Definí los metadatos SEO y los sistemas de búsqueda y navegación para organizar el acceso al contenido de la solución. Estos entregables complementaron el trabajo de los demás integrantes y aportaron una base para presentar ZenRoom de manera coherente con las necesidades de sus segmentos objetivo.<br><br>*AV2*<br>Apoyé el cumplimiento de la meta del sprint entregando el dispositivo y la Edge API que producen las mediciones que consume el resto de los productos. Trabajé según la matriz de liderazgo y colaboración del sprint, asumiendo las tareas principales del aspecto IoT Device & Edge API y las de apoyo en los demás aspectos. La entrega temprana del Edge y de sus latidos permitió que los Web Services, la Web Application y la Mobile Application desarrollaran y verificaran sus historias con datos reales dentro del plazo acordado.<br><br>*TB2*<br>—<br><br>**Luyo Correa, Sandra Paula**<br>*AV1*<br>Contribuí a crear un entorno organizado y colaborativo mediante la creación del repositorio del informe y la definición de una estructura documental común para el equipo. También participé en la recolección de información realizando dos entrevistas, una por cada segmento objetivo, y documenté las capas de los bounded contexts para facilitar la comprensión de la arquitectura entre los integrantes. Además, consolidé parte importante del keynote, integrando los aportes desarrollados y contribuyendo al cumplimiento de los objetivos establecidos para AV1.<br><br>*TB1*<br>Colaboré con Gilbert en el desarrollo de los wireframes, mock-ups y prototipos de las aplicaciones, integrando el trabajo de ambos en los entregables de diseño. Actualicé el registro de versiones para mantener la trazabilidad de las modificaciones del informe y redacté el Student Outcome y las conclusiones de TB1. De esta manera, contribuí a consolidar los aportes de los integrantes y a documentar el cumplimiento de los objetivos de la entrega.<br><br>*AV2*<br>Cumplí las historias de la Web Application consumiendo los endpoints implementados por el aspecto de Web Services, coordinando con su líder el formato de las respuestas y las traducciones al español de las claves de los hallazgos. Mantuve el trabajo por ramas y pull requests revisados, y verifiqué las pantallas del administrador contra el servicio desplegado en Azure. Con ello la aplicación del administrador quedó operando con mediciones reales al cierre del sprint, cumpliendo lo establecido en la planificación.<br><br>*TB2*<br>—<br><br>**Solis Santa Cruz, Giancarlo Rafael**<br>*AV1*<br>Contribuí al trabajo colaborativo mediante la definición de los segmentos objetivo y la elaboración de una plantilla común para mantener uniformidad en los perfiles de los integrantes. También participé en una entrevista correspondiente al primer segmento y colaboré en el Impact Mapping, ayudando a relacionar las necesidades identificadas con los objetivos del negocio y las funcionalidades planteadas para la solución.<br><br>*TB1*<br>Colaboré con Werner en la elaboración del Sprint Backlog 1 y las evidencias de la suite de pruebas, apoyando la organización de tareas y la revisión del trabajo realizado. Desarrollé los user flow diagrams y reuní las evidencias de desarrollo, ejecución, documentación de servicios y despliegue del Sprint 1. Estos aportes facilitaron que el equipo contara con información común para presentar y revisar los resultados de TB1.<br><br>*AV2*<br>Acompañé cada rebanada vertical con sus pruebas dentro del mismo flujo de pull requests, de modo que la suite se ejecutara automáticamente antes de integrar cada cambio. Registré los resultados como evidencia de la revisión del sprint y verifiqué los endpoints contra una base de datos PostgreSQL 18 con un día simulado de tres salas, y después contra el servicio desplegado en Azure. Estas verificaciones permitieron al equipo comprobar los criterios de aceptación de las 17 historias comprometidas para la entrega AV2.<br><br>*TB2*<br>— | Durante AV1, establecimos una dinámica colaborativa basada en la distribución de responsabilidades, integración de aportes y cumplimiento de los objetivos definidos para la entrega. Las actividades desarrolladas de manera complementaria permitieron que los resultados de cada integrante sirvieran como insumo para el trabajo de los demás, manteniendo una organización común y contribuyendo al cumplimiento de las metas establecidas.<br><br>Durante TB1, organizamos el trabajo mediante la planificación del Sprint 1, la elaboración del backlog y la distribución de responsabilidades de diseño, configuración y documentación. Las guías de estilo, los diagramas de flujo y los prototipos aportaron referencias comunes para las aplicaciones y la Landing Page. La colaboración en diseño y pruebas, junto con los registros de participación y las evidencias del sprint, permitió integrar los aportes de los seis integrantes y sustentar los objetivos alcanzados en esta entrega.<br><br>Durante AV2, planificamos el Sprint 2 con una meta explícita y un compromiso de 85 Story Points en 17 historias, y aplicamos las mejoras acordadas en la retrospectiva del Sprint 1: integrar en main solo con merge commit, desplegar la Cloud API al inicio del sprint y medir la velocity en Story Points. La matriz de liderazgo y colaboración, el trabajo por pull requests con la suite de pruebas automatizada en cada integración y las evidencias de desarrollo, pruebas y despliegue permitieron verificar los criterios de aceptación sobre las aplicaciones desplegadas y cumplir los objetivos de la entrega.<br><br>TB2: — |
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta.** | **Espino Flores, Alejandro**<br>*AV1*<br>Asumí el liderazgo técnico en el diseño de la arquitectura del servicio RESTful interno, definiendo la separación en cuatro bounded contexts, la arquitectura por capas y el esquema de persistencia. También orienté la integración del trabajo técnico mediante la revisión de pull requests y documenté las principales decisiones de diseño estratégico y táctico. Además, participé en la elaboración del Impact Mapping y Product Backlog, contribuyendo a establecer prioridades y objetivos comunes para el desarrollo de SenseWork.<br><br>*TB1*<br>Asumí responsabilidades de liderazgo técnico al definir las guías de estilo generales y específicas para web, móvil e IoT, así como los sistemas de organización y etiquetado de la información. Además, desarrollé el diseño del dispositivo IoT y documenté la configuración del entorno de desarrollo. Elaboré los Project Report Collaboration Insights, aportando una referencia sobre la participación del equipo y conectando las decisiones de diseño con la preparación técnica de la solución.<br><br>*AV2*<br>Asumí el liderazgo del aspecto RESTful Web Services en el Sprint 2, ampliando el Cloud API con el análisis de una sala por periodo con nombre y veredictos, el perfil horario, la comparación entre las salas de un local, el listado de dispositivos, el latido de los Edge y la gestión y revocación de credenciales de máquina. También preparé el Sprint Planning 2, conduciendo con el equipo la definición de la meta del sprint y el compromiso de 85 Story Points. Colaboré además en el dispositivo y la Edge API, la Web Application, la automatización del despliegue y las pruebas, orientando la integración de la cadena completa de mediciones.<br><br>*TB2*<br>Lideré el aspecto RESTful Web Services en el cierre del Sprint 3. Verifiqué en Azure los cambios de alertas, reportes de incomodidad y autenticación de la Cloud API y la versión v1.7.0 desplegada. Creé la credencial de máquina del Edge con el permiso alerts:write para que las alertas del local llegaran a producción y verifiqué el servicio desplegado después de cada release.<br><br>**Huarcaya Matias, Gilbert Alonso**<br>*AV1*<br>Asumí el liderazgo en las actividades de investigación y modelado del dominio, desarrollando el análisis competitivo y organizando las entrevistas dirigidas a ambos segmentos objetivo. Asimismo, elaboré los principales artefactos de Needfinding y desarrollé el Big Picture EventStorming, Design-Level EventStorming, Candidate Context Discovery, Domain Message Flows y Bounded Context Canvases. Con estas actividades contribuí a que el equipo tuviera una comprensión compartida del dominio y de la estructura de la solución.<br><br>*TB1*<br>Participé en el liderazgo compartido del diseño de las aplicaciones junto con Sandra Paula, desarrollando los wireframes, mock-ups y prototipos de ZenRoom. Asimismo, documenté los Aspect Leaders and Collaborators y los Team Collaboration Insights del Sprint 1, haciendo explícitas las responsabilidades y los aportes de cada integrante. Con ello contribuí a vincular el trabajo de diseño con la organización de las actividades del sprint.<br><br>*AV2*<br>Asumí el liderazgo del aspecto Mobile Application en el Sprint 2, conectando la aplicación a la Cloud API desplegada para que el miembro consulte con datos reales el semáforo de confort, el detalle de cada sala y su comportamiento por hora del día. Con ello la aplicación dejó el modo demostración del Sprint 1 y pasó a presentar mediciones que llegan desde la Edge API. Colaboré además en los Web Services, la Web Application, el despliegue y la suite de pruebas, apoyando la revisión de los endpoints que la aplicación consume.<br><br>*TB2*<br>Lideré la implementación del Sprint 3 en los seis repositorios de código: el ciclo de las alertas y los reportes de incomodidad en la Cloud API, la subida de alertas desde la Edge API, sus pantallas en la Web Application y en la Mobile Application, los lotes alineados del firmware y la descarga de la aplicación desde la Landing Page. Publiqué las versiones v1.5.0, v1.6.0 y v1.7.0 de la Cloud API, v1.3.0, v1.4.0 y v1.5.0 de la Edge API, v1.0.0, v1.1.0 y v1.2.0 de la Web Application, v1.0.0, v1.1.0, v1.2.0 y v1.3.0 de la Mobile Application y v1.0.0 del firmware, e integré el informe final con el Sprint 3 documentado.<br><br>**Lang Nassi, Werner Khalil**<br>*AV1*<br>Contribuí al liderazgo conjunto mediante la investigación y definición de la problemática del proyecto, aplicando la técnica de las 5W y 2H y utilizando información proveniente de fuentes oficiales. Asimismo, asumí la responsabilidad de elaborar las Epics y User Stories con sus respectivos criterios de aceptación en formato Gherkin, proporcionando al equipo una base clara para orientar la definición y posterior implementación de las funcionalidades.<br><br>*TB1*<br>Contribuí al liderazgo conjunto mediante la elaboración de los wireflow diagrams de las aplicaciones y la documentación de la gestión del código fuente, las convenciones de programación y la configuración del despliegue. Además, desarrollé el Sprint Planning 1 y colaboré con Giancarlo en el Sprint Backlog 1 y las evidencias de la suite de pruebas, proporcionando una base organizada para planificar y revisar el trabajo del primer sprint.<br><br>*AV2*<br>Asumí el liderazgo del aspecto Configuration & Deployment en el Sprint 2, automatizando la integración continua con GitHub Actions y el despliegue continuo del RESTful API en Azure Container Apps a partir de cada release publicado. Configuré la base de datos PostgreSQL, el registro de imágenes, las identidades administradas y las credenciales federadas, y resolví las incidencias del primer despliegue hasta dejar el servicio verificado y en línea. Con ello la solución contó por primera vez con servicios en la nube, accesibles públicamente para las aplicaciones. Colaboré además en el dispositivo y la Edge API y en la Mobile Application.<br><br>*TB2*<br>Lideré el aspecto Configuration & Deployment en el Sprint 3. Instalé la Edge API en el equipo del local con su credencial y verifiqué la subida de los agregados y las alertas a la Cloud API. También instalé la Mobile Application desde el APK distribuido en un celular real y comprobé que la aplicación instalada mostrara las alertas y los reportes del local.<br><br>**Llamccaya Arone, Juan Paul**<br>*AV1*<br>Participé en el liderazgo compartido mediante la elaboración del Lean UX Canvas y su respectiva descripción. También amplié y corregí las User Stories y Technical Stories del proyecto, ayudando a precisar los requisitos que guían el desarrollo de la solución. Además, participé en una entrevista correspondiente al primer segmento objetivo, aportando información directa de los usuarios para respaldar las decisiones tomadas por el equipo.<br><br>*TB1*<br>Asumí la responsabilidad del diseño y desarrollo de la Landing Page, elaborando sus wireframes y mock-up. También definí los SEO Tags and Meta Tags y los sistemas de búsqueda y navegación. Mediante estos aportes contribuí al liderazgo compartido en la presentación de la solución y en la definición de recorridos claros para acceder a su información, complementando el diseño de las aplicaciones realizado por el equipo.<br><br>*AV2*<br>Asumí el liderazgo del aspecto IoT Device & Edge API en el Sprint 2, implementando la captura de sonido, temperatura y humedad en el dispositivo y la consolidación de agregados por minuto en la Edge API, con el envío a la Cloud API sin perder lecturas ante un corte de conexión y el latido que informa cada minuto que el Edge sigue en línea. Con ello las mediciones recorrieron por primera vez la cadena completa de la solución. Colaboré además en los Web Services y en las dos aplicaciones, integrando el consumo de los datos producidos por el Edge.<br><br>*TB2*<br>Lideré la actualización de la Landing Page en el Sprint 3. Validé la sección de la aplicación móvil, la descarga del APK y la solicitud de demostración por correo en la página publicada, y enlacé las redes sociales de SenseWork desde el pie de la página. Con ello la Landing Page quedó alineada con las versiones publicadas de las aplicaciones.<br><br>**Luyo Correa, Sandra Paula**<br>*AV1*<br>Asumí responsabilidades de liderazgo organizacional y documental al crear el repositorio del informe y establecer su estructura inicial, incluyendo la carátula, tabla de contenidos y registro de versiones. También desarrollé la descripción de la startup y parte del Lean UX Process, además de documentar las cuatro capas correspondientes a cada bounded context. Asimismo, elaboré los capítulos I, II y parte del IV del keynote, integrando y organizando los principales resultados desarrollados por el equipo para su presentación.<br><br>*TB1*<br>Participé en el liderazgo compartido del diseño de ZenRoom junto con Gilbert, elaborando los wireframes, mock-ups y prototipos de las aplicaciones. Asimismo, actualicé el registro de versiones del informe y desarrollé la sección Student Outcome y las conclusiones de la entrega. Con estas actividades contribuí a integrar los resultados del equipo y a mantener la continuidad documental entre los avances del proyecto.<br><br>*AV2*<br>Asumí el liderazgo del aspecto Web Application en el Sprint 2, conectando la aplicación del administrador a la Cloud API desplegada para que analice cada sala por periodo con veredictos, compare las salas de su local, relacione las condiciones interiores con el clima exterior, revise el estado de sus dispositivos y Edge y gestione las cuentas de los miembros. Con ello el panel dejó los datos de demostración y pasó a operar con mediciones reales. Colaboré además en los Web Services y en la Mobile Application, apoyando la coherencia de la información presentada en ambas aplicaciones.<br><br>*TB2*<br>Lideré la prueba del dispositivo físico en el Sprint 3. Armé el ESP32 con sus sensores, cargué el firmware y seguí la lista de aceptación, desde el envío de lecturas a la Edge API hasta las alertas y la luz de la puerta, y registré fotografías y video para la demostración. Además comprobé en la Web Application que las alertas generadas por el dispositivo aparecieran con su sala y su hora.<br><br>**Solis Santa Cruz, Giancarlo Rafael**<br>*AV1*<br>Contribuí al liderazgo conjunto mediante la elaboración de la sección correspondiente a los segmentos objetivo y la creación de una plantilla común para los perfiles de los integrantes. También participé en una entrevista del primer segmento objetivo y colaboré en la elaboración del Impact Mapping, aportando a la relación entre los objetivos del negocio, las necesidades identificadas y las funcionalidades propuestas para SenseWork.<br><br>*TB1*<br>Contribuí al liderazgo conjunto mediante la elaboración de los user flow diagrams de las aplicaciones y colaboré con Werner en el Sprint Backlog 1 y las evidencias de la suite de pruebas. Además, documenté las evidencias de desarrollo, ejecución, servicios y despliegue para la revisión del Sprint 1, proporcionando al equipo información organizada para sustentar el avance de la implementación.<br><br>*AV2*<br>Asumí el liderazgo del aspecto Testing Suite en el Sprint 2, elaborando las pruebas unitarias y de integración que acompañan cada rebanada vertical del RESTful API —57 pruebas nuevas que, junto a las del Sprint 1, completan una suite de 71— y configurando su ejecución automática en GitHub Actions contra un servicio PostgreSQL 18 en cada pull request. Verifiqué además los endpoints contra la aplicación en ejecución y contra el servicio desplegado en Azure. Colaboré en los Web Services, las dos aplicaciones y el despliegue, aportando la verificación continua del avance del sprint.<br><br>*TB2*<br>Lideré el aspecto Testing Suite en el Sprint 3. Ejecuté las pruebas de aceptación de las historias del sprint sobre las aplicaciones desplegadas y registré cada escenario con su resultado y su captura. Estas verificaciones dieron al equipo la evidencia para pasar a Done las historias que cumplían sus criterios de aceptación. | Durante AV1, los integrantes de SenseWork asumimos responsabilidades complementarias en investigación, requisitos, modelado de dominio, arquitectura, documentación y organización del proyecto. Esta distribución permitió ejercer un liderazgo compartido, donde diferentes integrantes asumieron responsabilidad sobre aspectos específicos e integraron posteriormente sus resultados para mantener una visión común de la solución.<br><br>Durante TB1, ejercimos un liderazgo compartido mediante responsabilidades complementarias en diseño UX/UI, Landing Page, dispositivo IoT, configuración de software, planificación del sprint y documentación de evidencias. El trabajo conjunto en los prototipos, el backlog y las pruebas permitió integrar aportes de distintos integrantes. Asimismo, la identificación de líderes y colaboradores y el registro de las contribuciones ayudaron a hacer visibles las responsabilidades asumidas y a mantener una visión común de ZenRoom.<br><br>Durante AV2, ejercimos un liderazgo compartido a través de los seis aspectos del Sprint 2, con un líder por producto o actividad de soporte y colaboradores en los demás. Cada integrante condujo su aspecto los Web Services, la Mobile Application, el despliegue en la nube, el dispositivo y la Edge API, la Web Application y la suite de pruebas, de modo que las mediciones recorrieron por primera vez la cadena completa de ZenRoom, desde el dispositivo y la Edge API hasta las aplicaciones conectadas a la Cloud API desplegada en Azure.<br><br>Durante TB2, ejercimos un liderazgo compartido en el cierre del producto: cada aspecto tuvo un responsable de integrar, publicar o verificar su parte, desde la Cloud API desplegada en Azure y la Edge del local hasta el dispositivo físico, la Landing Page y las pruebas de aceptación. Así ZenRoom llegó a su versión final con todas sus aplicaciones publicadas y una demostración completa de la cadena. |
+| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Espino Flores, Alejandro**<br>*AV1*<br>Contribuí al trabajo colaborativo estableciendo una estructura técnica organizada para el servicio RESTful y coordinando la integración de los diferentes aportes mediante la revisión de pull requests. Documenté los diagramas de componentes, clases y base de datos para que el equipo contara con una referencia técnica común. Asimismo, mediante el Impact Mapping y Product Backlog, colaboré en la definición y priorización de los objetivos y actividades necesarias para avanzar con el proyecto.<br><br>*TB1*<br>Contribuí al trabajo colaborativo mediante la definición de guías de estilo y sistemas de organización y etiquetado que sirvieron como referencia común para el diseño de la solución. Documenté el entorno de desarrollo y el diseño del dispositivo IoT para facilitar la comprensión técnica compartida. Asimismo, elaboré los Project Report Collaboration Insights, reuniendo información sobre las contribuciones al informe y apoyando el seguimiento del trabajo realizado para TB1.<br><br>*AV2*<br>Organicé el trabajo del sprint al preparar el Sprint Planning 2, documentando con el equipo la meta del periodo, el compromiso de 85 Story Points en 17 historias y la nueva forma de medir la velocity acordada en la retrospectiva. Lideré el aspecto RESTful Web Services coordinando sus historias con las de las aplicaciones que las consumen, e integré los aportes mediante la revisión de pull requests. Con ello las historias de análisis y de estado de dispositivos quedaron disponibles para las aplicaciones dentro del plazo de la entrega AV2.<br><br>*TB2*<br>Coordiné con el equipo el orden de integración del sprint: primero la Cloud API y su despliegue, después las aplicaciones que consumen los campos nuevos, para que ninguna versión publicada llamara a un servicio que no existía. Comuniqué al equipo cada versión desplegada para que las pruebas se hicieran siempre sobre la última.<br><br>**Huarcaya Matias, Gilbert Alonso**<br>*AV1*<br>Promoví el trabajo colaborativo integrando la información obtenida del análisis competitivo, las entrevistas y los artefactos de Needfinding. Organicé los resultados obtenidos para que sirvieran como base de las decisiones posteriores del equipo. Además, desarrollé de manera estructurada los artefactos de EventStorming y Domain-Driven Design, y unifiqué el formato de figuras y la bibliografía bajo normas APA 7, contribuyendo a mantener consistencia en el informe grupal.<br><br>*TB1*<br>Trabajé de manera conjunta con Sandra Paula en los wireframes, mock-ups y prototipos de las aplicaciones, integrando nuestros aportes en el diseño de ZenRoom. Documenté los líderes y colaboradores por aspecto y los Team Collaboration Insights del Sprint 1, contribuyendo a hacer visibles las responsabilidades y la participación de los integrantes. Estas actividades facilitaron la articulación del trabajo de diseño con los objetivos y tareas de la entrega.<br><br>*AV2*<br>Cumplí las metas del sprint conectando la Mobile Application a la Cloud API desplegada al inicio del periodo, según lo acordado en la retrospectiva para dejar atrás el modo demostración. Coordiné con el líder de Web Services el consumo de los endpoints de análisis para que la aplicación presentara las respuestas reales del servicio, y colaboré en las pruebas y el despliegue. Con ello el semáforo de confort, el detalle de la sala y el perfil horario se verificaron sobre las aplicaciones desplegadas, como establecía la meta del sprint.<br><br>*TB2*<br>Organicé el trabajo del sprint en pull requests por repositorio, cada uno con sus pruebas y una descripción de qué cambia y cómo se comprobó, para que el equipo pudiera revisarlos. Integré la segunda ronda (cloud-api #32, edge-api #13, web #14 a #17, móvil #9 a #11 y landing #2 a #4) y los releases hacia main (cloud-api #34, edge-api #14, web #18 y móvil #12). Integré también la tercera ronda (cloud-api #35 y #37, edge-api #15, web #19, móvil #13 y landing #5) y sus releases hacia main (cloud-api #36, edge-api #16, web #20 y móvil #14), y documenté en el Sprint Backlog 3 el estado de cada tarea con su historia.<br><br>**Lang Nassi, Werner Khalil**<br>*AV1*<br>Contribuí al cumplimiento de los objetivos del equipo mediante la investigación de los antecedentes y la problemática, brindando información necesaria para delimitar correctamente el problema abordado. También organicé los requisitos mediante Epics y User Stories con criterios de aceptación en formato Gherkin, facilitando que el equipo contara con requisitos claros y verificables para planificar las siguientes actividades del proyecto.<br><br>*TB1*<br>Apoyé la planificación de las tareas mediante el Sprint Planning 1 y la elaboración del Sprint Backlog 1 junto con Giancarlo. Documenté la gestión del código fuente, las convenciones de programación y la configuración de despliegue para proporcionar pautas comunes de trabajo. Además, desarrollé los wireflow diagrams y colaboré en las evidencias de la suite de pruebas, contribuyendo a organizar los recorridos de las aplicaciones y la revisión de los resultados del sprint.<br><br>*AV2*<br>Cumplí el objetivo de dejar la Cloud API desplegada al inicio del sprint para que las aplicaciones la consuman desde el principio, según lo acordado en la retrospectiva del Sprint 1. Automatizé la ejecución de la suite de pruebas en cada pull request y el despliegue continuo desde cada release, dando al equipo un camino común y verificable para integrar cambios. Resolví junto a los integrantes involucrados las incidencias del despliegue —la identidad administrada, la clave de firma en PKCS#8 y la credencial federada—, documentándolas para referencia futura del equipo.<br><br>*TB2*<br>En el Sprint Planning 3 asumí las tareas de instalación en el local y de distribución de la aplicación móvil. Coordiné con la líder de la prueba del dispositivo y con el líder de la Cloud API la credencial y la configuración del Edge, de modo que la cadena completa quedara funcionando fuera del entorno de desarrollo.<br><br>**Llamccaya Arone, Juan Paul**<br>*AV1*<br>Apoyé la planificación del trabajo mediante la elaboración del Lean UX Canvas y el refinamiento de las User Stories y Technical Stories. Estas actividades permitieron mejorar la definición de los requisitos antes de continuar con las siguientes etapas del proyecto. Asimismo, colaboré en la recolección de información mediante una entrevista al primer segmento objetivo, incorporando la perspectiva de los usuarios al análisis realizado por el equipo.<br><br>*TB1*<br>Contribuí al cumplimiento de los objetivos de TB1 mediante el diseño y desarrollo de la Landing Page y la documentación de sus wireframes y mock-up. Definí los metadatos SEO y los sistemas de búsqueda y navegación para organizar el acceso al contenido de la solución. Estos entregables complementaron el trabajo de los demás integrantes y aportaron una base para presentar ZenRoom de manera coherente con las necesidades de sus segmentos objetivo.<br><br>*AV2*<br>Apoyé el cumplimiento de la meta del sprint entregando el dispositivo y la Edge API que producen las mediciones que consume el resto de los productos. Trabajé según la matriz de liderazgo y colaboración del sprint, asumiendo las tareas principales del aspecto IoT Device & Edge API y las de apoyo en los demás aspectos. La entrega temprana del Edge y de sus latidos permitió que los Web Services, la Web Application y la Mobile Application desarrollaran y verificaran sus historias con datos reales dentro del plazo acordado.<br><br>*TB2*<br>Cumplí las tareas de la Landing Page acordadas en el Sprint Planning 3 y coordiné con el equipo los enlaces a la Web Application, al APK y a las redes sociales para que la página reflejara el estado real del producto. Verifiqué la página publicada después de cada cambio.<br><br>**Luyo Correa, Sandra Paula**<br>*AV1*<br>Contribuí a crear un entorno organizado y colaborativo mediante la creación del repositorio del informe y la definición de una estructura documental común para el equipo. También participé en la recolección de información realizando dos entrevistas, una por cada segmento objetivo, y documenté las capas de los bounded contexts para facilitar la comprensión de la arquitectura entre los integrantes. Además, consolidé parte importante del keynote, integrando los aportes desarrollados y contribuyendo al cumplimiento de los objetivos establecidos para AV1.<br><br>*TB1*<br>Colaboré con Gilbert en el desarrollo de los wireframes, mock-ups y prototipos de las aplicaciones, integrando el trabajo de ambos en los entregables de diseño. Actualicé el registro de versiones para mantener la trazabilidad de las modificaciones del informe y redacté el Student Outcome y las conclusiones de TB1. De esta manera, contribuí a consolidar los aportes de los integrantes y a documentar el cumplimiento de los objetivos de la entrega.<br><br>*AV2*<br>Cumplí las historias de la Web Application consumiendo los endpoints implementados por el aspecto de Web Services, coordinando con su líder el formato de las respuestas y las traducciones al español de las claves de los hallazgos. Mantuve el trabajo por ramas y pull requests, y verifiqué las pantallas del administrador contra el servicio desplegado en Azure. Con ello la aplicación del administrador quedó operando con mediciones reales al cierre del sprint, cumpliendo lo establecido en la planificación.<br><br>*TB2*<br>En el Sprint Planning 3 acordé con el equipo la prueba del dispositivo físico como condición para cerrar el sprint y la ejecuté siguiendo la lista de aceptación compartida. Coordiné con el líder de Configuration & Deployment la conexión del dispositivo con la Edge del local y compartí el registro de la prueba con todo el equipo.<br><br>**Solis Santa Cruz, Giancarlo Rafael**<br>*AV1*<br>Contribuí al trabajo colaborativo mediante la definición de los segmentos objetivo y la elaboración de una plantilla común para mantener uniformidad en los perfiles de los integrantes. También participé en una entrevista correspondiente al primer segmento y colaboré en el Impact Mapping, ayudando a relacionar las necesidades identificadas con los objetivos del negocio y las funcionalidades planteadas para la solución.<br><br>*TB1*<br>Colaboré con Werner en la elaboración del Sprint Backlog 1 y las evidencias de la suite de pruebas, apoyando la organización de tareas y la revisión del trabajo realizado. Desarrollé los user flow diagrams y reuní las evidencias de desarrollo, ejecución, documentación de servicios y despliegue del Sprint 1. Estos aportes facilitaron que el equipo contara con información común para presentar y revisar los resultados de TB1.<br><br>*AV2*<br>Acompañé cada rebanada vertical con sus pruebas dentro del mismo flujo de pull requests, de modo que la suite se ejecutara automáticamente antes de integrar cada cambio. Registré los resultados como evidencia de la revisión del sprint y verifiqué los endpoints contra una base de datos PostgreSQL 18 con un día simulado de tres salas, y después contra el servicio desplegado en Azure. Estas verificaciones permitieron al equipo comprobar los criterios de aceptación de las 17 historias comprometidas para la entrega AV2.<br><br>*TB2*<br>Organicé las pruebas de aceptación por historia según el Sprint Backlog 3 y compartí sus resultados con el equipo para decidir qué historias pasaban a Done. Con ello el cierre del sprint se basó en evidencia verificable sobre las aplicaciones desplegadas. | Durante AV1, establecimos una dinámica colaborativa basada en la distribución de responsabilidades, integración de aportes y cumplimiento de los objetivos definidos para la entrega. Las actividades desarrolladas de manera complementaria permitieron que los resultados de cada integrante sirvieran como insumo para el trabajo de los demás, manteniendo una organización común y contribuyendo al cumplimiento de las metas establecidas.<br><br>Durante TB1, organizamos el trabajo mediante la planificación del Sprint 1, la elaboración del backlog y la distribución de responsabilidades de diseño, configuración y documentación. Las guías de estilo, los diagramas de flujo y los prototipos aportaron referencias comunes para las aplicaciones y la Landing Page. La colaboración en diseño y pruebas, junto con los registros de participación y las evidencias del sprint, permitió integrar los aportes de los seis integrantes y sustentar los objetivos alcanzados en esta entrega.<br><br>Durante AV2, planificamos el Sprint 2 con una meta explícita y un compromiso de 85 Story Points en 17 historias, y aplicamos las mejoras acordadas en la retrospectiva del Sprint 1: integrar en main solo con merge commit, desplegar la Cloud API al inicio del sprint y medir la velocity en Story Points. La matriz de liderazgo y colaboración, el trabajo por pull requests con la suite de pruebas automatizada en cada integración y las evidencias de desarrollo, pruebas y despliegue permitieron verificar los criterios de aceptación sobre las aplicaciones desplegadas y cumplir los objetivos de la entrega.<br><br>Durante TB2, planificamos el Sprint 3 a partir de la revisión de la entrega AV2 y aplicamos las mejoras acordadas en la retrospectiva: el tablero actualizado al cierre del sprint, la integración por pull requests, la publicación de versiones desde main y la prueba del dispositivo real. La coordinación del orden de integración y de las pruebas permitió cerrar el sprint con las historias verificadas sobre las aplicaciones desplegadas. |
 
 <hr>
 
@@ -1325,8 +1359,8 @@ En esta sección se presentan las Epics y User Stories que reflejan las necesida
 | US02 | Explorar funcionalidades del producto | Como visitante del segmento administrador, quiero explorar las funcionalidades de la solución, para evaluar qué aporta a la operación de mi local. | **Escenario 1: Descripción de las funcionalidades**<br>Dado que el visitante navega a la sección de funcionalidades<br>Cuando el contenido se presenta<br>Entonces el sistema describe el monitoreo acústico y térmico por sala, las alertas y la analítica histórica<br><br>**Escenario 2: Detalle de una funcionalidad**<br>Dado que el visitante selecciona una funcionalidad<br>Cuando el sistema despliega su detalle<br>Entonces el sistema presenta la descripción completa de la funcionalidad seleccionada | 1 |
 | US03 | Conocer la aplicación móvil | Como visitante del segmento miembro, quiero conocer las capacidades de la aplicación móvil, para entender cómo me ayuda a encontrar una sala adecuada antes de reservar. | **Escenario 1: Capacidades de la aplicación**<br>Dado que el visitante accede a la sección de la aplicación móvil<br>Cuando el contenido se presenta<br>Entonces el sistema describe el mapa de salas con el semáforo de confort y el histórico de tranquilidad por hora<br><br>**Escenario 2: Garantía de privacidad en la aplicación**<br>Dado que el visitante revisa la sección de la aplicación móvil<br>Cuando consulta el contenido<br>Entonces el sistema indica que la aplicación no graba audio y solo muestra el nivel de ruido medido | 1 |
 | US04 | Verificar el compromiso de privacidad | Como visitante, quiero conocer el tratamiento que la solución da a las conversaciones, para evaluar la privacidad antes de adoptar el producto. | **Escenario 1: Declaración de privacidad**<br>Dado que el visitante accede a la sección de privacidad<br>Cuando el contenido se presenta<br>Entonces el sistema indica que el audio se procesa dentro del propio dispositivo y nunca se graba, almacena ni transmite<br><br>**Escenario 2: Accesibilidad permanente de la declaración**<br>Dado que el visitante consulta cualquier sección del sitio<br>Cuando revisa el contenido<br>Entonces el sistema mantiene la declaración de privacidad accesible desde el pie de página | 1 |
-| US05 | Consultar los planes disponibles | Como visitante del segmento administrador, quiero consultar los planes y el modelo de contratación, para estimar la inversión por sala antes de contactar al equipo comercial. | **Escenario 1: Presentación de los planes**<br>Dado que el visitante accede a la sección de planes<br>Cuando el contenido se presenta<br>Entonces el sistema muestra los planes disponibles con sus características y condiciones de contratación<br><br>**Escenario 2: Comparación entre planes**<br>Dado que el visitante compara los planes presentados<br>Cuando revisa cada uno<br>Entonces el sistema identifica qué funcionalidades incluye cada plan | 1 |
-| US06 | Solicitar una demostración | Como visitante del segmento administrador, quiero solicitar una demostración del producto, para recibir un diagnóstico de las condiciones reales de mi local. | **Escenario 1: Solicitud registrada**<br>Dado que el visitante completa el formulario de contacto con datos válidos<br>Cuando envía la solicitud<br>Entonces el sistema registra la solicitud y confirma su recepción<br><br>**Escenario 2: Solicitud con datos inválidos**<br>Dado que el visitante envía el formulario con un correo con formato inválido o campos obligatorios vacíos<br>Cuando confirma el envío<br>Entonces el sistema informa el error, no registra la solicitud y conserva los datos ingresados | 1 |
+| US05 | Conocer el modelo de contratación | Como visitante del segmento administrador, quiero conocer el modelo de contratación y el alcance del servicio, para preparar el acuerdo con el equipo comercial. | **Escenario 1: Modelo de contratación**<br>Dado que el visitante accede a la sección de contratación<br>Cuando el contenido se presenta<br>Entonces el sistema informa que el servicio se contrata mediante un acuerdo comercial por local con SenseWork<br><br>**Escenario 2: Alcance del servicio**<br>Dado que el visitante revisa la sección de contratación<br>Cuando lee el alcance del acuerdo<br>Entonces el sistema identifica las funcionalidades que incluye el servicio y el canal para iniciar el acuerdo | 1 |
+| US06 | Solicitar una demostración | Como visitante del segmento administrador, quiero solicitar una demostración del producto, para recibir un diagnóstico de las condiciones reales de mi local. | **Escenario 1: Solicitud por correo**<br>Dado que el visitante elige solicitar una demostración<br>Cuando selecciona la opción en la Landing Page<br>Entonces el sistema abre su cliente de correo con el destinatario de SenseWork, el asunto y los datos que debe completar<br><br>**Escenario 2: Coordinación de la demostración**<br>Dado que el visitante envía el correo con los datos de su local<br>Cuando el equipo comercial lo recibe<br>Entonces la demostración se acuerda por correo, sin registrar datos del visitante en la Landing Page | 1 |
 | US07 | Resolver dudas frecuentes | Como visitante, quiero consultar las preguntas frecuentes del producto, para resolver dudas de instalación, costo y privacidad sin contactar al equipo comercial. | **Escenario 1: Agrupación por temática**<br>Dado que el visitante accede a la sección de preguntas frecuentes<br>Cuando el contenido se presenta<br>Entonces el sistema agrupa las preguntas por temática (instalación, costo, privacidad y medición)<br><br>**Escenario 2: Respuesta desplegada**<br>Dado que el visitante selecciona una pregunta<br>Cuando el sistema despliega la respuesta<br>Entonces el sistema muestra el texto completo de la respuesta correspondiente | 1 |
 | US08 | Registrarse como administrador | Como administrador de coworking, quiero registrarme en la plataforma con los datos de mi organización, para acceder al panel de gestión de mi espacio. | **Escenario 1: Registro exitoso**<br>Dado que el administrador envía un registro con datos válidos<br>Cuando el sistema procesa la solicitud<br>Entonces el sistema crea la cuenta, confirma el registro y habilita el acceso al panel de gestión<br><br>**Escenario 2: Registro rechazado**<br>Dado que el administrador envía un registro con un correo ya registrado o con campos obligatorios incompletos<br>Cuando el sistema procesa el registro<br>Entonces el sistema rechaza el registro e informa la causa sin crear la cuenta | 2 |
 | US09 | Iniciar sesión en la plataforma | Como administrador o miembro del coworking, quiero iniciar sesión con mis credenciales, para acceder únicamente a las funciones correspondientes a mi rol. | **Escenario 1: Inicio de sesión exitoso**<br>Dado que el usuario envía credenciales válidas<br>Cuando el sistema las verifica<br>Entonces el sistema emite un token de acceso con el rol del usuario y habilita las funciones de su rol<br><br>**Escenario 2: Credenciales inválidas**<br>Dado que el usuario envía credenciales inválidas<br>Cuando el sistema las verifica<br>Entonces el sistema rechaza el acceso sin revelar cuál credencial es incorrecta<br><br>**Escenario 3: Token expirado**<br>Dado que el usuario presenta un token expirado<br>Cuando solicita un recurso protegido<br>Entonces el sistema rechaza la solicitud y exige una nueva autenticación | 2 |
@@ -1349,11 +1383,11 @@ En esta sección se presentan las Epics y User Stories que reflejan las necesida
 | US26 | Generar reportes históricos por sala | Como administrador de coworking, quiero generar un reporte histórico por sala, para evidenciar las condiciones del espacio ante clientes o dirección. | **Escenario 1: Reporte generado**<br>Dado que el administrador solicita un reporte de una sala para un período con datos<br>Cuando el sistema lo genera<br>Entonces el reporte incluye los indicadores del período y la comparación contra los umbrales configurados<br><br>**Escenario 2: Exportación del reporte**<br>Dado que el reporte fue generado<br>Cuando el administrador lo requiere<br>Entonces el sistema permite exportarlo para su distribución | 8 |
 | US27 | Reportar una molestia ambiental | Como miembro del coworking, quiero reportar una molestia acústica o térmica desde la aplicación, para que el administrador conozca el problema aunque la medición no lo refleje. | **Escenario 1: Reporte registrado**<br>Dado que el miembro envía un reporte con la sala, el tipo de molestia y el instante<br>Cuando el sistema lo procesa<br>Entonces el sistema registra el reporte y lo contrasta con la medición registrada en ese instante<br><br>**Escenario 2: Reporte marcado como discrepancia**<br>Dado que la medición del instante reportado se encuentra dentro del umbral<br>Cuando el sistema registra el reporte<br>Entonces el sistema lo marca como discrepancia entre percepción y medición<br><br>**Escenario 3: Reporte incompleto**<br>Dado que el reporte carece de campos obligatorios<br>Cuando el sistema lo valida<br>Entonces el sistema rechaza el envío e informa el error | 9 |
 | US28 | Consultar los reportes de disconfort del local | Como administrador de coworking, quiero consultar los reportes de disconfort de mi local, para priorizar las intervenciones según la experiencia real de los miembros. | **Escenario 1: Reportes presentados**<br>Dado que existen reportes de disconfort en el local<br>Cuando el administrador los consulta<br>Entonces el sistema presenta cada reporte con su sala, tipo de molestia, instante y la medición contrastada<br><br>**Escenario 2: Filtrado de reportes**<br>Dado que el administrador filtra los reportes por sala o por estado de discrepancia<br>Cuando el sistema procesa el filtro<br>Entonces el sistema presenta únicamente los reportes que cumplen el criterio | 9 |
-| US29 | Consultar la ocupación de una sala | Como miembro del coworking, quiero conocer la cantidad de personas presentes en una sala, para elegir un espacio adecuado para mi actividad. | **Escenario 1: Ocupación disponible**<br>Dado que una sala dispone de una medición vigente de ocupación<br>Cuando el miembro consulta el estado de la sala<br>Entonces el sistema informa la cantidad de personas detectadas<br><br>**Escenario 2: Actualización de ocupación**<br>Dado que cambia la cantidad de personas presentes en una sala<br>Cuando el sistema recibe una nueva medición válida<br>Entonces el sistema actualiza la cantidad de personas registrada<br><br>**Escenario 3: Ocupación no disponible**<br>Dado que una sala no dispone de una medición vigente de ocupación<br>Cuando el miembro consulta el estado de la sala<br>Entonces el sistema informa que la ocupación no está disponible | 6 |
+| US29 | Consultar la ocupación de una sala | Como miembro del coworking, quiero conocer la cantidad de personas presentes en una sala, para elegir un espacio adecuado para mi actividad. | **Escenario 1: Ocupación disponible**<br>Dado que una sala dispone de una medición vigente de ocupación<br>Cuando el miembro consulta el estado de la sala<br>Entonces el sistema informa la cantidad de personas que el administrador registró para la sala cuando está ocupada, o cero si está libre<br><br>**Escenario 2: Actualización de ocupación**<br>Dado que el sensor de presencia detecta que la sala pasó de libre a ocupada o de ocupada a libre<br>Cuando el sistema recibe una nueva medición válida<br>Entonces el sistema actualiza la cantidad de personas registrada<br><br>**Escenario 3: Ocupación no disponible**<br>Dado que una sala no dispone de una medición vigente de ocupación<br>Cuando el miembro consulta el estado de la sala<br>Entonces el sistema informa que la ocupación no está disponible | 6 |
 | US30 | Consultar las condiciones ambientales actuales | Como miembro del coworking, quiero consultar las condiciones ambientales actuales de una sala, para determinar si el espacio es adecuado para mi actividad. | **Escenario 1: Mediciones disponibles**<br>Dado que una sala dispone de mediciones recientes<br>Cuando el miembro consulta sus condiciones ambientales<br>Entonces el sistema informa el nivel sonoro, la temperatura y la humedad registrados<br><br>**Escenario 2: Datos no vigentes**<br>Dado que una medición supera el período establecido de vigencia<br>Cuando el miembro consulta las condiciones de la sala<br>Entonces el sistema identifica la medición como no vigente<br><br>**Escenario 3: Sin mediciones**<br>Dado que una sala no dispone de mediciones registradas<br>Cuando el miembro consulta sus condiciones<br>Entonces el sistema informa que no existen datos disponibles | 6 |
 | US31 | Consultar el detalle de una sala | Como miembro del coworking, quiero consultar el detalle de una sala, para evaluar sus condiciones antes de utilizarla. | **Escenario 1: Información completa**<br>Dado que la sala dispone de mediciones vigentes<br>Cuando el miembro consulta su detalle<br>Entonces el sistema informa sus indicadores acústicos, térmicos, de humedad y ocupación<br><br>**Escenario 2: Información parcial**<br>Dado que uno de los indicadores no dispone de una medición vigente<br>Cuando el miembro consulta el detalle<br>Entonces el sistema identifica dicho indicador como no disponible | 6 |
 | US32 | Consultar salas según ocupación | Como miembro del coworking, quiero consultar las salas según su nivel de ocupación, para seleccionar un espacio compatible con mi actividad. | **Escenario 1: Condición de ocupación**<br>Dado que existen salas con información vigente de ocupación<br>Cuando el miembro establece una condición de ocupación<br>Entonces el sistema presenta las salas que cumplen dicha condición<br><br>**Escenario 2: Sin coincidencias**<br>Dado que ninguna sala cumple la condición de ocupación<br>Cuando el sistema procesa la consulta<br>Entonces el sistema informa que no existen salas coincidentes | 6 |
-| US33 | Supervisar la ocupación del local | Como administrador de coworking, quiero conocer la cantidad de personas presentes en las salas de mi local, para supervisar el uso de los espacios. | **Escenario 1: Ocupación registrada**<br>Dado que las salas disponen de mediciones vigentes de ocupación<br>Cuando el administrador consulta el estado del local<br>Entonces el sistema informa la cantidad de personas registrada para cada sala<br><br>**Escenario 2: Cambio de ocupación**<br>Dado que cambia la cantidad de personas de una sala<br>Cuando el sistema recibe una nueva medición<br>Entonces el sistema actualiza la ocupación registrada<br><br>**Escenario 3: Datos no vigentes**<br>Dado que una sala deja de recibir mediciones dentro del período establecido<br>Cuando el administrador consulta su ocupación<br>Entonces el sistema identifica la información como no vigente | 6 |
+| US33 | Supervisar la ocupación del local | Como administrador de coworking, quiero conocer la cantidad de personas presentes en las salas de mi local, para supervisar el uso de los espacios. | **Escenario 1: Ocupación registrada**<br>Dado que las salas disponen de mediciones vigentes de ocupación<br>Cuando el administrador consulta el estado del local<br>Entonces el sistema informa para cada sala la cantidad de personas que el administrador registró cuando está ocupada, o cero si está libre<br><br>**Escenario 2: Cambio de ocupación**<br>Dado que cambia la presencia detectada en una sala o la cantidad de personas registrada por el administrador<br>Cuando el sistema recibe una nueva medición<br>Entonces el sistema actualiza la ocupación registrada<br><br>**Escenario 3: Datos no vigentes**<br>Dado que una sala deja de recibir mediciones dentro del período establecido<br>Cuando el administrador consulta su ocupación<br>Entonces el sistema identifica la información como no vigente | 6 |
 | US34 | Consultar el estado de los dispositivos | Como administrador de coworking, quiero conocer el estado operativo de los dispositivos IoT, para detectar fallas de medición en las salas. | **Escenario 1: Dispositivo operativo**<br>Dado que un dispositivo continúa enviando mediciones válidas<br>Cuando el sistema verifica su estado<br>Entonces el sistema identifica el dispositivo como operativo<br><br>**Escenario 2: Dispositivo desconectado**<br>Dado que un dispositivo deja de enviar información durante el período establecido<br>Cuando el sistema verifica su estado<br>Entonces el sistema identifica el dispositivo como fuera de línea<br><br>**Escenario 3: Dispositivo recuperado**<br>Dado que un dispositivo fuera de línea vuelve a enviar mediciones válidas<br>Cuando el sistema recibe la nueva comunicación<br>Entonces el sistema actualiza el estado del dispositivo como operativo | 7 |
 | US35 | Consultar el estado de conectividad de una sala | Como administrador de coworking, quiero conocer si una sala recibe mediciones correctamente, para distinguir un problema ambiental de una falla de comunicación. | **Escenario 1: Comunicación activa**<br>Dado que el dispositivo asociado a la sala envía mediciones vigentes<br>Cuando el administrador consulta el estado de la sala<br>Entonces el sistema identifica la comunicación como activa<br><br>**Escenario 2: Comunicación interrumpida**<br>Dado que el dispositivo deja de reportar durante el período establecido<br>Cuando el sistema evalúa su estado<br>Entonces el sistema identifica la comunicación como interrumpida | 7 |
 | US36 | Consultar el historial de alertas | Como administrador de coworking, quiero consultar las alertas ocurridas en mis salas, para identificar problemas recurrentes y evaluar su atención. | **Escenario 1: Historial disponible**<br>Dado que existen alertas registradas para un local<br>Cuando el administrador consulta el historial<br>Entonces el sistema informa las alertas con su sala, indicador, período y estado<br><br>**Escenario 2: Sin alertas**<br>Dado que un local no tiene alertas registradas para el período consultado<br>Cuando el administrador consulta el historial<br>Entonces el sistema informa que no existen alertas | 7 |
@@ -1361,8 +1395,7 @@ En esta sección se presentan las Epics y User Stories que reflejan las necesida
 | US38 | Comparar condiciones entre salas | Como administrador de coworking, quiero comparar las condiciones ambientales de mis salas, para identificar cuáles requieren atención prioritaria. | **Escenario 1: Comparación disponible**<br>Dado que varias salas tienen mediciones vigentes<br>Cuando el administrador solicita una comparación<br>Entonces el sistema permite determinar las diferencias entre sus indicadores ambientales<br><br>**Escenario 2: Datos insuficientes**<br>Dado que una sala no dispone de mediciones suficientes<br>Cuando el sistema realiza la comparación<br>Entonces el sistema identifica la ausencia de datos suficientes para esa sala | 8 |
 | US39 | Consultar el historial de ocupación | Como administrador de coworking, quiero consultar la evolución de la ocupación de una sala, para conocer cómo se utiliza el espacio a lo largo del tiempo. | **Escenario 1: Histórico disponible**<br>Dado que una sala dispone de registros históricos de ocupación<br>Cuando el administrador consulta un período determinado<br>Entonces el sistema informa la evolución de la ocupación durante el período<br><br>**Escenario 2: Histórico insuficiente**<br>Dado que una sala no tiene suficientes registros para el período solicitado<br>Cuando el administrador consulta el histórico<br>Entonces el sistema informa que los datos disponibles son insuficientes | 8 |
 | US40 | Consultar el estado general del local | Como administrador de coworking, quiero conocer el estado ambiental general de mi local, para identificar rápidamente las salas que requieren atención. | **Escenario 1: Salas con mediciones vigentes**<br>Dado que las salas cuentan con mediciones vigentes<br>Cuando el administrador consulta el estado general del local<br>Entonces el sistema determina el estado ambiental de cada sala<br><br>**Escenario 2: Salas fuera de condición**<br>Dado que una o más salas presentan indicadores fuera de sus umbrales<br>Cuando el sistema determina el estado general<br>Entonces el sistema identifica las salas que requieren atención | 6 |
-| US41 | Recuperar acceso a la cuenta | Como administrador o miembro, quiero restablecer mi contraseña mediante mi correo registrado, para recuperar el acceso sin revelar mis credenciales. | **Escenario 1: Solicitud privada**<br>Dado que una persona solicita recuperación con un correo válido<br>Cuando el sistema procesa la solicitud<br>Entonces confirma la recepción con el mismo mensaje exista o no la cuenta, y solo remite el enlace al correo registrado.<br><br>**Escenario 2: Restablecimiento válido**<br>Dado que el enlace contiene un token de un solo uso con vigencia de 15 minutos<br>Cuando la persona establece una contraseña válida dentro de su vigencia<br>Entonces se actualiza el hash, se invalida el token y la contraseña anterior deja de autenticar.<br><br>**Escenario 3: Token inválido**<br>Dado que el token está vencido, fue usado o no existe<br>Cuando se solicita el restablecimiento<br>Entonces el sistema rechaza la operación sin cambiar la contraseña. | 2 |
-| TS1 | Captura de mediciones en el dispositivo | Como developer, quiero que el dispositivo capture muestras de sonido, temperatura y humedad y consolide las ventanas de muestreo, para disponer de mediciones estables por sala. | **Escenario 1: Ventana de muestreo consolidada**<br>Dado que el dispositivo opera instalado en una sala<br>Cuando completa una ventana de muestreo<br>Entonces el dispositivo calcula el nivel sonoro de la ventana y descarta la muestra de audio en el propio dispositivo<br><br>**Escenario 2: El audio nunca se transmite**<br>Dado que el dispositivo procesa cualquier muestra de audio<br>Cuando calcula el nivel sonoro<br>Entonces ningún contenido de audio se transmite fuera del dispositivo | 4 |
+| TS1 | Captura de mediciones en el dispositivo | Como developer, quiero que el dispositivo capture muestras de sonido, temperatura y humedad y consolide las ventanas de muestreo, para disponer de mediciones estables por sala. | **Escenario 1: Ventana de muestreo consolidada**<br>Dado que el dispositivo opera instalado en una sala y lee la señal de su sensor de nivel sonoro, que en el prototipo se simula con un potenciómetro<br>Cuando completa una ventana de muestreo<br>Entonces el dispositivo calcula el nivel sonoro de la ventana y descarta la muestra de audio en el propio dispositivo<br><br>**Escenario 2: El audio nunca se transmite**<br>Dado que el dispositivo procesa cualquier muestra de audio<br>Cuando calcula el nivel sonoro<br>Entonces ningún contenido de audio se transmite fuera del dispositivo | 4 |
 | TS2 | Recepción y validación de lotes en la Edge | Como developer, quiero que la capa Edge reciba y valide los lotes de mediciones enviados por el dispositivo, para asegurar la calidad del dato antes de agregarlo. | **Escenario 1: Lote válido**<br>Dado que el dispositivo envía un lote de mediciones con formato válido<br>Cuando la capa Edge lo recibe<br>Entonces la Edge responde con confirmación de recepción y consolida las mediciones para su agregación<br><br>**Escenario 2: Lote inválido**<br>Dado que el dispositivo envía un lote con campos ausentes o valores fuera de rango físico<br>Cuando la capa Edge lo valida<br>Entonces la Edge rechaza el lote, informa el error y no lo incorpora a la agregación | 4 |
 | TS3 | Agregación por minuto y cálculo de indicadores | Como developer, quiero que la capa Edge consolide el agregado por minuto y calcule los indicadores normalizados, para producir LAeq y percentiles L10, L50 y L90 conforme a ISO 1996, y PMV y PPD conforme a ISO 7730. | **Escenario 1: Cierre del minuto por marca de agua**<br>Dado que la Edge recibió las mediciones de un minuto para una sala<br>Cuando el minuto cierra por la llegada de datos de un minuto posterior<br>Entonces la Edge publica el agregado con los indicadores acústicos y térmicos calculados conforme a las normas<br><br>**Escenario 2: Minuto sin cerrar**<br>Dado que un minuto no completó el cierre por marca de agua<br>Cuando el sistema evalúa su estado<br>Entonces la Edge no publica el agregado hasta que el minuto queda cerrado | 4 |
 | TS4 | Evaluación local de alertas | Como developer, quiero que la capa Edge evalúe los umbrales y levante las alertas localmente, para mantener la vigilancia del local sin depender de la conexión a internet. | **Escenario 1: Alerta local por superación sostenida**<br>Dado que la Edge mantiene los umbrales sincronizados de una sala<br>Cuando un indicador permanece fuera del umbral durante 5 minutos continuos<br>Entonces la Edge levanta la alerta en el local sin requerir conexión con la nube<br><br>**Escenario 2: Pico momentáneo**<br>Dado que un indicador supera el umbral solo de forma momentánea<br>Cuando la Edge evalúa la condición<br>Entonces la Edge no levanta alerta<br><br>**Escenario 3: Evaluación sin conexión**<br>Dado que el enlace con la nube está caído<br>Cuando la Edge procesa los agregados<br>Entonces la evaluación de umbrales continúa operando en el local | 4 |
@@ -1371,7 +1404,7 @@ En esta sección se presentan las Epics y User Stories que reflejan las necesida
 | TS7 | Autenticación y emisión de tokens | Como developer, quiero exponer los endpoints de registro y autenticación con emisión de token y roles, para proteger los recursos de la plataforma según el rol del emisor. | **Escenario 1: Registro exitoso**<br>Dado que un cliente envía un registro con datos válidos<br>Cuando la API procesa la petición<br>Entonces la API crea la cuenta y responde con estado 201<br><br>**Escenario 2: Autenticación exitosa**<br>Dado que un cliente envía credenciales válidas<br>Cuando la API las verifica<br>Entonces la API responde con estado 200 y un token de acceso que declara el rol del usuario<br><br>**Escenario 3: Credenciales o token inválidos**<br>Dado que un cliente envía credenciales inválidas o un token expirado<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 401 | 5 |
 | TS8 | Gestión de locales, salas y dispositivos | Como developer, quiero exponer los endpoints de administración de locales, salas, tipos de sala y dispositivos, para soportar la configuración del espacio desde el panel de gestión. | **Escenario 1: Creación exitosa**<br>Dado que un administrador autenticado envía una petición de creación con datos válidos<br>Cuando la API la procesa<br>Entonces la API responde con estado 201, el recurso creado y este queda disponible para su consulta<br><br>**Escenario 2: Recurso inexistente**<br>Dado que un cliente consulta un recurso inexistente<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 404<br><br>**Escenario 3: Petición no autorizada o inválida**<br>Dado que una petición carece de token o presenta datos inválidos<br>Cuando la API la procesa<br>Entonces la API responde con el estado 401 o 400 correspondiente sin alterar los datos | 5 |
 | TS9 | Configuración y sincronización de umbrales | Como developer, quiero exponer los endpoints de configuración de umbrales y su versión vigente, para que las capas Edge descarguen la configuración que rige la evaluación local. | **Escenario 1: Configuración vigente**<br>Dado que un administrador autenticado registra una configuración de umbrales válida<br>Cuando la API la procesa<br>Entonces la API la marca como vigente y queda disponible para su descarga por la Edge de ese local<br><br>**Escenario 2: Descarga por la capa Edge**<br>Dado que la capa Edge solicita la configuración vigente de sus salas<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 200 y los umbrales vigentes por sala<br><br>**Escenario 3: Configuración inválida**<br>Dado que la configuración enviada incumple las reglas de validación<br>Cuando la API la valida<br>Entonces la API responde con estado 400 sin modificar la configuración vigente | 5 |
-| TS10 | Consulta de mediciones y series por minuto | Como developer, quiero exponer los endpoints de consulta de agregados por sala y rango temporal, para soportar el semáforo de confort, el mapa de calor y las vistas de diagnóstico. | **Escenario 1: Consulta exitosa**<br>Dado que un cliente autenticado consulta una sala existente con un rango temporal válido<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 200 y la serie de agregados por minuto dentro del rango solicitado<br><br>**Escenario 2: Rango temporal inválido**<br>Dado que la consulta presenta un rango temporal inválido<br>Cuando la API la valida<br>Entonces la API responde con estado 400<br><br>**Escenario 3: Sala inexistente o ajena**<br>Dado que la consulta referencia una sala inexistente o ajena al local del solicitante<br>Cuando la API la procesa<br>Entonces la API responde con estado 404 | 5 |
+| TS10 | Consulta de mediciones y series por minuto | Como developer, quiero exponer los endpoints de consulta de agregados por sala y rango temporal, para soportar el semáforo de confort, el mapa de calor y las vistas de diagnóstico. | **Escenario 1: Consulta exitosa**<br>Dado que un cliente autenticado consulta una sala existente con un rango temporal válido<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 200 y la serie de agregados por minuto dentro del rango solicitado<br><br>**Escenario 2: Rango temporal inválido**<br>Dado que la consulta presenta un rango temporal inválido<br>Cuando la API la valida<br>Entonces la API responde con estado 400<br><br>**Escenario 3: Sala inexistente o ajena**<br>Dado que la consulta referencia una sala inexistente<br>Cuando la API la procesa<br>Entonces la API responde con estado 404 | 5 |
 | TS11 | Gestión de alertas | Como developer, quiero exponer los endpoints de consulta, reconocimiento y cierre de alertas, para soportar el flujo de atención desde el panel de gestión. | **Escenario 1: Alertas abiertas**<br>Dado que un administrador autenticado consulta las alertas abiertas de su local<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 200 y las alertas abiertas con su sala, indicador y severidad<br><br>**Escenario 2: Reconocimiento registrado**<br>Dado que el administrador reconoce una alerta abierta<br>Cuando la API procesa la petición<br>Entonces la API registra el reconocimiento con el responsable y el instante<br><br>**Escenario 3: Cierre por normalización**<br>Dado que el indicador de una alerta retorna al rango de forma sostenida<br>Cuando la API procesa la normalización<br>Entonces la API actualiza el estado de la alerta a cerrada | 5 |
 | TS12 | Cálculo de tendencias y correlaciones | Como developer, quiero exponer los endpoints de tendencias históricas y correlación con el clima exterior, para soportar la analítica de decisiones del administrador. | **Escenario 1: Tendencias con suficiente histórico**<br>Dado que un administrador autenticado solicita las tendencias de una sala con suficiente histórico<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 200 y la evolución de los indicadores del período<br><br>**Escenario 2: Datos insuficientes**<br>Dado que la sala no alcanza el mínimo de datos para el período solicitado<br>Cuando la API procesa la petición<br>Entonces la API responde indicando que no existe información suficiente<br><br>**Escenario 3: Servicio meteorológico no disponible**<br>Dado que la API solicita la observación meteorológica externa para contextualizar las mediciones<br>Cuando el servicio externo no responde<br>Entonces la API responde indicando la falta de contexto meteorológico sin degradar el resto de la respuesta | 5 |
 | TS13 | Registro y consulta de reportes de disconfort | Como developer, quiero exponer los endpoints de registro y consulta de reportes de disconfort, para capturar la percepción de los miembros y contrastarla con la medición. | **Escenario 1: Registro exitoso**<br>Dado que un miembro autenticado envía un reporte con sala, tipo de molestia e instante válidos<br>Cuando la API lo procesa<br>Entonces la API responde con estado 201, registra el reporte y lo contrasta con la medición registrada en ese instante<br><br>**Escenario 2: Reporte como discrepancia**<br>Dado que el reporte indica una molestia cuya medición se encuentra dentro del umbral<br>Cuando la API lo registra<br>Entonces la API almacena el reporte marcado como discrepancia entre percepción y medición<br><br>**Escenario 3: Reporte inválido**<br>Dado que el reporte carece de campos obligatorios<br>Cuando la API lo valida<br>Entonces la API responde con estado 400 sin registrarlo | 5 |
@@ -1387,17 +1420,13 @@ En esta sección se presentan las Epics y User Stories que reflejan las necesida
 | TS23 | Consulta del estado actual de una sala | Como developer, quiero exponer un endpoint para consultar el estado actual de una sala, para permitir que los consumidores obtengan sus indicadores ambientales y de ocupación. | **Escenario 1: Sala existente**<br>Dado que un cliente autenticado consulta una sala existente<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 200 y los indicadores vigentes de la sala<br><br>**Escenario 2: Sala inexistente**<br>Dado que un cliente consulta una sala inexistente<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 404<br><br>**Escenario 3: Cliente no autenticado**<br>Dado que un cliente no autenticado solicita información protegida<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 401 sin entregar los datos | 5 |
 | TS24 | Consulta del estado de los dispositivos | Como developer, quiero exponer un endpoint para consultar el estado de los dispositivos IoT, para permitir la detección de dispositivos fuera de línea. | **Escenario 1: Dispositivos registrados**<br>Dado que existen dispositivos asociados a un local<br>Cuando un cliente autorizado consulta su estado<br>Entonces la API responde con estado 200 y el estado operativo de cada dispositivo<br><br>**Escenario 2: Local inexistente**<br>Dado que se solicita el estado de un local inexistente<br>Cuando la API procesa la petición<br>Entonces la API responde con estado 404 | 5 |
 | TS25 | Registro de eventos de procesamiento | Como developer, quiero registrar los eventos relevantes del procesamiento de mediciones, para facilitar la trazabilidad y el diagnóstico de fallos del sistema. | **Escenario 1: Procesamiento exitoso**<br>Dado que la Edge procesa correctamente un lote de mediciones<br>Cuando finaliza el procesamiento<br>Entonces la Edge registra el evento con la sala y el período correspondiente<br><br>**Escenario 2: Error de procesamiento**<br>Dado que ocurre un error durante el procesamiento<br>Cuando el sistema detecta el error<br>Entonces el sistema registra el evento con la causa correspondiente | 4 |
-| TS26 | Evaluación y consolidación de eventos de alerta | Como developer, quiero consolidar eventos de alerta producidos en Edge y evaluar su persistencia temporal, para mantener un estado de alerta coherente entre borde y nube. | **Escenario 1: Apertura sostenida**<br>Dado que cinco minutos consecutivos completos superan el umbral vigente de una sala y métrica<br>Cuando la Edge evalúa la condición y el cloud recibe su evento mediante el contrato de eventos de alerta<br>Entonces responde 202 y conserva una alerta con event_id, sala, métrica, valor, umbral e instante.<br><br>**Escenario 2: Idempotencia**<br>Dado que el mismo event_id se reenvía<br>Cuando el receptor lo procesa<br>Entonces responde 202 sin crear otra alerta ni otra notificación.<br><br>**Escenario 3: Normalización**<br>Dado que existen cinco minutos consecutivos dentro del umbral<br>Cuando se recibe el evento de normalización<br>Entonces se cierra la alerta preservando su historial; un evento antiguo no reabre una alerta cerrada.<br><br>**Escenario 4: Fallo de contrato**<br>Dado que el request omite campos o carece de autorización de máquina<br>Cuando se valida<br>Entonces devuelve 400 para datos inválidos, 401 sin autenticación o 403 sin scope, sin cambiar el estado. | 7 |
-| TS27 | Emisión fiable de notificaciones de alerta | Como developer, quiero emitir notificaciones a partir de alertas persistidas con una cola transaccional, para informar al administrador sin pérdidas ni duplicados por reintento. | **Escenario 1: Emisión**<br>Dado que se confirma la creación de una alerta<br>Cuando el handler de AlertRaised registra la notificación pendiente y el despachador la procesa<br>Entonces el administrador destinatario recibe una notificación con sala, métrica, severidad, instante y alert_id.<br><br>**Escenario 2: Fallo de entrega**<br>Dado que el proveedor no confirma el envío<br>Cuando se ejecuta el intento<br>Entonces la notificación permanece pendiente, conserva su identificador y registra el error para reintento; no se marca entregada.<br><br>**Escenario 3: Repetición**<br>Dado que el evento ya tiene una notificación confirmada<br>Cuando se vuelve a consumir<br>Entonces no se registra una segunda notificación lógica. | 7 |
-| TS28 | API y token de recuperación de contraseña | Como developer, quiero implementar la solicitud y confirmación de recuperación con tokens de un solo uso, para soportar US41 sin exponer cuentas ni contraseñas. | **Escenario 1: Solicitud**<br>Dado que POST /api/v1/auth/password-reset-requests recibe un correo sintácticamente válido<br>Cuando el handler procesa la solicitud<br>Entonces devuelve 202 exista o no la cuenta; para una cuenta existente almacena solo el hash de un token con vigencia de 15 minutos y solicita su envío.<br><br>**Escenario 2: Confirmación**<br>Dado que POST /api/v1/auth/password-resets recibe token vigente y contraseña válida<br>Cuando se confirma el cambio<br>Entonces devuelve 204, persiste el hash de la contraseña e invalida el token en una misma transacción.<br><br>**Escenario 3: Rechazo**<br>Dado que el token es inválido, vencido o reutilizado<br>Cuando se confirma<br>Entonces devuelve 400 sin cambiar la cuenta; el envío fallido queda pendiente de reintento y los logs no contienen el token en claro. | 2 |
-| TS29 | Rotación y revocación de credenciales de máquina | Como developer, quiero sustituir y revocar credenciales API con control de scopes, para renovar el acceso de Edge sin mantener una clave comprometida. | **Escenario 1: Rotación autorizada**<br>Dado que un ADMIN solicita POST /api/v1/credentials/{id}/rotations para una credencial existente<br>Cuando el handler confirma la operación<br>Entonces devuelve 201, revela la nueva clave una única vez, persiste solo su hash y conserva scopes sin ampliarlos.<br><br>**Escenario 2: Revocación**<br>Dado que la nueva credencial se activó<br>Cuando se completa la sustitución transaccional<br>Entonces la clave anterior queda inactiva y su uso devuelve 401, mientras la nueva funciona solo con sus scopes.<br><br>**Escenario 3: Acceso o identidad inválidos**<br>Dado que el solicitante no es ADMIN o la credencial no existe<br>Cuando intenta rotarla<br>Entonces recibe 403 o 404 respectivamente y no se emite ninguna clave. | 2 |
 
 <a id="32-impact-mapping"></a>
 ## 3.2. Impact Mapping.
 
 El Impact Mapping conecta las metas del negocio con las funcionalidades que se construyen, pasando por las personas que pueden hacerlas posibles y por el cambio de comportamiento que se espera de ellas. Se elabora a partir de las fichas de User Persona de la sección 2.3.1, y su lectura es siempre la misma cadena de preguntas: **por qué** perseguimos esta meta, **quién** puede ayudarnos a alcanzarla, **cómo** tendría que comportarse de forma distinta, y **qué** podemos construir para provocar ese cambio.
 
-<p align="center"><em>Figura 9.</em> Impact Map de la solución ZenRoom, elaborado en UXPressia.</p>
+<p align="center"><em>Figura 9.</em> Impact Map de la solución ZenRoom.</p>
 
 <p align="center">
   <img src="assets/impact-map/impact-map-confort-ambiental.png" alt="Impact Map de la solución de confort ambiental" width="900">
@@ -1418,7 +1447,7 @@ Las metas se enuncian siguiendo los criterios SMART, de modo que cada una indica
 
 | Business Goal | Actor (User Persona) | Impact — ¿cómo tendría que comportarse? | Deliverable — ¿qué construimos? | User Stories |
 |:---|:---|:---|:---|:---|
-| **BG1** | Martín Salazar, administrador de sede | Que reconozca el problema como medible y no como una percepción subjetiva, y solicite una demostración | Landing Page con la propuesta de valor, el modelo de contratación y un formulario de contacto | **US01:** Como visitante del segmento administrador, quiero comprender la propuesta de valor de ZenRoom al ingresar al sitio, para determinar si resuelve la problemática de confort de mi espacio de trabajo.<br><br>**US02:** Como visitante del segmento administrador, quiero explorar las funcionalidades de la solución, para evaluar qué aporta a la operación de mi local.<br><br>**US05:** Como visitante del segmento administrador, quiero consultar los planes y el modelo de contratación, para estimar la inversión por sala antes de contactar al equipo comercial.<br><br>**US06:** Como visitante del segmento administrador, quiero solicitar una demostración del producto, para recibir un diagnóstico de las condiciones reales de mi local.<br><br>**US07:** Como visitante, quiero consultar las preguntas frecuentes del producto, para resolver dudas de instalación, costo y privacidad sin contactar al equipo comercial. |
+| **BG1** | Martín Salazar, administrador de sede | Que reconozca el problema como medible y no como una percepción subjetiva, y solicite una demostración | Landing Page con la propuesta de valor, el modelo de contratación y un formulario de contacto | **US01:** Como visitante del segmento administrador, quiero comprender la propuesta de valor de ZenRoom al ingresar al sitio, para determinar si resuelve la problemática de confort de mi espacio de trabajo.<br><br>**US02:** Como visitante del segmento administrador, quiero explorar las funcionalidades de la solución, para evaluar qué aporta a la operación de mi local.<br><br>**US05:** Como visitante del segmento administrador, quiero conocer el modelo de contratación y el alcance del servicio, para preparar el acuerdo con el equipo comercial.<br><br>**US06:** Como visitante del segmento administrador, quiero solicitar una demostración del producto, para recibir un diagnóstico de las condiciones reales de mi local.<br><br>**US07:** Como visitante, quiero consultar las preguntas frecuentes del producto, para resolver dudas de instalación, costo y privacidad sin contactar al equipo comercial. |
 | **BG1** | Martín Salazar | Que confíe en que la solución no graba conversaciones | Declaración del compromiso de privacidad en el Landing Page y en las aplicaciones, sustentada en el procesamiento en el borde | **US04:** Como visitante, quiero conocer el tratamiento que la solución da a las conversaciones, para evaluar la privacidad antes de adoptar el producto. |
 | **BG2** | Martín Salazar | Que actúe sobre una sala cuando la condición aparece, y no cuando llega la queja | Panel con semáforo de confort por sala, mapa de calor del local y alertas por superación sostenida | **US15:** Como miembro del coworking, quiero ver el estado actual de cada sala en el semáforo de confort, para elegir una sala adecuada antes de reservarla.<br><br>**US16:** Como miembro del coworking, quiero filtrar las salas por nivel de ruido y temperatura, para encontrar rápidamente una sala que cumpla mis condiciones de trabajo.<br><br>**US18:** Como administrador de coworking, quiero ver el estado ambiental actual de todas mis salas en el mapa de calor, para supervisar toda la instalación de un vistazo.<br><br>**US20:** Como administrador de coworking, quiero recibir una alerta cuando un indicador supere el umbral de forma sostenida, para intervenir antes de que los clientes se quejen.<br><br>**US21:** Como administrador de coworking, quiero tomar conocimiento de una alerta y registrar la intervención realizada, para dar seguimiento a la atención del problema.<br><br>**US22:** Como administrador de coworking, quiero que las alertas se cierren automáticamente cuando la condición se normalice, para operar únicamente con alertas vigentes. |
 | **BG2** | Martín Salazar | Que distinga el ruido de fondo permanente de los picos aislados, porque exigen intervenciones distintas | Indicadores acústicos normalizados según ISO 1996 y confort térmico según ISO 7730 | **US19:** Como administrador de coworking, quiero consultar la serie por minuto de los indicadores de una sala, para diagnosticar un problema puntual con detalle.<br><br>**US30:** Como miembro del coworking, quiero consultar las condiciones ambientales actuales de una sala, para determinar si el espacio es adecuado para mi actividad.<br><br>**US31:** Como miembro del coworking, quiero consultar el detalle de una sala, para evaluar sus condiciones antes de utilizarla. |
@@ -1433,7 +1462,7 @@ La cadena se lee en las dos direcciones, y esa es su utilidad: de la meta a la f
 <a id="33-product-backlog"></a>
 ## 3.3. Product Backlog.
 
-El Product Backlog reúne las 70 historias del catálogo, 41 de usuario y 29 técnicas, estimadas y ordenadas. La línea base de la primera entrega tiene 65 historias y 246 Story Points, y US41 y TS26 a TS29, incorporadas al refinar Alerting e IAM, agregan 23 Story Points. El orden lo determina **el valor para el negocio**, no la dependencia técnica ni la comodidad de construcción, y se sostiene en la cadena trazada en el Impact Mapping: cada historia ocupa su posición por la meta a la que contribuye.
+El Product Backlog reúne las 65 historias del catálogo, 40 de usuario y 25 técnicas, estimadas y ordenadas, con 246 Story Points. El orden lo determina **el valor para el negocio**, no la dependencia técnica ni la comodidad de construcción, y se sostiene en la cadena trazada en el Impact Mapping: cada historia ocupa su posición por la meta a la que contribuye.
 
 Tres criterios explican el orden resultante. Las historias del **Landing Page abren el backlog**, porque es el único producto que genera captación y debe estar disponible desde el primer sprint. A continuación se sitúa la **cadena de telemetría completa**, desde la captura en el dispositivo hasta la primera consulta útil, porque sin un dato que mostrar ninguna otra funcionalidad tiene sentido. La **autenticación aparece después**, cuando ya existe algo que proteger: anteponerla ordenaría el backlog por dependencia técnica y no por valor, que es precisamente lo que el enunciado señala como incorrecto.
 
@@ -1444,7 +1473,7 @@ La estimación se expresa en Story Points de la sucesión 1, 2, 3, 5 y 8. Mide e
 | 1 | US01 | Comprender la propuesta de valor | Como visitante del segmento administrador, quiero comprender la propuesta de valor de ZenRoom al ingresar al sitio, para determinar si resuelve la problemática de confort de mi espacio de trabajo. | 1 |
 | 2 | US02 | Explorar funcionalidades del producto | Como visitante del segmento administrador, quiero explorar las funcionalidades de la solución, para evaluar qué aporta a la operación de mi local. | 1 |
 | 3 | US04 | Verificar el compromiso de privacidad | Como visitante, quiero conocer el tratamiento que la solución da a las conversaciones, para evaluar la privacidad antes de adoptar el producto. | 2 |
-| 4 | US05 | Consultar los planes disponibles | Como visitante del segmento administrador, quiero consultar los planes y el modelo de contratación, para estimar la inversión por sala antes de contactar al equipo comercial. | 1 |
+| 4 | US05 | Conocer el modelo de contratación | Como visitante del segmento administrador, quiero conocer el modelo de contratación y el alcance del servicio, para preparar el acuerdo con el equipo comercial. | 1 |
 | 5 | US07 | Resolver dudas frecuentes | Como visitante, quiero consultar las preguntas frecuentes del producto, para resolver dudas de instalación, costo y privacidad sin contactar al equipo comercial. | 1 |
 | 6 | US06 | Solicitar una demostración | Como visitante del segmento administrador, quiero solicitar una demostración del producto, para recibir un diagnóstico de las condiciones reales de mi local. | 2 |
 | 7 | US03 | Conocer la aplicación móvil | Como visitante del segmento miembro, quiero conocer las capacidades de la aplicación móvil, para entender cómo me ayuda a encontrar una sala adecuada antes de reservar. | 1 |
@@ -1474,47 +1503,42 @@ La estimación se expresa en Story Points de la sucesión 1, 2, 3, 5 y 8. Mide e
 | 31 | US08 | Registrarse como administrador | Como administrador de coworking, quiero registrarme en la plataforma con los datos de mi organización, para acceder al panel de gestión de mi espacio. | 2 |
 | 32 | US09 | Iniciar sesión en la plataforma | Como administrador o miembro del coworking, quiero iniciar sesión con mis credenciales, para acceder únicamente a las funciones correspondientes a mi rol. | 2 |
 | 33 | TS7 | Autenticación y emisión de tokens | Como developer, quiero exponer los endpoints de registro y autenticación con emisión de token y roles, para proteger los recursos de la plataforma según el rol del emisor. | 5 |
-| 34 | US41 | Recuperar acceso a la cuenta | Como administrador o miembro, quiero restablecer mi contraseña mediante mi correo registrado, para recuperar el acceso sin revelar mis credenciales. | 3 |
-| 35 | TS28 | API y token de recuperación de contraseña | Como developer, quiero implementar la solicitud y confirmación de recuperación con tokens de un solo uso, para soportar US41 sin exponer cuentas ni contraseñas. | 5 |
-| 36 | TS29 | Rotación y revocación de credenciales de máquina | Como developer, quiero sustituir y revocar credenciales API con control de scopes, para renovar el acceso de Edge sin mantener una clave comprometida. | 5 |
-| 37 | US10 | Gestionar cuentas de miembros | Como administrador de coworking, quiero invitar a los miembros de mi espacio y desactivar sus cuentas, para controlar quién consulta la información de mi local. | 3 |
-| 38 | US16 | Filtrar salas por condiciones ambientales | Como miembro del coworking, quiero filtrar las salas por nivel de ruido y temperatura, para encontrar rápidamente una sala que cumpla mis condiciones de trabajo. | 3 |
-| 39 | US19 | Consultar la serie por minuto de una sala | Como administrador de coworking, quiero consultar la serie por minuto de los indicadores de una sala, para diagnosticar un problema puntual con detalle. | 3 |
-| 40 | US18 | Visualizar el mapa de calor del local | Como administrador de coworking, quiero ver el estado ambiental actual de todas mis salas en el mapa de calor, para supervisar toda la instalación de un vistazo. | 5 |
-| 41 | US17 | Consultar el histórico de tranquilidad por hora | Como miembro del coworking, quiero consultar el comportamiento histórico de una sala por franjas horarias, para decidir el mejor momento de reservarla. | 5 |
-| 42 | US14 | Configurar umbrales de confort | Como administrador de coworking, quiero configurar los umbrales de nivel sonoro y temperatura de cada sala, para adaptar las alertas al uso real del espacio. | 3 |
-| 43 | TS9 | Configuración y sincronización de umbrales | Como developer, quiero exponer los endpoints de configuración de umbrales y su versión vigente, para que las capas Edge descarguen la configuración que rige la evaluación local. | 5 |
-| 44 | TS4 | Evaluación local de alertas | Como developer, quiero que la capa Edge evalúe los umbrales y levante las alertas localmente, para mantener la vigilancia del local sin depender de la conexión a internet. | 5 |
-| 45 | TS26 | Evaluación y consolidación de eventos de alerta | Como developer, quiero consolidar eventos de alerta producidos en Edge y evaluar su persistencia temporal, para mantener un estado de alerta coherente entre borde y nube. | 5 |
-| 46 | US20 | Recibir alertas por superación sostenida | Como administrador de coworking, quiero recibir una alerta cuando un indicador supere el umbral de forma sostenida, para intervenir antes de que los clientes se quejen. | 5 |
-| 47 | TS27 | Emisión fiable de notificaciones de alerta | Como developer, quiero emitir notificaciones a partir de alertas persistidas con una cola transaccional, para informar al administrador sin pérdidas ni duplicados por reintento. | 5 |
-| 48 | US21 | Reconocer alertas y registrar la acción correctiva | Como administrador de coworking, quiero tomar conocimiento de una alerta y registrar la intervención realizada, para dar seguimiento a la atención del problema. | 3 |
-| 49 | US22 | Cierre automático de alertas normalizadas | Como administrador de coworking, quiero que las alertas se cierren automáticamente cuando la condición se normalice, para operar únicamente con alertas vigentes. | 5 |
-| 50 | TS11 | Gestión de alertas | Como developer, quiero exponer los endpoints de consulta, reconocimiento y cierre de alertas, para soportar el flujo de atención desde el panel de gestión. | 5 |
-| 51 | US27 | Reportar una molestia ambiental | Como miembro del coworking, quiero reportar una molestia acústica o térmica desde la aplicación, para que el administrador conozca el problema aunque la medición no lo refleje. | 3 |
-| 52 | US28 | Consultar los reportes de disconfort del local | Como administrador de coworking, quiero consultar los reportes de disconfort de mi local, para priorizar las intervenciones según la experiencia real de los miembros. | 3 |
-| 53 | TS13 | Registro y consulta de reportes de disconfort | Como developer, quiero exponer los endpoints de registro y consulta de reportes de disconfort, para capturar la percepción de los miembros y contrastarla con la medición. | 5 |
-| 54 | TS22 | Actualización del estado de ocupación | Como developer, quiero actualizar el estado de ocupación de cada sala a partir de las mediciones recibidas, para proporcionar información vigente a los consumidores de la plataforma. | 3 |
-| 55 | US29 | Consultar la ocupación de una sala | Como miembro del coworking, quiero conocer la cantidad de personas presentes en una sala, para elegir un espacio adecuado para mi actividad. | 2 |
-| 56 | US32 | Consultar salas según ocupación | Como miembro del coworking, quiero consultar las salas según su nivel de ocupación, para seleccionar un espacio compatible con mi actividad. | 3 |
-| 57 | US33 | Supervisar la ocupación del local | Como administrador de coworking, quiero conocer la cantidad de personas presentes en las salas de mi local, para supervisar el uso de los espacios. | 3 |
-| 58 | US24 | Consultar tendencias históricas por sala | Como administrador de coworking, quiero consultar la evolución de los indicadores de cada sala a lo largo del tiempo, para sustentar decisiones de inversión en acondicionamiento. | 5 |
-| 59 | TS12 | Cálculo de tendencias y correlaciones | Como developer, quiero exponer los endpoints de tendencias históricas y correlación con el clima exterior, para soportar la analítica de decisiones del administrador. | 8 |
-| 60 | US25 | Correlacionar condiciones interiores con el clima exterior | Como administrador de coworking, quiero correlacionar las condiciones de mis salas con el clima exterior, para identificar fallas reales de aislamiento en mis instalaciones. | 8 |
-| 61 | US26 | Generar reportes históricos por sala | Como administrador de coworking, quiero generar un reporte histórico por sala, para evidenciar las condiciones del espacio ante clientes o dirección. | 5 |
-| 62 | US38 | Comparar condiciones entre salas | Como administrador de coworking, quiero comparar las condiciones ambientales de mis salas, para identificar cuáles requieren atención prioritaria. | 5 |
-| 63 | US39 | Consultar el historial de ocupación | Como administrador de coworking, quiero consultar la evolución de la ocupación de una sala, para conocer cómo se utiliza el espacio a lo largo del tiempo. | 3 |
-| 64 | US34 | Consultar el estado de los dispositivos | Como administrador de coworking, quiero conocer el estado operativo de los dispositivos IoT, para detectar fallas de medición en las salas. | 3 |
-| 65 | TS24 | Consulta del estado de los dispositivos | Como developer, quiero exponer un endpoint para consultar el estado de los dispositivos IoT, para permitir la detección de dispositivos fuera de línea. | 3 |
-| 66 | US23 | Detección de dispositivos fuera de línea | Como administrador de coworking, quiero enterarme cuando un dispositivo deje de reportar, para distinguir una sala silenciosa de un fallo de medición. | 5 |
-| 67 | US35 | Consultar el estado de conectividad de una sala | Como administrador de coworking, quiero conocer si una sala recibe mediciones correctamente, para distinguir un problema ambiental de una falla de comunicación. | 3 |
-| 68 | TS20 | Procesamiento local ante pérdida de conectividad | Como developer, quiero que la capa Edge continúe procesando mediciones y evaluando alertas cuando no existe conexión con la nube, para mantener la vigilancia del local. | 5 |
-| 69 | US36 | Consultar el historial de alertas | Como administrador de coworking, quiero consultar las alertas ocurridas en mis salas, para identificar problemas recurrentes y evaluar su atención. | 3 |
-| 70 | US37 | Consultar acciones correctivas realizadas | Como administrador de coworking, quiero consultar las acciones correctivas realizadas sobre las alertas, para verificar cómo se atendieron los problemas ambientales. | 3 |
+| 34 | US10 | Gestionar cuentas de miembros | Como administrador de coworking, quiero invitar a los miembros de mi espacio y desactivar sus cuentas, para controlar quién consulta la información de mi local. | 3 |
+| 35 | US16 | Filtrar salas por condiciones ambientales | Como miembro del coworking, quiero filtrar las salas por nivel de ruido y temperatura, para encontrar rápidamente una sala que cumpla mis condiciones de trabajo. | 3 |
+| 36 | US19 | Consultar la serie por minuto de una sala | Como administrador de coworking, quiero consultar la serie por minuto de los indicadores de una sala, para diagnosticar un problema puntual con detalle. | 3 |
+| 37 | US18 | Visualizar el mapa de calor del local | Como administrador de coworking, quiero ver el estado ambiental actual de todas mis salas en el mapa de calor, para supervisar toda la instalación de un vistazo. | 5 |
+| 38 | US17 | Consultar el histórico de tranquilidad por hora | Como miembro del coworking, quiero consultar el comportamiento histórico de una sala por franjas horarias, para decidir el mejor momento de reservarla. | 5 |
+| 39 | US14 | Configurar umbrales de confort | Como administrador de coworking, quiero configurar los umbrales de nivel sonoro y temperatura de cada sala, para adaptar las alertas al uso real del espacio. | 3 |
+| 40 | TS9 | Configuración y sincronización de umbrales | Como developer, quiero exponer los endpoints de configuración de umbrales y su versión vigente, para que las capas Edge descarguen la configuración que rige la evaluación local. | 5 |
+| 41 | TS4 | Evaluación local de alertas | Como developer, quiero que la capa Edge evalúe los umbrales y levante las alertas localmente, para mantener la vigilancia del local sin depender de la conexión a internet. | 5 |
+| 42 | US20 | Recibir alertas por superación sostenida | Como administrador de coworking, quiero recibir una alerta cuando un indicador supere el umbral de forma sostenida, para intervenir antes de que los clientes se quejen. | 5 |
+| 43 | US21 | Reconocer alertas y registrar la acción correctiva | Como administrador de coworking, quiero tomar conocimiento de una alerta y registrar la intervención realizada, para dar seguimiento a la atención del problema. | 3 |
+| 44 | US22 | Cierre automático de alertas normalizadas | Como administrador de coworking, quiero que las alertas se cierren automáticamente cuando la condición se normalice, para operar únicamente con alertas vigentes. | 5 |
+| 45 | TS11 | Gestión de alertas | Como developer, quiero exponer los endpoints de consulta, reconocimiento y cierre de alertas, para soportar el flujo de atención desde el panel de gestión. | 5 |
+| 46 | US27 | Reportar una molestia ambiental | Como miembro del coworking, quiero reportar una molestia acústica o térmica desde la aplicación, para que el administrador conozca el problema aunque la medición no lo refleje. | 3 |
+| 47 | US28 | Consultar los reportes de disconfort del local | Como administrador de coworking, quiero consultar los reportes de disconfort de mi local, para priorizar las intervenciones según la experiencia real de los miembros. | 3 |
+| 48 | TS13 | Registro y consulta de reportes de disconfort | Como developer, quiero exponer los endpoints de registro y consulta de reportes de disconfort, para capturar la percepción de los miembros y contrastarla con la medición. | 5 |
+| 49 | TS22 | Actualización del estado de ocupación | Como developer, quiero actualizar el estado de ocupación de cada sala a partir de las mediciones recibidas, para proporcionar información vigente a los consumidores de la plataforma. | 3 |
+| 50 | US29 | Consultar la ocupación de una sala | Como miembro del coworking, quiero conocer la cantidad de personas presentes en una sala, para elegir un espacio adecuado para mi actividad. | 2 |
+| 51 | US32 | Consultar salas según ocupación | Como miembro del coworking, quiero consultar las salas según su nivel de ocupación, para seleccionar un espacio compatible con mi actividad. | 3 |
+| 52 | US33 | Supervisar la ocupación del local | Como administrador de coworking, quiero conocer la cantidad de personas presentes en las salas de mi local, para supervisar el uso de los espacios. | 3 |
+| 53 | US24 | Consultar tendencias históricas por sala | Como administrador de coworking, quiero consultar la evolución de los indicadores de cada sala a lo largo del tiempo, para sustentar decisiones de inversión en acondicionamiento. | 5 |
+| 54 | TS12 | Cálculo de tendencias y correlaciones | Como developer, quiero exponer los endpoints de tendencias históricas y correlación con el clima exterior, para soportar la analítica de decisiones del administrador. | 8 |
+| 55 | US25 | Correlacionar condiciones interiores con el clima exterior | Como administrador de coworking, quiero correlacionar las condiciones de mis salas con el clima exterior, para identificar fallas reales de aislamiento en mis instalaciones. | 8 |
+| 56 | US26 | Generar reportes históricos por sala | Como administrador de coworking, quiero generar un reporte histórico por sala, para evidenciar las condiciones del espacio ante clientes o dirección. | 5 |
+| 57 | US38 | Comparar condiciones entre salas | Como administrador de coworking, quiero comparar las condiciones ambientales de mis salas, para identificar cuáles requieren atención prioritaria. | 5 |
+| 58 | US39 | Consultar el historial de ocupación | Como administrador de coworking, quiero consultar la evolución de la ocupación de una sala, para conocer cómo se utiliza el espacio a lo largo del tiempo. | 3 |
+| 59 | US34 | Consultar el estado de los dispositivos | Como administrador de coworking, quiero conocer el estado operativo de los dispositivos IoT, para detectar fallas de medición en las salas. | 3 |
+| 60 | TS24 | Consulta del estado de los dispositivos | Como developer, quiero exponer un endpoint para consultar el estado de los dispositivos IoT, para permitir la detección de dispositivos fuera de línea. | 3 |
+| 61 | US23 | Detección de dispositivos fuera de línea | Como administrador de coworking, quiero enterarme cuando un dispositivo deje de reportar, para distinguir una sala silenciosa de un fallo de medición. | 5 |
+| 62 | US35 | Consultar el estado de conectividad de una sala | Como administrador de coworking, quiero conocer si una sala recibe mediciones correctamente, para distinguir un problema ambiental de una falla de comunicación. | 3 |
+| 63 | TS20 | Procesamiento local ante pérdida de conectividad | Como developer, quiero que la capa Edge continúe procesando mediciones y evaluando alertas cuando no existe conexión con la nube, para mantener la vigilancia del local. | 5 |
+| 64 | US36 | Consultar el historial de alertas | Como administrador de coworking, quiero consultar las alertas ocurridas en mis salas, para identificar problemas recurrentes y evaluar su atención. | 3 |
+| 65 | US37 | Consultar acciones correctivas realizadas | Como administrador de coworking, quiero consultar las acciones correctivas realizadas sobre las alertas, para verificar cómo se atendieron los problemas ambientales. | 3 |
 
-**Total estimado: 269 Story Points** distribuidos en 70 historias.
+**Total estimado: 246 Story Points** distribuidos en 65 historias.
 
-El tablero público del Product Backlog se puede consultar en https://trello.com/b/nn477GGQ. Contiene las 65 historias de la línea base, ordenadas en las listas User Stories, In Progress y Done y etiquetadas por épica y por sprint. Al cierre del Sprint 3 registra 43 historias en Done, 21 en In Progress y una, US13, sin iniciar. US41 y TS26 a TS29 no se asignaron a ningún sprint.
+El tablero público del Product Backlog se puede consultar en https://trello.com/b/nn477GGQ. Contiene las 65 historias del Product Backlog, ordenadas en las listas User Stories, In Progress y Done y etiquetadas por épica y por sprint. Al cierre del Sprint 3 registra las 65 historias en Done.
 
 <p align="center"><em>Figura 10.</em> Estado del Product Backlog al cierre del Sprint 3.</p>
 
@@ -1800,16 +1824,16 @@ Cada contexto se diseñó con su propio Bounded Context Canvas. Los cuatro se pr
 
 | Elemento | Contenido |
 |---|---|
-| **Propósito** | Convertir la política de confort del negocio en límites que una máquina pueda evaluar. |
+| **Propósito** | Convertir la política de confort del negocio en límites que una máquina pueda evaluar y registrar las alertas que la Edge API abre y cierra, con la acción correctiva con que el administrador las atiende. |
 | **Clasificación estratégica** | Supporting. Necesario para que la medición sirva de algo, pero no es donde reside la ventaja competitiva. |
-| **Rol de dominio** | Definidor de política. Publica umbrales y los resuelve por sala; no observa la telemetría. |
-| **Lenguaje ubicuo** | Umbral, valor de aviso, valor crítico, minutos sostenidos, métrica, tipo de sala. |
-| **Reglas de negocio** | El valor de aviso siempre es inferior al crítico. Un umbral se configura por tipo de sala, nunca por sala individual. Superar el límite un instante no basta: debe sostenerse el tiempo configurado. La configuración es idempotente. |
-| **Capacidades** | Configuración de umbrales por tipo · resolución de umbrales aplicables a cada sala. |
+| **Rol de dominio** | Definidor de política y registro de alertas. Publica umbrales y los resuelve por sala; no observa la telemetría, porque la Edge API la evalúa y le informa el resultado. |
+| **Lenguaje ubicuo** | Umbral, valor de aviso, valor crítico, minutos sostenidos, métrica, tipo de sala, alerta, reconocimiento, acción correctiva, cierre automático. |
+| **Reglas de negocio** | El valor de aviso siempre es inferior al crítico. Un umbral se configura por tipo de sala, nunca por sala individual. Superar el límite un instante no basta: debe sostenerse el tiempo configurado. La configuración es idempotente. Solo se reconoce una alerta abierta, con una acción correctiva de 3 a 500 caracteres, y un evento repetido no crea otra alerta. |
+| **Capacidades** | Configuración de umbrales por tipo · resolución de umbrales aplicables a cada sala · registro de las alertas de la Edge API · reconocimiento con acción correctiva · cierre automático · historial de alertas. |
 | **Estratificación de capacidades** | Definir la política va por debajo y resolverla para cada sala por encima, de forma que el catálogo de umbrales evoluciona sin tocar la evaluación. |
-| **Dependencias entrantes** | Web App (configuración) · Edge API (consulta para evaluar). |
-| **Dependencias salientes** | Monitoring (qué salas existen y de qué tipo son). |
-| **Crítica del diseño** | El contexto está incompleto: hoy define y publica umbrales, pero no evalúa ni emite alertas, de modo que su nombre promete más de lo que cumple. Al no existir clave foránea hacia Monitoring, borrar un tipo de sala dejaría umbrales huérfanos, y corresponde al caso de uso de borrado cubrirlo. Configurar solo por tipo de sala es lo que el negocio pide hoy, pero impide la excepción de una sala concreta. |
+| **Dependencias entrantes** | Web App y Mobile App (configuración y atención de alertas) · Edge API (consulta de umbrales y subida de los eventos de alerta). |
+| **Dependencias salientes** | Monitoring (qué salas existen y de qué tipo son, también para ubicar la sala de cada evento de alerta). |
+| **Crítica del diseño** | La evaluación sostenida ocurre en la Edge API y Alerting solo registra su resultado, de modo que una Edge con umbrales desactualizados abre alertas que el contexto no puede corregir, y las alertas se consultan en las aplicaciones sin otro canal de aviso. Al no existir clave foránea hacia Monitoring, borrar un tipo de sala dejaría umbrales huérfanos, y corresponde al caso de uso de borrado cubrirlo. Configurar solo por tipo de sala es lo que el negocio pide hoy, pero impide la excepción de una sala concreta. |
 
 **Bounded Context: IAM** (generic subdomain)
 
@@ -1866,7 +1890,7 @@ flowchart TB
 
 **Anti-corruption Layer.** Es el patrón que protege las tres dependencias salientes. Insights y Alerting no conocen el modelo de Monitoring: declaran puertos con su propio vocabulario —`ReadingSeriesProvider` pide una serie de `ReadingPoint`, `RoomProfileProvider` pide una lista de `RoomProfile`— y un único componente traduce. La sala de Monitoring tiene aforo, planta, superficie y última lectura; en Alerting una sala es un código y un tipo, y nada más. Esa reducción es la que impide que un cambio en el modelo del proveedor se propague a sus consumidores. El mismo patrón aísla a Insights de OpenWeather: `OutdoorWeatherProvider` expresa la necesidad de clima exterior, y el adaptador absorbe el formato del proveedor.
 
-**Customer/Supplier.** La relación entre el Edge y el cloud es de cliente y proveedor con contrato negociado: el Edge consume los umbrales que publica Alerting y entrega telemetría a Monitoring en un formato acordado. Monitoring es el *upstream* de toda la solución —quien define el contrato— y tanto el Edge como los dos contextos analíticos son *downstream*.
+**Customer/Supplier.** La relación entre el Edge y el cloud es de cliente y proveedor con contrato negociado: el Edge consume los umbrales que publica Alerting y entrega telemetría a Monitoring y las alertas que abre y cierra a Alerting, en formatos acordados. Monitoring es el *upstream* de toda la solución —quien define el contrato— y tanto el Edge como los dos contextos analíticos son *downstream*.
 
 **Conformist.** Los contextos de negocio no negocian con IAM: aceptan su modelo de roles y alcances tal como es, aplicado por la cadena de filtros de seguridad antes de que la petición llegue a un controlador. Ninguno implementa autorización propia ni traduce el modelo de identidad, y por eso la relación es de conformidad y no de anti-corrupción: aquí no hay nada de lo que protegerse, porque IAM es un subdominio genérico cuyo modelo no aporta ambigüedad al dominio.
 
@@ -1973,8 +1997,8 @@ flowchart TB
     subgraph cloud["En la nube"]
         api["<b>Cloud API</b><br/>[Spring Boot 4, Java 21]<br/>RESTful documentado con OpenAPI.<br/>monitoring · insights · alerting · iam"]
         db[("<b>Base de datos</b><br/>[PostgreSQL 18]<br/>Un esquema por bounded context")]
-        web["<b>Web Application</b><br/>[Angular o Vue]<br/>Panel del administrador"]
-        mobile["<b>Mobile Application</b><br/>[por decidir]<br/>Consulta y reporte del miembro"]
+        web["<b>Web Application</b><br/>[TypeScript, React]<br/>Panel del administrador"]
+        mobile["<b>Mobile Application</b><br/>[Flutter, Dart]<br/>Consulta y reporte del miembro"]
         landing["<b>Landing Page</b><br/>[HTML5, CSS3, JavaScript]<br/>Propuesta de valor y CTA"]
     end
 
@@ -1987,6 +2011,7 @@ flowchart TB
     edge --> sqlite
     edge -->|"sube agregados por minuto<br/>[HTTPS/JSON, API key]"| api
     edge -->|"consulta umbrales<br/>[HTTPS/JSON, API key]"| api
+    edge -->|"sube alertas abiertas y cerradas<br/>[HTTPS/JSON, API key]"| api
     api --> db
     api -->|"obtiene el clima exterior<br/>[HTTPS/JSON]"| ow
     web -->|"[HTTPS/JSON, JWT]"| api
@@ -3461,7 +3486,7 @@ Las guías de estilo reúnen en un solo lugar las decisiones visuales y de comun
 
 El sistema de diseño de SenseWork se construye sobre **Material Design 3**, el lenguaje de diseño de la Landing Page y de las aplicaciones. De Material se toman la escala tipográfica, la rejilla de 8 px, los componentes base y los íconos; sobre esa base se adaptan los colores a la identidad de la startup y se agregan los componentes propios del dominio, como el chip de estado de confort y la tarjeta de sala.
 
-El repositorio central de recursos tiene dos partes. El archivo de Figma contiene los componentes, los estilos de color y texto y las pantallas:
+El repositorio central de recursos tiene dos partes. El archivo del sistema de diseño contiene los componentes, los estilos de color y texto y las pantallas:
 
 https://www.figma.com/design/xYSodRNszkA9kbobfyR6X2
 
@@ -3628,6 +3653,23 @@ El pulso se reserva para el estado que pide una acción, de modo que una persona
 
 **Privacidad.** La carcasa lleva impresa la leyenda *Measures sound level only. No audio is recorded.*, en coherencia con el principio de privacidad visible: el micrófono calcula el nivel sonoro dentro del dispositivo y nunca envía audio.
 
+#### Términos de servicio y ética profesional
+
+Cada producto enlaza los términos de servicio y la política de privacidad de ZenRoom, que existen en inglés y en español. El pie de la Landing Page tiene el enlace Privacy, que lleva a la sección que explica el tratamiento del audio, y el botón Prototype terms, que abre las condiciones de la demostración. En la Web Application y en la Mobile Application, Terms of Service y Privacy Policy están en el menú de la cuenta y junto al formulario de inicio de sesión, donde el usuario los acepta al continuar.
+
+Los términos describen ZenRoom como un prototipo académico de SenseWork, sin pagos, suscripciones ni reservas y sin garantía de disponibilidad. Definen los dos roles: las cuentas creadas por registro son de miembro y el rol de administrador no se obtiene por el registro. Prohíben acceder a datos o funciones que el rol no permite, saltarse los controles de seguridad, sobrecargar el servicio, enviar datos falsos y suplantar a otra persona. Indican que las mediciones, los indicadores, los pronósticos y las alertas son informativos, que ZenRoom no es un instrumento de medición certificado y que en el prototipo el nivel de ruido se simula con un potenciómetro, por lo que no sirven para decisiones de salud, seguridad o emergencias. Los comentarios de los reportes de incomodidad, de hasta 500 caracteres, los leen los administradores y no deben incluir datos personales. La ley aplicable es la peruana.
+
+La política de privacidad enumera los datos que ZenRoom trata: el correo y el nombre de la cuenta, la contraseña guardada solo como hash, el rol y el estado; la temperatura, la humedad, el nivel de ruido en decibeles y la presencia de cada sala; los códigos y las credenciales de máquina de los dispositivos y de las Edge; los reportes de incomodidad y la acción correctiva que el administrador registra al atender una alerta. Declara que no se graba, almacena ni envía audio, porque del dispositivo solo salen niveles en decibeles, y que la presencia se registra por sala sin identificar a nadie. Los datos se tratan con el consentimiento del usuario, bajo la Ley N.º 29733 de Protección de Datos Personales, no se venden ni se usan para publicidad, y el usuario puede pedir su acceso, rectificación, cancelación y oposición. El servicio se despliega en Azure Container Apps con una base PostgreSQL, la Web Application se aloja en Vercel y la Landing Page en GitHub Pages. El acceso usa HTTPS, las contraseñas se guardan con BCrypt y los tokens de sesión expiran.
+
+La cláusula Professional ethics de los términos adopta el Código de Ética y Práctica Profesional de Ingeniería de Software de ACM/IEEE y el Código de Ética del Colegio de Ingenieros del Perú (CIP). La tabla relaciona cada compromiso con la decisión que lo aplica en el producto.
+
+| Compromiso | Cómo se aplica en ZenRoom |
+|:---|:---|
+| Interés público | Las mediciones se declaran informativas y no aptas para decisiones de salud, seguridad o emergencias, y los datos no se venden ni se usan para publicidad. |
+| Honestidad sobre lo que el sistema hace | Los términos indican que ZenRoom es un prototipo académico, que no es un instrumento certificado y que el ruido del prototipo se simula con un potenciómetro. |
+| Privacidad | No se graba ni se envía audio, solo niveles en decibeles; la presencia es por sala; las contraseñas se guardan con hash; el usuario puede ejercer sus derechos sobre sus datos personales. |
+| Transparencia y responsabilidad profesional | El código fuente se publica en la organización Grupo03-IOT de GitHub, los componentes de terceros se listan con su licencia y los proveedores que alojan los datos se nombran en la política. |
+
 ## 5.2. Information Architecture.
 
 ### _5.2.1. Organization Systems._
@@ -3657,6 +3699,8 @@ En la Mobile Application se aplican los mismos esquemas, con una diferencia: com
 ### _5.2.2. Labeling Systems._
 
 Las etiquetas son de una o dos palabras, describen el contenido y no la tecnología, y son las mismas en la web, en el celular y en los mensajes del dispositivo. Todas existen en inglés (`en_US`), el idioma por defecto, y en español latinoamericano (`es_419`). Las etiquetas que se presentan son las implementadas en los archivos de traducción de las aplicaciones.
+
+Los Web Services no traducen sus respuestas. La Cloud API devuelve cada error con la estructura `{code, message, path, errors[]}`, donde `code` es un identificador estable del catálogo de errores (por ejemplo `MONITORING_DEVICE_CODE_DUPLICATED`) y `message` está en inglés, igual que su documentación OpenAPI. La traducción se hace en los clientes: la Web Application compara el `code` del error y muestra el texto en el idioma elegido con los diccionarios de `src/shared/i18n`, y la Mobile Application usa el `code` para elegir el mensaje de acceso por cuenta desactivada o credenciales inválidas.
 
 #### Navegación
 
@@ -3895,12 +3939,12 @@ Las funcionalidades se distribuyen en tres columnas. La sección por audiencia c
 </p>
 
 <p align="center">
-  <em>Figura 63. Wireframe de la landing page de ZenRoom para escritorio. Fuente: elaboración propia en Figma.</em>
+  <em>Figura 63. Wireframe de la landing page de ZenRoom para escritorio. Fuente: elaboración propia.</em>
 </p>
 
 <p align="center">
   <a href="https://www.figma.com/design/rDwmYJJ0D3Gt9JOK8aKIvl?node-id=3-59">
-    Ver wireframe de escritorio en Figma
+    Ver wireframe de escritorio
   </a>
 </p>
 #### Mobile Web Browser
@@ -3918,12 +3962,12 @@ La versión móvil conserva el orden de información de escritorio para mantener
 </p>
 
 <p align="center">
-  <em>Figura 64. Wireframe de la landing page de ZenRoom para dispositivos móviles. Fuente: elaboración propia en Figma.</em>
+  <em>Figura 64. Wireframe de la landing page de ZenRoom para dispositivos móviles. Fuente: elaboración propia.</em>
 </p>
 
 <p align="center">
   <a href="https://www.figma.com/design/rDwmYJJ0D3Gt9JOK8aKIvl?node-id=3-60">
-    Ver wireframe móvil en Figma
+    Ver wireframe móvil
   </a>
 </p>
 
@@ -3986,12 +4030,12 @@ Las secciones mantienen una jerarquía tipográfica consistente y utilizan espac
 </p>
 
 <p align="center">
-  <em>Figura 65. Mock-up de la landing page de ZenRoom para escritorio. Fuente: elaboración propia en Figma.</em>
+  <em>Figura 65. Mock-up de la landing page de ZenRoom para escritorio. Fuente: elaboración propia.</em>
 </p>
 
 <p align="center">
   <a href="https://www.figma.com/design/rDwmYJJ0D3Gt9JOK8aKIvl?node-id=3-61">
-    Ver mock-up de escritorio en Figma
+    Ver mock-up de escritorio
   </a>
 </p>
 
@@ -4008,12 +4052,12 @@ Los componentes mantienen etiquetas legibles y separación entre acciones. Los e
 </p>
 
 <p align="center">
-  <em>Figura 66. Mock-up de la landing page de ZenRoom para dispositivos móviles. Fuente: elaboración propia en Figma.</em>
+  <em>Figura 66. Mock-up de la landing page de ZenRoom para dispositivos móviles. Fuente: elaboración propia.</em>
 </p>
 
 <p align="center">
   <a href="https://www.figma.com/design/rDwmYJJ0D3Gt9JOK8aKIvl?node-id=3-62">
-    Ver mock-up móvil en Figma
+    Ver mock-up móvil
   </a>
 </p>
 
@@ -4038,7 +4082,7 @@ La landing permite comprobar la navegación, el cambio de idioma, las pestañas 
 
 El formulario valida los datos y genera una solicitud descargable en el dispositivo. No envía la información a SenseWork ni confirma una reserva de demostración.
 
-Las salas utilizan datos ilustrativos. Las tarifas y los paquetes comerciales se mantienen pendientes de definición, por lo que se presenta únicamente el modelo de contratación descrito en el proyecto.
+Las salas utilizan datos ilustrativos. La Landing Page presenta únicamente el modelo de contratación por acuerdo comercial por local, sin tarifas ni paquetes.
 
 La adaptación de los componentes se revisó en escritorio y móvil. Estas comprobaciones no equivalen a una auditoría completa de accesibilidad ni a una validación de integración con sensores IoT.
 
@@ -4048,7 +4092,7 @@ La adaptación de los componentes se revisó en escritorio y móvil. Estas compr
 
 ZenRoom tiene dos aplicaciones: la Web Application, que usa sobre todo el administrador del coworking, y la Mobile Application, que usa sobre todo el miembro. En las dos entran ambos roles con la misma cuenta, cada uno ve solo sus secciones. Los wireframes son de baja fidelidad, en escala de grises, con los textos como barras y los gráficos como una caja con una X, para discutir la estructura sin que el color distraiga.
 
-Las pantallas de la Web Application se dibujaron en 1440 px para el navegador de escritorio y en 390 px para el navegador del celular, y la Mobile Application tiene las mismas funciones. Además de las pantallas principales están los estados que no son el camino feliz: error al iniciar sesión, búsqueda sin resultados, sala sin lecturas recientes, umbrales inválidos y sesión expirada. Aquí se muestran las pantallas que cubren las historias del core business; el resto está en el archivo de Figma.
+Las pantallas de la Web Application se dibujaron en 1440 px para el navegador de escritorio y en 390 px para el navegador del celular, y la Mobile Application tiene las mismas funciones. Además de las pantallas principales están los estados que no son el camino feliz: error al iniciar sesión, búsqueda sin resultados, sala sin lecturas recientes, umbrales inválidos y sesión expirada. Aquí se muestran las pantallas que cubren las historias del core business; el resto está en el archivo del proyecto.
 
 Las decisiones que se repiten en todas las pantallas son estas:
 
@@ -4057,7 +4101,7 @@ Las decisiones que se repiten en todas las pantallas son estas:
 3. Diseño inclusivo. El estado de confort no se muestra solo con color, cada chip lleva también una forma y una palabra: círculo para Optimal, triángulo para Moderate, cuadrado para Not recommended y círculo vacío para No data. La forma ya está dibujada en el wireframe, antes de poner color. Los campos tienen su etiqueta visible encima, y las pestañas de la barra inferior del celular miden 48 px de alto para tocarlas sin errores.
 4. Arquitectura de información. La organización sigue a las dos audiencias de la sección 5.2.5. El administrador navega con un menú lateral (Overview, Rooms, Devices, Alerts, Insights, Reports, Members y Thresholds) y el miembro con tres secciones (Rooms, Report discomfort y Profile), que en el celular son una barra inferior. La configuración se separó en Devices, Thresholds y Members porque cada una responde a historias distintas. Las etiquetas son de una o dos palabras y son las mismas en la web y en el celular.
 
-<p align="center"><a href="https://www.figma.com/design/xYSodRNszkA9kbobfyR6X2">Ver los wireframes completos en Figma</a></p>
+<p align="center"><a href="https://www.figma.com/design/xYSodRNszkA9kbobfyR6X2">Ver los wireframes completos</a></p>
 
 #### Web Application · Desktop Web Browser
 
@@ -4251,7 +4295,7 @@ La tipografía es Roboto, en Regular para el texto y Bold para títulos y valore
 
 En todas las pantallas los gráficos se hicieron de la misma forma. Las series de tiempo son un área con línea y el umbral como línea punteada, así se ve de un vistazo cuándo la sala pasó el límite. Las comparaciones son barras con su valor escrito y la barra mayor en ámbar. Cada gráfico lleva además una línea de texto con el dato más importante, por ejemplo «Max 68 dB(A) at 10:25», para quien no puede leer el gráfico.
 
-<p align="center"><a href="https://www.figma.com/design/xYSodRNszkA9kbobfyR6X2">Ver los mock-ups completos en Figma</a></p>
+<p align="center"><a href="https://www.figma.com/design/xYSodRNszkA9kbobfyR6X2">Ver los mock-ups completos</a></p>
 
 #### Web Application · Desktop Web Browser
 
@@ -4715,7 +4759,7 @@ El video empieza con el administrador: entra, revisa el mapa de calor, abre la s
 
 <p align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQApKdl_nCa5Sry5fl6EBTaIAUxUhTQcy5_xNagXYjsmesg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6A7k6J"><img src="assets/prototyping/web-app-video.png" alt="Captura del video del prototipo de la Web Application" width="900"></a></p>
 
-<p align="center"><a href="https://www.figma.com/proto/xYSodRNszkA9kbobfyR6X2?node-id=55-725&starting-point-node-id=55%3A725">Abrir el prototipo de la Web Application en Figma</a></p>
+<p align="center"><a href="https://www.figma.com/proto/xYSodRNszkA9kbobfyR6X2?node-id=55-725&starting-point-node-id=55%3A725">Abrir el prototipo de la Web Application</a></p>
 
 El video cierra con la versión para el navegador del celular, donde el menú lateral pasa a un drawer. Ese flujo completo se recorre en el prototipo de 390 px.
 
@@ -4723,7 +4767,7 @@ El video cierra con la versión para el navegador del celular, donde el menú la
 
 <p align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQApKdl_nCa5Sry5fl6EBTaIAUxUhTQcy5_xNagXYjsmesg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6A7k6J"><img src="assets/prototyping/web-app-mobile-browser-video.png" alt="Captura del video del prototipo de la Web Application en 390 px" width="900"></a></p>
 
-<p align="center"><a href="https://www.figma.com/proto/xYSodRNszkA9kbobfyR6X2?node-id=55-2239&starting-point-node-id=55%3A2239">Abrir el prototipo de la Web Application para el navegador del celular en Figma</a></p>
+<p align="center"><a href="https://www.figma.com/proto/xYSodRNszkA9kbobfyR6X2?node-id=55-2239&starting-point-node-id=55%3A2239">Abrir el prototipo de la Web Application para el navegador del celular</a></p>
 
 <p align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQApKdl_nCa5Sry5fl6EBTaIAUxUhTQcy5_xNagXYjsmesg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6A7k6J">Ver el video de navegación de la Web Application en Microsoft Stream</a></p>
 
@@ -4735,7 +4779,7 @@ El video muestra primero al miembro: entra, elige una sala, revisa sus condicion
 
 <p align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQARuX3oebjMRYvuatooiXC3AdzcCuIQ4ueNtBSkStwst_U?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=t51WIq"><img src="assets/prototyping/mobile-app-video.png" alt="Captura del video del prototipo de la Mobile Application" width="900"></a></p>
 
-<p align="center"><a href="https://www.figma.com/proto/xYSodRNszkA9kbobfyR6X2?node-id=63-90&starting-point-node-id=63%3A90">Abrir el prototipo de la Mobile Application en Figma</a></p>
+<p align="center"><a href="https://www.figma.com/proto/xYSodRNszkA9kbobfyR6X2?node-id=63-90&starting-point-node-id=63%3A90">Abrir el prototipo de la Mobile Application</a></p>
 
 <p align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQARuX3oebjMRYvuatooiXC3AdzcCuIQ4ueNtBSkStwst_U?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=t51WIq">Ver el video de navegación de la Mobile Application en Microsoft Stream</a></p>
 
@@ -4747,13 +4791,13 @@ El dispositivo ZenRoom se instala en cada sala del coworking. Mide el ruido, la 
 2. **Respuesta sin aplicación.** La luz de la puerta le dice a quien llega si la sala le conviene, sin abrir el celular. El dispositivo evalúa el estado por sí mismo, de modo que la luz sigue funcionando aunque se pierda la conexión con el Edge.
 3. **Bajo costo por sala.** Cada módulo cuesta alrededor de S/ 150 con componentes de venta local, porque un coworking necesita un dispositivo por sala.
 4. **Instalación no invasiva.** Se monta en la pared junto a la puerta, con una sola alimentación USB de 5 V y sin cableado de datos.
-5. **Plataforma.** El controlador es el ESP32 DEVKIT V1 de 30 pines, programado en C++ con el framework de Arduino.
+5. **Plataforma.** El controlador es el ESP32 DEVKIT V1 de 30 pines (Espressif Systems, 2026), programado en C++ con el framework de Arduino.
 
 El diseño mantiene la coherencia con las decisiones de experiencia de las secciones anteriores. Los cuatro estados que muestra la luz de la puerta son los mismos de la sección 5.2.2 (*Optimal*, *Moderate*, *Not recommended* y *No data*), con los colores de la sección 5.1.1 y los patrones de luz de la sección 5.1.2, de manera que un miembro lee igual una sala en la aplicación que en la puerta.
 
 #### Componentes
 
-| Componente del diseño | Función | Componente en el montaje físico | Pin del ESP32 |
+| Componente del diseño | Función | Componente en el montaje físico | Pin del ESP32 en el montaje |
 |:---|:---|:---|:---|
 | ESP32 DEVKIT V1 (30 pines) | Controlador: lee los sensores, evalúa el confort, controla la luz y se comunica con el Edge por Wi-Fi | El mismo | — |
 | INMP441 (I2S) | Nivel sonoro en dB(A), calculado dentro del dispositivo | Potenciómetro que fija un nivel de prueba entre 30 y 99,9 dB | GPIO 34 |
@@ -4790,6 +4834,42 @@ https://wokwi.com/projects/481710853765583873
 
 La simulación y el montaje físico usan los mismos pines. El potenciómetro va al GPIO 34, del ADC1, que sigue disponible con el Wi-Fi activo, y el ECHO del sensor ultrasónico al GPIO 35, que solo funciona como entrada. Ningún pin usado es de arranque (GPIO 0, 2, 5, 12 y 15), que alteran el inicio del controlador si un sensor los fuerza a un nivel.
 
+#### Carga del firmware
+
+El firmware se compila y se carga en el ESP32 desde Arduino IDE 2, con el core esp32 de Espressif 3.3.12 y la placa DOIT ESP32 DEVKIT V1. Las bibliotecas instaladas desde el gestor son ArduinoMqttClient 0.1.8, DHT sensor library 1.4.7 y Adafruit Unified Sensor 1.1.15. La red Wi-Fi, el broker y los códigos del local, de la sala y del dispositivo se definen en el archivo DeviceSecrets.h, que se mantiene fuera del repositorio.
+
+<p align="center"><em>Figura 104.</em> Sketch del firmware abierto en Arduino IDE 2.</p>
+
+<p align="center"><img src="assets/iot-device/arduino-01-sketch-abierto.png" alt="Sketch del firmware abierto en Arduino IDE 2" width="800"></p>
+
+<p align="center"><em>Figura 105.</em> Archivo DeviceSecrets.h con valores de demostración para la red Wi-Fi, el broker y los códigos del local, la sala y el dispositivo.</p>
+
+<p align="center"><img src="assets/iot-device/arduino-02-deviceSecrets-demo.png" alt="Archivo DeviceSecrets.h con valores de demostración" width="800"></p>
+
+<p align="center"><em>Figura 106.</em> Gestor de placas con el core esp32 de Espressif 3.3.12 instalado.</p>
+
+<p align="center"><img src="assets/iot-device/arduino-03-gestor-placas-esp32.png" alt="Gestor de placas con el core esp32 de Espressif" width="800"></p>
+
+<p align="center"><em>Figura 107.</em> Gestor de bibliotecas con ArduinoMqttClient 0.1.8, DHT sensor library 1.4.7 y Adafruit Unified Sensor 1.1.15 instaladas.</p>
+
+<p align="center">
+  <img src="assets/iot-device/arduino-04-gestor-bibliotecas-mqtt.png" alt="ArduinoMqttClient 0.1.8 en el gestor de bibliotecas" width="300">
+  <img src="assets/iot-device/arduino-05-gestor-bibliotecas-dht.png" alt="DHT sensor library 1.4.7 en el gestor de bibliotecas" width="300">
+  <img src="assets/iot-device/arduino-06-gestor-bibliotecas-adafruit-sensor.png" alt="Adafruit Unified Sensor 1.1.15 en el gestor de bibliotecas" width="300">
+</p>
+
+<p align="center"><em>Figura 108.</em> Selección de la placa DOIT ESP32 DEVKIT V1.</p>
+
+<p align="center"><img src="assets/iot-device/arduino-07-seleccion-placa-doit-esp32.png" alt="Selección de la placa DOIT ESP32 DEVKIT V1" width="800"></p>
+
+<p align="center"><em>Figura 109.</em> Compilación exitosa del firmware. El boceto ocupa 1 012 556 bytes, 77 % del almacenamiento, y las variables globales 50 108 bytes, 15 % de la memoria dinámica.</p>
+
+<p align="center"><img src="assets/iot-device/arduino-08-compilacion-exitosa.png" alt="Compilación exitosa del firmware" width="800"></p>
+
+<p align="center"><em>Figura 110.</em> Arduino IDE con la placa DOIT ESP32 DEVKIT V1 seleccionada y listo para el paso de carga; aún no hay una placa conectada ("[not connected]").</p>
+
+<p align="center"><img src="assets/iot-device/arduino-09-puerto-sin-esp32.png" alt="Placa seleccionada y puerto USB en Arduino IDE" width="800"></p>
+
 #### Evaluación del confort
 
 El dispositivo compara cada lectura con dos niveles de umbral, *warn* y *critical*, el mismo modelo que el administrador configura en Comfort Thresholds y que el cloud envía al Edge. Si un valor supera el primer nivel, la sala pasa a *Moderate*; si supera el segundo, a *Not recommended*. El estado de la sala es el peor de sus variables, y el ruido solo cuenta cuando la sala está ocupada, porque el ruido de una sala vacía no afecta a nadie. Si el sensor de temperatura no responde, la sala pasa a *No data* y la luz se apaga.
@@ -4802,11 +4882,18 @@ Los valores de la demostración son los siguientes; en producción llegan del cl
 | Temperatura | más de 26 °C o menos de 20 °C | más de 28 °C o menos de 18 °C |
 | Humedad | más de 60 % o menos de 30 % | más de 70 % o menos de 25 % |
 
-En cada lectura el dispositivo emite un mensaje JSON con los valores y el estado. Es el formato que se publica por MQTT hacia la Edge API:
+El dispositivo publica un lote JSON cada 10 segundos, seis por minuto UTC, en el tópico `comfort/<site>/room/<room>/readings` con QoS 1. El lote lleva los diez niveles LAeq de un segundo y un histograma de 70 intervalos de 1 dB desde 30 dB, con el que la Edge API calcula los percentiles, además de la temperatura, la humedad y la presencia:
 
-```json
-{"deviceId":"zenroom-demo-01","temperature":23.5,"humidity":45.0,"noiseDb":56.9,"occupied":false,"comfort":"optimal"}
+```text
+{"device_id":"zr-sala-03","room_id":"sala-03","boot_id":"<32 hex, nuevo en cada arranque>","seq":1,
+ "ts":"2026-11-18T11:07:00Z","window_s":10,"fw_version":"zenroom-forecast-v3",
+ "acoustic":{"laeq_1s":[52.0, ... 10 valores],"lmax":52.0,"lmin":52.0,
+             "hist_min_db":30.0,"hist_bin_db":1.0,"hist":[... 70 conteos, 80 en total]},
+ "climate":{"temp_c":24.00,"rh_pct":55.0},
+ "presence":{"state":"occupied","occupied_s":10.00,"transitions":0}}
 ```
+
+`boot_id` y `seq` permiten a la Edge API descartar los reenvíos y contar los lotes perdidos entre arranques. Además de las lecturas, el dispositivo publica el pronóstico en `comfort/<site>/device/<device>/forecast`, su estado en `comfort/<site>/device/<device>/status` (`online` retenido y `offline` como testamento del broker) y recibe el límite de temperatura, entre 18 y 30 °C, en `comfort/<site>/device/<device>/cmd`.
 
 #### Flujos de interacción
 
@@ -4816,7 +4903,7 @@ El dispositivo participa en tres flujos, uno por cada persona que interactúa co
 
 **El dispositivo actualiza su estado.** Es el flujo que se ejecuta en la simulación:
 
-<p align="center"><em>Figura 104.</em> Estados de la luz de la puerta del dispositivo ZenRoom.</p>
+<p align="center"><em>Figura 111.</em> Estados de la luz de la puerta del dispositivo ZenRoom.</p>
 
 ```mermaid
 stateDiagram-v2
@@ -4848,7 +4935,7 @@ El montaje físico de ZenRoom es un nodo de monitoreo ambiental por sala sobre u
 
 **Indicadores y controles locales.** Los LED verde, ámbar y rojo se conectan a los GPIO 21, 19 y 18 y muestran las condiciones óptimas, moderadas y no recomendadas. El estado corresponde a la condición más desfavorable de temperatura, humedad y ruido, y el ruido interviene cuando se detecta ocupación. Al entrar en rojo, el buzzer del GPIO 26 emite un aviso limitado a cuatro segundos. Los pulsadores de los GPIO 13, 25 y 32 permiten probar el sonido, silenciar los avisos automáticos durante 60 segundos y alternar temporalmente entre presencia automática, sala ocupada y sala vacía.
 
-**Procesamiento y comunicación.** El firmware consulta el DHT22 cada 2,2 segundos aproximadamente y la presencia cada 250 milisegundos. La entrada acústica se muestrea cada 125 milisegundos y se resume en ventanas de diez segundos alineadas con la hora UTC. Cada lote JSON contiene los identificadores del dispositivo, la sala y el arranque, una secuencia, la fecha y hora UTC y las variables ambientales. Los lotes se publican por Wi-Fi y MQTT con confirmación QoS 1 hacia el broker que usa la Edge API, que prepara los agregados por minuto y los envía a la Cloud API por HTTP.
+**Procesamiento y comunicación.** El firmware consulta el DHT22 cada 2,2 segundos aproximadamente y la presencia cada 250 milisegundos. La entrada acústica se muestrea cada 125 milisegundos y se resume en ventanas de diez segundos alineadas con la hora UTC. Cada lote JSON contiene los identificadores del dispositivo, la sala y el arranque, una secuencia, la fecha y hora UTC y las variables ambientales. Los lotes se publican por Wi-Fi y MQTT (OASIS, 2019) con confirmación QoS 1 hacia el broker que usa la Edge API, que prepara los agregados por minuto y los envía a la Cloud API por HTTP.
 
 **Continuidad de funcionamiento.** La evaluación del confort y el control de los indicadores se ejecutan en el ESP32, mientras una tarea separada gestiona la comunicación. El firmware tiene una cola de reenvío en LittleFS y una alternativa en memoria RAM para los lotes que esperan envío, y reintenta su publicación al recuperar la conexión. Ante una lectura fallida aislada del DHT22, usa la última válida, y si el sensor deja de responder por más de diez segundos, omite las ventanas afectadas y apaga el semáforo para representar la ausencia de datos.
 
@@ -4866,7 +4953,7 @@ En esta sección se especifican los productos de software que usan los integrant
 
 | Producto | Propósito en el proyecto | Ruta |
 |:---|:---|:---|
-| Trello | Gestión del Product Backlog y de los Sprints: tablero con las historias, asignación de tareas y seguimiento de su estado. | https://trello.com/b/6aadd8838380f778bde98565/sensework-zenroom-product-backlog-av1 |
+| Trello | Gestión del Product Backlog y de los Sprints: tablero con las historias, asignación de tareas y seguimiento de su estado. | https://trello.com/b/nn477GGQ |
 | GitHub | Organización `Grupo03-IOT`, que aloja los repositorios de todos los productos y del informe, y los *pull requests* con los que se revisa e integra el trabajo. | https://github.com/Grupo03-IOT |
 
 #### Requirements Management
@@ -4880,7 +4967,7 @@ En esta sección se especifican los productos de software que usan los integrant
 
 | Producto | Propósito en el proyecto | Ruta |
 |:---|:---|:---|
-| Figma | Sistema de diseño, wireframes, mock-ups y prototipos de la Landing Page y de las aplicaciones. | https://www.figma.com |
+| Figma | Sistema de diseño, wireframes, mock-ups y prototipos de la Landing Page y de las aplicaciones. | https://www.figma.com; archivo del proyecto: https://www.figma.com/design/xYSodRNszkA9kbobfyR6X2 |
 | Canva | Material gráfico y presentaciones del equipo. | https://www.canva.com |
 | Wokwi | Diseño y simulación del circuito del dispositivo IoT. | https://wokwi.com |
 
@@ -4893,8 +4980,8 @@ En esta sección se especifican los productos de software que usan los integrant
 | Eclipse Temurin JDK 21 | Entorno de ejecución y compilación de Java para el RESTful API. Gradle se usa mediante el *wrapper* incluido en el repositorio, por lo que no requiere instalación. | https://adoptium.net/temurin/releases/?version=21 |
 | Docker Desktop | Ejecución local de PostgreSQL 18 y pgAdmin mediante Docker Compose, y construcción de la imagen del RESTful API. | https://www.docker.com/products/docker-desktop/ |
 | Azure CLI | Creación y configuración de los recursos de Azure donde se despliega el RESTful API: Container Apps, PostgreSQL, Container Registry e identidades. | https://learn.microsoft.com/cli/azure/install-azure-cli |
-| Python 3 | Lenguaje de la Edge API, desarrollada con Flask, Peewee y SQLite, y del simulador de dispositivos. | https://www.python.org/downloads/ |
-| Eclipse Mosquitto | Broker MQTT entre el dispositivo y la Edge API. | https://mosquitto.org/download/ |
+| Python 3 | Lenguaje de la Edge API, desarrollada con Flask (Pallets Projects, 2026), Peewee (Leifer, 2026) y SQLite, y del simulador de dispositivos. | https://www.python.org/downloads/ |
+| Eclipse Mosquitto | Broker MQTT entre el dispositivo y la Edge API (Eclipse Foundation, 2026). | https://mosquitto.org/download/ |
 | Visual Studio Code | Editor para la Landing Page, la Web Application, la Edge API y el firmware. | https://code.visualstudio.com/download |
 | Node.js | Entorno para instalar las dependencias y ejecutar el servidor de desarrollo de la Web Application. | https://nodejs.org/en/download |
 | Flutter SDK | Framework de la Mobile Application. | https://docs.flutter.dev/get-started/install |
@@ -4930,7 +5017,7 @@ En esta sección se especifican los productos de software que usan los integrant
 
 ### _6.1.2. Source Code Management._
 
-El código fuente y la documentación de ZenRoom se gestionan con Git y se alojan en la organización Grupo03-IOT de GitHub. Cada producto del proyecto vive en su propio repositorio, de modo que el informe, el Landing Page, las dos aplicaciones y los servicios se desarrollan, se revisan y se despliegan de forma independiente. Todos los repositorios comparten el mismo modelo de ramificación, GitFlow, y la misma convención de mensajes de commit, Conventional Commits, para que cualquier integrante pueda trabajar en cualquiera de ellos sin aprender reglas distintas.
+El código fuente y la documentación de ZenRoom se gestionan con Git y se alojan en la organización Grupo03-IOT de GitHub. Cada producto del proyecto vive en su propio repositorio, de modo que el informe, el Landing Page, las dos aplicaciones y los servicios se desarrollan, se revisan y se despliegan de forma independiente. Todos los repositorios comparten el mismo modelo de ramificación, GitFlow (Driessen, 2010), y la misma convención de mensajes de commit, Conventional Commits (Conventional Commits, s. f.), para que cualquier integrante pueda trabajar en cualquiera de ellos sin aprender reglas distintas. Las versiones publicadas llevan una etiqueta de Versionado Semántico 2.0.0 (Preston-Werner, 2013), como `v1.7.0` en la Cloud API.
 
 **Report**
 
@@ -5314,7 +5401,7 @@ Se despliegan en un equipo ubicado dentro del coworking, por ejemplo un mini PC 
 
 **6. Embedded Application (firmware del ESP32)**
 
-1. Se instala Arduino CLI, el núcleo de Espressif y las librerías `ArduinoMqttClient`, `DHT sensor library` y `Adafruit Unified Sensor`:
+1. Se instala Arduino CLI, el núcleo de Espressif y las bibliotecas `ArduinoMqttClient`, `DHT sensor library` y `Adafruit Unified Sensor`:
    ```bash
    arduino-cli core install esp32:esp32
    ```
@@ -5452,13 +5539,13 @@ L: Leader (líder del aspecto). C: Collaborator (colaborador). Una celda vacía 
 
 El objetivo del Sprint 1 es que el administrador de un coworking conozca ZenRoom y pueda poner su espacio en la plataforma: que un visitante comprenda la propuesta de valor, la privacidad y los planes y solicite una demostración desde la Landing Page; que un administrador se registre, inicie sesión, dé de alta sus locales, salas, tipos de sala y dispositivos y consulte el estado general de su local desde la Web Application; y que ambos productos se apoyen en servicios REST seguros y documentados. Para lograrlo, el equipo comprometió 17 historias (42 Story Points) y las descompuso en 47 tareas con 194 horas estimadas, repartidas entre el frontend (Landing Page y Web Application) y el backend (cloud-api), junto con las tareas generales de despliegue y pruebas.
 
-El seguimiento del sprint se realiza en un tablero de Trello con las columnas To-Do, In-Process, To-Review y Done. La siguiente figura muestra el estado del tablero al iniciar el sprint.
+El seguimiento del sprint se realiza en un tablero de Trello con las columnas To-Do, In-Process, To-Review y Done. La siguiente figura muestra el estado del tablero al iniciar el sprint, por lo que la tabla siguiente registra las tareas tal como se planificaron, todas en To-Do. El estado al cierre del sprint se resume en el Product Backlog, con 15 historias en Done.
 
-<p align="center"><em>Figura 105.</em> Tablero de Trello del Sprint 1 al iniciar el sprint.</p>
+<p align="center"><em>Figura 112.</em> Tablero de Trello del Sprint 1 al iniciar el sprint.</p>
 
 <p align="center"><img src="img/sprint-1-board.png" alt="Tablero del Sprint 1 en Trello" width="900"></p>
 
-URL del Board: https://trello.com/b/6ac5df06fd8b13362fc43983
+URL del Board: https://trello.com/b/z9rHE4cK
 
 La siguiente tabla especifica las historias asignadas al Sprint 1 y las tareas resultantes de su descomposición. Las filas de la sección "Tareas generales" corresponden a tareas que no dependen de una historia en particular, sino de una restricción general del proyecto, como el despliegue, la documentación de la API o las pruebas. Cada tarea se asignó según la matriz de líderes y colaboradores de la sección 6.2.1.2, y su estado parte en To-Do.
 
@@ -5473,7 +5560,7 @@ La siguiente tabla especifica las historias asignadas al Sprint 1 y las tareas r
 |  | US02 | Explorar funcionalidades del producto | T03 | Sección de funcionalidades | Presentar el monitoreo acústico y térmico por sala, las alertas y la analítica histórica, con el detalle desplegable de cada funcionalidad. | 3 | Solis, Giancarlo | To-Do |
 |  | US03 | Conocer la aplicación móvil | T04 | Sección de la aplicación móvil | Describir el mapa de salas con el semáforo de confort y el histórico de tranquilidad por hora, e incluir la garantía de privacidad en la aplicación. | 3 | Luyo, Sandra | To-Do |
 |  | US04 | Verificar el compromiso de privacidad | T05 | Sección de privacidad | Declarar que el audio se procesa en el dispositivo y nunca se graba, almacena ni transmite, y dejar un acceso permanente a la declaración desde el pie de página. | 3 | Espino, Alejandro | To-Do |
-|  | US05 | Consultar los planes disponibles | T06 | Sección de planes | Mostrar los planes con sus características y condiciones de contratación, e identificar las diferencias entre ellos para compararlos. | 3 | Lang, Werner | To-Do |
+|  | US05 | Conocer el modelo de contratación | T06 | Sección de planes | Mostrar los planes con sus características y condiciones de contratación, e identificar las diferencias entre ellos para compararlos. | 3 | Lang, Werner | To-Do |
 |  | US06 | Solicitar una demostración | T07 | Formulario de demostración | Construir el formulario de contacto con validación en el cliente (correo con formato válido y campos obligatorios) y mensajes de error específicos por campo. | 5 | Llamccaya, Juan Paul | To-Do |
 |  |  |  | T08 | Envío y confirmación de la solicitud | Enviar la solicitud, mostrar la confirmación de recepción y resolver los estados de carga y error. | 3 | Huarcaya, Gilbert | To-Do |
 |  | US07 | Resolver dudas frecuentes | T09 | Sección de preguntas frecuentes | Agrupar las preguntas por temática (instalación, costo, privacidad y medición) y desplegar la respuesta al seleccionar una pregunta. | 3 | Huarcaya, Gilbert | To-Do |
@@ -5519,9 +5606,9 @@ La siguiente tabla especifica las historias asignadas al Sprint 1 y las tareas r
 |  |  |  | T47 | Validación de criterios de aceptación | Verificar manualmente los escenarios Gherkin de las 17 historias sobre las aplicaciones desplegadas y registrar el resultado. | 5 | Solis, Giancarlo | To-Do |
 | | | | | **Total** | | **194** | | |
 
-Al cierre del Sprint 1, el Product Backlog registraba 15 historias en Done, 11 en In Progress y 39 sin iniciar. De las 17 historias del sprint quedaron en Done US01, US02, US04, US07 y TS23; en In Progress TS7, TS8, TS10, US03, US05, US06, US08, US11, US12, US13 y US40; y US09 sin iniciar. El tablero se puede consultar en https://trello.com/b/nn477GGQ.
+La tabla de 47 tareas es el backlog planificado del Sprint 1, por lo que todas figuran en To-Do al iniciar el sprint; el estado de cierre está en el tablero del Product Backlog de la Figura 113. Al cierre del Sprint 1, el Product Backlog registraba 15 historias en Done, 11 en In Progress y 39 sin iniciar. De las 17 historias del sprint quedaron en Done US01, US02, US04, US07 y TS23; en In Progress TS7, TS8, TS10, US03, US05, US06, US08, US11, US12, US13 y US40; y US09 sin iniciar. El tablero se puede consultar en https://trello.com/b/nn477GGQ.
 
-<p align="center"><em>Figura 106.</em> Estado del Product Backlog al cierre del Sprint 1.</p>
+<p align="center"><em>Figura 113.</em> Estado del Product Backlog al cierre del Sprint 1.</p>
 
 <p align="center"><img src="assets/product-backlog/trello-pb-sprint1.png" alt="Tablero del Product Backlog con 15 historias en Done al cierre del Sprint 1" width="700"></p>
 
@@ -5580,11 +5667,11 @@ Feature: US11 - Register sites
 
 La ejecución completa dio 14 pruebas aprobadas, ninguna fallida y ninguna omitida.
 
-<p align="center"><em>Figura 107.</em> Resultado de la suite de pruebas de cloud-api.</p>
+<p align="center"><em>Figura 114.</em> Resultado de la suite de pruebas de cloud-api.</p>
 
 <p align="center"><img src="assets/testing/tb1-cloud-api-test-report.png" alt="Reporte de Gradle con 14 pruebas aprobadas" width="900"></p>
 
-<p align="center"><em>Figura 108.</em> Escenarios de aceptación de la US11 ejecutados con Cucumber.</p>
+<p align="center"><em>Figura 115.</em> Escenarios de aceptación de la US11 ejecutados con Cucumber.</p>
 
 <p align="center"><img src="assets/testing/tb1-cloud-api-cucumber-report.png" alt="Reporte de Cucumber con los tres escenarios de la US11 aprobados" width="900"></p>
 
@@ -5773,7 +5860,7 @@ En el Sprint 1 cada producto se trabajó en su propio repositorio de la organiza
 
 El repositorio tiene cuatro commits de Llamccaya Arone entre el 3 y el 6 de octubre: la primera versión publicada, el cambio del logotipo por el de SenseWork y el ajuste de colores para que el Landing Page use la misma paleta que la Web Application. El sitio se publica desde la rama main, así que cada uno de esos commits cambió la versión que se ve en línea.
 
-<p align="center"><em>Figura 109.</em> Analíticos de colaboración del repositorio zenroom-landing.</p>
+<p align="center"><em>Figura 116.</em> Analíticos de colaboración del repositorio zenroom-landing.</p>
 
 <p align="center"><img src="assets/collaboration/tb1-landing-contributors.png" alt="Contributors de zenroom-landing en GitHub" width="900"></p>
 
@@ -5781,7 +5868,7 @@ El repositorio tiene cuatro commits de Llamccaya Arone entre el 3 y el 6 de octu
 
 cloud-api concentra 63 commits de Espino Flores (GitHub atribuye 58 a su usuario y los otros 5 se hicieron con otra dirección de correo), de finales de agosto y del 1 de septiembre, cuando se construyó el servicio con sus cuatro bounded contexts. En el Sprint 1 se sumaron los tres commits de Huarcaya Matias con la suite de pruebas de la sección 6.2.1.5, que entraron por pull request a dev y después a main. Las aplicaciones se diseñaron sobre los endpoints que ya existían y, en su modo real, apuntan a esa misma API ejecutándose en local.
 
-<p align="center"><em>Figura 110.</em> Analíticos de colaboración del repositorio cloud-api.</p>
+<p align="center"><em>Figura 117.</em> Analíticos de colaboración del repositorio cloud-api.</p>
 
 <p align="center"><img src="assets/collaboration/tb1-cloud-api-contributors.png" alt="Contributors de cloud-api en GitHub" width="900"></p>
 
@@ -5789,7 +5876,7 @@ cloud-api concentra 63 commits de Espino Flores (GitHub atribuye 58 a su usuario
 
 La primera versión entró en un solo commit de Luyo Correa el 6 de octubre. Sigue la misma organización por bounded context del Capítulo IV (identity, monitoring, alerting e insights) y arranca en modo demostración con datos de muestra, porque las alertas, los miembros y los dispositivos todavía no tienen endpoint en cloud-api.
 
-<p align="center"><em>Figura 111.</em> Analíticos de colaboración del repositorio zenroom-web-app.</p>
+<p align="center"><em>Figura 118.</em> Analíticos de colaboración del repositorio zenroom-web-app.</p>
 
 <p align="center"><img src="assets/collaboration/tb1-web-app-contributors.png" alt="Contributors de zenroom-web-app en GitHub" width="900"></p>
 
@@ -5797,7 +5884,7 @@ La primera versión entró en un solo commit de Luyo Correa el 6 de octubre. Sig
 
 También entró en un solo commit de Luyo Correa el 6 de octubre, con la misma separación por contexto, el mismo modo demostración y dos pruebas unitarias del dominio de salas.
 
-<p align="center"><em>Figura 112.</em> Analíticos de colaboración del repositorio zenroom-mobile-app.</p>
+<p align="center"><em>Figura 119.</em> Analíticos de colaboración del repositorio zenroom-mobile-app.</p>
 
 <p align="center"><img src="assets/collaboration/tb1-mobile-app-contributors.png" alt="Contributors de zenroom-mobile-app en GitHub" width="900"></p>
 
@@ -5855,15 +5942,15 @@ L: Leader (líder del aspecto). C: Collaborator (colaborador). Una celda vacía 
 <a id="6223-sprint-backlog-2"></a>
 #### 6.2.2.3. Sprint Backlog 2.
 
-Con el Sprint 2 se busca que una lectura del dispositivo físico pase por la Edge API del local, llegue al RESTful API en Azure y se vea en la Web Application y en la Mobile Application, que dejan de usar datos de muestra. Para eso el equipo se comprometió con las 17 historias del Sprint Planning 2 (85 Story Points), divididas en 51 tareas con 231 horas estimadas. La tabla también agrupa tareas que no suman Story Points al sprint: las que conectan con la Cloud API seis historias del Sprint 1 (US08, US09, US11, US12, US19 y US40) y la del broker MQTT del local (TS16), que necesita la recepción de lotes de TS2.
+Con el Sprint 2 se busca que una lectura del dispositivo físico pase por la Edge API del local, llegue al RESTful API en Azure y se vea en la Web Application y en la Mobile Application, que dejan de usar datos de muestra. Para eso el equipo se comprometió con las 17 historias del Sprint Planning 2 (85 Story Points), divididas en 51 tareas con 231 horas estimadas. La tabla también agrupa tareas que no suman Story Points al sprint: las que conectan con la Cloud API seis historias del Sprint 1 (US08, US09, US11, US12, US19 y US40) y la del broker MQTT del local (TS16), que necesita la recepción de lotes de TS2. Por eso la tabla lista 24 historias y 103 Story Points: los 85 de las 17 historias del sprint, los 15 de las seis historias del Sprint 1 y los 3 de TS16.
 
 El seguimiento se hace en un tablero de Trello con las columnas To-Do, In-Process, To-Review y Done, igual que en el Sprint 1.
 
-<p align="center"><em>Figura 113.</em> Tablero de Trello del Sprint 2 al cierre del sprint.</p>
+<p align="center"><em>Figura 120.</em> Tablero de Trello del Sprint 2 al cierre del sprint.</p>
 
 <p align="center"><img src="assets/sprint-backlog/trello-sprint-backlog-2.png" alt="Tablero del Sprint Backlog 2 con 43 tareas en Done, 3 en In-Process, 1 en To-Review y 4 en To-Do" width="900"></p>
 
-El tablero del sprint se puede consultar en https://trello.com/b/WcwRBQlk
+El tablero del sprint se puede consultar en https://trello.com/b/Eyjh2ztP
 
 En la tabla están las historias del Sprint 2 con sus tareas. Las filas de "Tareas generales" son tareas que el proyecto necesita aunque no correspondan a una historia, como el despliegue, las pruebas o las entrevistas de validación.
 
@@ -5928,11 +6015,11 @@ En la tabla están las historias del Sprint 2 con sus tareas. Las filas de "Tare
 
 Al cierre del Sprint 2 el tablero registra 43 tareas en Done, 3 en In-Process, 1 en To-Review y 4 en To-Do. Las tareas T03 a T08 conectan con la Cloud API las historias US08, US09, US11, US12, US40 y US19 del Sprint 1, que hasta TB1 usaban datos de muestra, y por eso se agrupan como tareas generales de la Web Application. Las tareas T48 a T51 detallan las historias US10, US25 y TS5 del Sprint Planning 2.
 
-Lo que sigue abierto y pasa al siguiente sprint es la prueba del armado del dispositivo físico (T36) y la revisión de la lectura de sus sensores (T34), la instalación de la Edge API en el equipo del local (T32), la publicación de la primera versión de la Mobile Application (T20), los textos de los hallazgos de Insights en la Web Application (T10), los contenidos de la Landing Page (T01 y T02) y las pruebas de aceptación sobre las aplicaciones desplegadas (T40).
+Lo que pasa al siguiente sprint es la prueba del armado del dispositivo físico (T36) y la revisión de la lectura de sus sensores (T34), la instalación de la Edge API en el equipo del local (T32), la publicación de la primera versión de la Mobile Application (T20), los textos de los hallazgos de Insights en la Web Application (T10), los contenidos de la Landing Page (T01 y T02) y las pruebas de aceptación sobre las aplicaciones desplegadas (T40). En el Sprint Backlog 3 esas tareas llevan otro identificador: T36 es T25, T34 es T24, T32 es T43, T20 es T38, T10 es T34, T40 es T46, y T01 y T02 conservan el suyo.
 
 Al cierre del Sprint 2, el Product Backlog registraba 38 historias en Done, 13 en In Progress y 14 sin iniciar. El tablero se puede consultar en https://trello.com/b/nn477GGQ.
 
-<p align="center"><em>Figura 114.</em> Estado del Product Backlog al cierre del Sprint 2.</p>
+<p align="center"><em>Figura 121.</em> Estado del Product Backlog al cierre del Sprint 2.</p>
 
 <p align="center"><img src="assets/product-backlog/trello-pb-sprint2.png" alt="Tablero del Product Backlog con 38 historias en Done al cierre del Sprint 2" width="700"></p>
 
@@ -6009,7 +6096,13 @@ Las pruebas del Sprint 2 acompañan a cada rebanada vertical del RESTful API y s
 | Integración | CredentialsControllerTest | Listado sin la clave, revocación, credencial inexistente y revocación por un miembro | TS7 | 4 |
 | Integración | UsersControllerTest | Listado de cuentas para el administrador y rechazo para un miembro | US10 | 2 |
 
+<p align="center"><em>Figura 122.</em> Ejecución de las pruebas en Visual Studio Code.</p>
+
 <p align="center"><img src="assets/testing/av3-cloud-api-test-report.png" alt="Testing report in visual studio" width="900"></p>
+
+<p align="center"><em>Figura 123.</em> Ejecución del workflow de integración continua en GitHub Actions.</p>
+
+<p align="center"><img src="assets/testing/av2-ci-workflow-runs.png" alt="Ejecuciones del workflow de CI y del despliegue en GitHub Actions" width="900"></p>
 
 Los commits que incorporaron estas pruebas son los siguientes:
 
@@ -6033,31 +6126,31 @@ La evidencia de ejecución del Sprint 2 muestra que una lectura recorre la caden
 
 El firmware se ejecutó en el simulador Wokwi con el mismo código y los mismos pines del montaje físico, acompañado de dispositivos de prueba que publican con el mismo contrato de lotes. En la figura siguiente el simulador ya conectó a la red y al broker, superó la autoprueba de la red neuronal frente a Keras y quedó suscrito al tópico de comandos de su sala.
 
-<p align="center"><em>Figura 115.</em> Firmware del dispositivo en ejecución: autoprueba del modelo, conexión a la red y suscripción al broker MQTT.</p>
+<p align="center"><em>Figura 124.</em> Firmware del dispositivo en ejecución: autoprueba del modelo, conexión a la red y suscripción al broker MQTT.</p>
 
 <p align="center"><img src="assets/execution/sprint2-1.jpg" alt="Simulación del firmware con la salida serie de la autoprueba y la conexión MQTT" width="800"></p>
 
 La Web Application del administrador muestra las salas con su estado de confort, su última lectura y su ocupación. Cada sala toma su estado de las lecturas que llegaron por la cadena, y las que no tienen una lectura reciente se marcan como tales.
 
-<p align="center"><em>Figura 116.</em> Resumen del local en la Web Application con tres salas alimentadas por el dispositivo y por dispositivos de prueba.</p>
+<p align="center"><em>Figura 125.</em> Resumen del local en la Web Application con tres salas alimentadas por el dispositivo y por dispositivos de prueba.</p>
 
 <p align="center"><img src="assets/execution/sprint2-2.jpg" alt="Resumen del local con tres salas en la Web Application" width="900"></p>
 
 La pantalla de dispositivos lista cada dispositivo con su sala, su estado de conexión, su última conexión, la versión de firmware y los lotes perdidos. El estado conectado se calcula con el último mensaje retenido de cada dispositivo, que el broker actualiza solo cuando el dispositivo se cae.
 
-<p align="center"><em>Figura 117.</em> Dispositivos del local con su estado de conexión, firmware y lotes perdidos.</p>
+<p align="center"><em>Figura 126.</em> Dispositivos del local con su estado de conexión, firmware y lotes perdidos.</p>
 
 <p align="center"><img src="assets/execution/sprint2-3.jpg" alt="Pantalla de dispositivos de la Web Application" width="900"></p>
 
 El análisis de una sala combina el ruido, la temperatura y la presencia del periodo elegido con la temperatura exterior, y marca cuándo los datos son suficientes para que una correlación sea confiable.
 
-<p align="center"><em>Figura 118.</em> Análisis de una sala por periodo en la Web Application, con correlación y comparación de salas.</p>
+<p align="center"><em>Figura 127.</em> Análisis de una sala por periodo en la Web Application, con correlación y comparación de salas.</p>
 
 <p align="center"><img src="assets/execution/sprint2-4.jpg" alt="Pantalla de análisis de una sala con la correlación y la comparación de salas" width="800"></p>
 
 La Mobile Application del miembro lista las salas con el semáforo de confort y sus filtros, y muestra el ruido, la temperatura y la presencia de cada una con los mismos datos que la Web Application.
 
-<p align="center"><em>Figura 119.</em> Lista de salas en la Mobile Application del miembro.</p>
+<p align="center"><em>Figura 128.</em> Lista de salas en la Mobile Application del miembro.</p>
 
 <p align="center"><img src="assets/execution/sprint2-5.jpg" alt="Lista de salas con filtros en la Mobile Application" width="260"></p>
 
@@ -6121,51 +6214,51 @@ El parámetro `period` acepta un mes (`2026-10`), una semana ISO (`2026-W42`) o 
 
 Las figuras siguientes muestran las respuestas del servicio desplegado, obtenidas desde la documentación publicada con el usuario administrador. En la comparación de salas, cada sala se mide contra el umbral de su propio tipo: la cabina telefónica registra el ruido más alto, pero no ocupa el primer lugar porque su umbral es más estricto.
 
-<p align="center"><em>Figura 120.</em> Inicio de sesión del administrador en el servicio desplegado.</p>
+<p align="center"><em>Figura 129.</em> Inicio de sesión del administrador en el servicio desplegado.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-login.png" alt="Respuesta 200 de POST /api/v1/auth/login con el token difuminado" width="700"></p>
 
-<p align="center"><em>Figura 121.</em> Consulta de los locales registrados.</p>
+<p align="center"><em>Figura 130.</em> Consulta de los locales registrados.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-sites.png" alt="Respuesta 200 de GET /api/v1/sites con el local coworking-lima-centro" width="700"></p>
 
-<p align="center"><em>Figura 122.</em> Consulta de las salas con su última lectura.</p>
+<p align="center"><em>Figura 131.</em> Consulta de las salas con su última lectura.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-rooms.png" alt="Respuesta 200 de GET /api/v1/rooms con el tipo de sala y el resumen de la última lectura" width="700"></p>
 
-<p align="center"><em>Figura 123.</em> Consulta de los dispositivos de una sala.</p>
+<p align="center"><em>Figura 132.</em> Consulta de los dispositivos de una sala.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-devices.png" alt="Respuesta 200 de GET /api/v1/devices con la última conexión del dispositivo" width="700"></p>
 
-<p align="center"><em>Figura 124.</em> Consulta de los Edge y su latido.</p>
+<p align="center"><em>Figura 133.</em> Consulta de los Edge y su latido.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-edges.png" alt="Respuesta 200 de GET /api/v1/edges con el Edge en estado online" width="700"></p>
 
-<p align="center"><em>Figura 125.</em> Análisis de una sala en un periodo: cobertura y hallazgos.</p>
+<p align="center"><em>Figura 134.</em> Análisis de una sala en un periodo: cobertura y hallazgos.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-insights-1.png" alt="Primera parte de la respuesta de GET /api/v1/insights/rooms/{roomId} con la cobertura y los hallazgos" width="700"></p>
 
-<p align="center"><em>Figura 126.</em> Análisis de una sala en un periodo: medidas, episodios y distribución.</p>
+<p align="center"><em>Figura 135.</em> Análisis de una sala en un periodo: medidas, episodios y distribución.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-insights-2.png" alt="Segunda parte de la respuesta con las medidas, los episodios de ruido y la distribución" width="700"></p>
 
-<p align="center"><em>Figura 127.</em> Perfil horario de una sala: primeras franjas.</p>
+<p align="center"><em>Figura 136.</em> Perfil horario de una sala: primeras franjas.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-hourly-1.png" alt="Primera parte de la respuesta de GET /api/v1/insights/rooms/{roomId}/hourly-profile" width="700"></p>
 
-<p align="center"><em>Figura 128.</em> Perfil horario de una sala: últimas franjas.</p>
+<p align="center"><em>Figura 137.</em> Perfil horario de una sala: últimas franjas.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-hourly-2.png" alt="Segunda parte de la respuesta del perfil horario con las franjas de las 21 a las 23 horas" width="700"></p>
 
-<p align="center"><em>Figura 129.</em> Comparación de las salas de un local: primeras posiciones.</p>
+<p align="center"><em>Figura 138.</em> Comparación de las salas de un local: primeras posiciones.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-ranking-1.png" alt="Primera parte de la respuesta de GET /api/v1/insights/sites/{siteId}/rooms" width="700"></p>
 
-<p align="center"><em>Figura 130.</em> Comparación de las salas de un local: últimas posiciones.</p>
+<p align="center"><em>Figura 139.</em> Comparación de las salas de un local: últimas posiciones.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-ranking-2.png" alt="Segunda parte de la comparación con la sala de mejor cumplimiento al final" width="700"></p>
 
-<p align="center"><em>Figura 131.</em> Respuesta de error con el código del catálogo.</p>
+<p align="center"><em>Figura 140.</em> Respuesta de error con el código del catálogo.</p>
 
 <p align="center"><img src="assets/services/sprint2-swagger-error-404.png" alt="Respuesta 404 con el código MONITORING_SITE_NOT_FOUND" width="700"></p>
 
@@ -6188,35 +6281,35 @@ Las actividades realizadas fueron las siguientes:
 7. **Verificación.** El servicio responde `UP` en `/actuator/health`, Flyway aplicó las migraciones de los cuatro esquemas en la base de datos de Azure, la documentación OpenAPI está publicada y las pruebas de humo confirmaron el registro, el inicio de sesión, el rechazo de peticiones sin token (401), el rechazo por rol (403) y la redirección de HTTP a HTTPS.
 8. **Despliegue continuo.** Se creó la identidad `id-github-cloud-api`, con los roles `AcrPush` sobre el registro y *Container Apps Contributor* sobre el grupo de recursos, y una credencial federada que solo acepta al repositorio `cloud-api` en su entorno `production`. Con ella, el flujo `deploy.yml` desplegó el release `v1.3.0` sin intervención manual y comprobó el estado `UP` del servicio.
 
-<p align="center"><em>Figura 132.</em> Cómputo y almacenamiento del servidor de Azure Database for PostgreSQL.</p>
+<p align="center"><em>Figura 141.</em> Cómputo y almacenamiento del servidor de Azure Database for PostgreSQL.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-postgres-compute.png" alt="Configuración del servidor PostgreSQL con el nivel Burstable B1ms y 32 GiB de almacenamiento" width="700"></p>
 
-<p align="center"><em>Figura 133.</em> Reglas de red del servidor PostgreSQL.</p>
+<p align="center"><em>Figura 142.</em> Reglas de red del servidor PostgreSQL.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-postgres-networking.png" alt="Configuración de red del servidor PostgreSQL con acceso público restringido por firewall" width="700"></p>
 
-<p align="center"><em>Figura 134.</em> Modo de permisos del Azure Container Registry.</p>
+<p align="center"><em>Figura 143.</em> Modo de permisos del Azure Container Registry.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-acr-rbac.png" alt="Modo de asignación de roles RBAC del registro de contenedores" width="700"></p>
 
-<p align="center"><em>Figura 135.</em> Creación del entorno de Container Apps.</p>
+<p align="center"><em>Figura 144.</em> Creación del entorno de Container Apps.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-containerapps-environment.png" alt="Datos básicos del entorno de Container Apps cafecito-env" width="700"></p>
 
-<p align="center"><em>Figura 136.</em> Red del entorno de Container Apps.</p>
+<p align="center"><em>Figura 145.</em> Red del entorno de Container Apps.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-containerapps-networking.png" alt="Configuración de red del entorno con acceso público y sin red virtual propia" width="700"></p>
 
-<p align="center"><em>Figura 137.</em> Creación de la identidad administrada de la aplicación.</p>
+<p align="center"><em>Figura 146.</em> Creación de la identidad administrada de la aplicación.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-managed-identity.png" alt="Creación de la identidad administrada id-cafecito-app" width="700"></p>
 
-<p align="center"><em>Figura 138.</em> Asignación del rol AcrPull a la identidad administrada.</p>
+<p align="center"><em>Figura 147.</em> Asignación del rol AcrPull a la identidad administrada.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-acrpull-assignment.png" alt="Asignación del rol AcrPull sobre el registro cafecitoacr a la identidad id-cafecito-app" width="800"></p>
 
-<p align="center"><em>Figura 139.</em> Revisiones y réplicas de la aplicación desplegada.</p>
+<p align="center"><em>Figura 148.</em> Revisiones y réplicas de la aplicación desplegada.</p>
 
 <p align="center"><img src="assets/deployment/sprint2-revisions-replicas.png" alt="Pantalla de revisiones y réplicas de la Container App cafecito-app" width="800"></p>
 
@@ -6249,32 +6342,32 @@ El conteo es menor que el de Project Report Collaboration Insights de AV2 porque
 
 Las figuras siguientes muestran los analíticos de colaboración de GitHub de cada repositorio entre el 9 de octubre y el 10 de noviembre de 2026. Los analíticos cuentan los commits de la rama por defecto de cada repositorio, que es `main` en todos salvo en el firmware, cuya rama por defecto es `TF`, y no incluyen las fusiones. Como la Web Application todavía no integra `develop` en `main`, de ella se muestra el historial de commits de `develop`.
 
-**Figura 140**  
+**Figura 149**  
 *Analíticos de colaboración del repositorio `zenroom-landing` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115500.png" alt="Analíticos de colaboración de zenroom-landing" width="800"></p>
 
-**Figura 141**  
+**Figura 150**  
 *Historial de commits de la rama `develop` del repositorio `zenroom-web-app` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115519.png" alt="Historial de commits de develop en zenroom-web-app" width="800"></p>
 
-**Figura 142**  
+**Figura 151**  
 *Analíticos de colaboración del repositorio `zenroom-mobile-app` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115533.png" alt="Analíticos de colaboración de zenroom-mobile-app" width="800"></p>
 
-**Figura 143**  
+**Figura 152**  
 *Analíticos de colaboración del repositorio `cloud-api` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115545.png" alt="Analíticos de colaboración de cloud-api" width="800"></p>
 
-**Figura 144**  
+**Figura 153**  
 *Analíticos de colaboración del repositorio `edge-api` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115557.png" alt="Analíticos de colaboración de edge-api" width="800"></p>
 
-**Figura 145**  
+**Figura 154**  
 *Analíticos de colaboración del repositorio `zenroom-embedded-app` en el Sprint 2.*
 
 <p align="center"><img src="img/Screenshot 2026-11-12 115609.png" alt="Analíticos de colaboración de zenroom-embedded-app" width="800"></p>
@@ -6289,17 +6382,17 @@ El Sprint Planning 3 fija lo que SenseWork se propuso entregar en el tercer spri
 | Sprint \# | Sprint 3 |
 | :---- | :---- |
 | **Sprint Planning Background**  | — |
-| Date | — |
-| Time | — |
-| Location | — |
-| Prepared By | — |
-| Attendees (to planning meeting)  | — |
-| Sprint 2 Review Summary  | El Sprint 2 cerró con la cadena de mediciones integrada: la Edge API consolida y sube los agregados por minuto, la Cloud API desplegada en Azure los analiza y la Web Application y la Mobile Application consultan esos datos. Pasaron al Sprint 3 el armado y la prueba del dispositivo físico (T34 y T36), la instalación de la Edge API en el equipo del local (T32), la publicación de la Mobile Application (T20), los textos de los hallazgos (T10), los contenidos de la Landing Page (T01 y T02) y las pruebas de aceptación sobre las aplicaciones desplegadas (T40). |
-| Sprint 2 Retrospective Summary  | — |
+| Date | 2026-11-18 |
+| Time | 07:00 PM |
+| Location | Reunión virtual del equipo en Discord |
+| Prepared By | Huarcaya Matias, Gilbert Alonso |
+| Attendees (to planning meeting)  | Espino Flores, Alejandro / Huarcaya Matias, Gilbert Alonso / Lang Nassi, Werner Khalil / Llamccaya Arone, Juan Paul / Luyo Correa, Sandra Paula / Solis Santa Cruz, Giancarlo Rafael |
+| Sprint 2 Review Summary  | La entrega AV2 se presentó el 10 y el 11 de noviembre de 2026. El Sprint 2 cerró con la cadena de mediciones integrada: la Edge API consolida y sube los agregados por minuto, la Cloud API desplegada en Azure los analiza y la Web Application y la Mobile Application consultan esos datos. Pasaron al Sprint 3 el armado y la prueba del dispositivo físico (T34 y T36 del Sprint 2, que en el Sprint Backlog 3 son T24 y T25), la instalación de la Edge API en el equipo del local (T32, que pasa a ser T43), la publicación de la Mobile Application (T20, que pasa a ser T38), los textos de los hallazgos (T10, que pasa a ser T34), los contenidos de la Landing Page (T01 y T02, que conservan su identificador) y las pruebas de aceptación sobre las aplicaciones desplegadas (T40, que pasa a ser T46). |
+| Sprint 2 Retrospective Summary  | La retrospectiva partió de la revisión de la entrega AV2, recibida el 17 de noviembre de 2026. Como aciertos, el equipo reconoció la cadena completa desplegada, desde el dispositivo hasta las aplicaciones conectadas a la Cloud API en Azure; la integración y el despliegue continuos, con versiones etiquetadas con SemVer, y que las tres mejoras de la retrospectiva del Sprint 1 se aplicaron. Para el Sprint 3 acordó seis mejoras: actualizar el tablero de Trello al cierre de cada sprint con el estado real de cada tarea; publicar el APK con Firebase App Distribution y enlazarlo desde la Landing Page; armar el dispositivo físico y ejecutar su prueba de aceptación; repartir el código entre todos los integrantes, con pull requests revisados por otro integrante; integrar `develop` en `main` en cada repositorio y publicar su versión; y completar de punta a punta las alertas y los reportes de incomodidad en la Web Application y la Mobile Application. |
 | **Sprint Goal & User Stories**  | — |
-| Sprint 3 Goal  | Nuestro enfoque es que una superación sostenida de un umbral y una molestia de un miembro lleguen al administrador y se puedan atender: que la Edge API suba sus alertas a la Cloud API, que el administrador las reconozca con una acción correctiva y revise su historial desde la Web Application y la Mobile Application, que el miembro reporte ruido, calor o frío y el administrador vea el reporte junto con la lectura de ese momento, y que la aplicación móvil se pueda descargar desde la Landing Page. Creemos que esto permite al administrador intervenir antes de que el problema se repita y le da al miembro un canal para informar lo que percibe. Esto se confirmará cuando las versiones publicadas de la Cloud API, la Edge API y las dos aplicaciones recorran el ciclo de una alerta y de un reporte de incomodidad. |
-| Sprint 3 Velocity  | 21 Story Points. Se calcula sumando los Story Points del Product Backlog de las historias del sprint que quedaron en Done: TS7 (5), TS11 (5), US20 (5), US21 (3), US36 (3). Las historias en In-Process no suman puntos. |
-| Sum of Story Points  | 93 Story Points, de 26 historias: 18 de usuario (55 puntos) y 8 técnicas (38 puntos). Incluye las historias terminadas (TS7 (5), TS11 (5), US20 (5), US21 (3), US36 (3)) y las que quedaron en In-Process (TS1 (8), TS8 (5), TS10 (5), TS13 (5), TS24 (3), TS25 (2), US03 (1), US05 (1), US06 (2), US08 (2), US10 (3), US11 (3), US19 (3), US22 (5), US23 (5), US26 (5), US27 (3), US28 (3), US29 (2), US33 (3), US37 (3)). |
+| Sprint 3 Goal  | Nuestro enfoque es que una superación sostenida de un umbral y una molestia de un miembro lleguen al administrador y se puedan atender: que la Edge API suba sus alertas a la Cloud API, que el administrador las reconozca con una acción correctiva y revise su historial desde la Web Application y la Mobile Application, que el miembro reporte ruido, calor o frío y el administrador vea el reporte junto con la lectura de ese momento, y que la aplicación móvil se pueda descargar desde la Landing Page. Creemos que esto permite al administrador intervenir antes de que el problema se repita y le da al miembro un canal para informar lo que percibe. Esto se confirmará cuando las versiones publicadas de la Cloud API, la Edge API y las dos aplicaciones recorran el ciclo de una alerta y de un reporte de incomodidad. Métrica de cumplimiento: 26 de 26 historias con sus criterios de aceptación verificados sobre las versiones publicadas. |
+| Sprint 3 Velocity  | 93 Story Points. Se calcula sumando los Story Points del Product Backlog de las 26 historias del sprint, todas en Done: US03 (1), TS7 (5), US10 (3), TS11 (5), US20 (5), US21 (3), US27 (3), US36 (3), US19 (3), US22 (5), US26 (5), US28 (3), US37 (3), TS13 (5), TS25 (2), TS1 (8), TS8 (5), TS10 (5), TS24 (3), US05 (1), US06 (2), US08 (2), US11 (3), US23 (5), US29 (2) y US33 (3). |
+| Sum of Story Points  | 93 Story Points, de 26 historias: 18 de usuario (55 puntos) y 8 técnicas (38 puntos). Las 26 historias terminaron en Done. |
 
 #### 6.2.3.2. Aspect Leaders and Collaborators.
 
@@ -6318,13 +6411,13 @@ L: Leader (líder del aspecto). C: Collaborator (colaborador). Una celda vacía 
 
 #### 6.2.3.3. Sprint Backlog 3.
 
-El Sprint Backlog 3 reúne las 26 historias del sprint y 31 tareas obtenidas de los pull requests de cada repositorio, junto con las tareas que pasaron del Sprint 2. Una tarea está en Done cuando su cambio forma parte de una versión publicada, y en In-Process cuando su pull request sigue en revisión o todavía no tiene entrega. Las historias sin tarea asignada permanecen en In-Process. El avance de las historias se sigue en el Product Backlog, con la etiqueta Sprint 3, cuyo estado al cierre muestra la figura siguiente.
+El Sprint Backlog 3 reúne las 26 historias del sprint en 46 tareas con 167 horas estimadas. Las tareas salen de los pull requests de cada repositorio, de las que pasaron del Sprint 2 y del trabajo que cada historia necesita para cumplir sus criterios de aceptación. Una tarea está en Done cuando su cambio forma parte de una versión publicada; en To-Review cuando su pull request está abierto para revisión; en In-Process cuando el trabajo empezó y no está integrado, y en To-Do cuando todavía no empieza. La tabla incluye también US13, que no suma Story Points al sprint: el registro automático de un dispositivo con su primera lectura ya estaba construido, y su tarea comprende el alta manual y la reasignación con aviso. El avance de las historias se sigue en el Product Backlog, con la etiqueta Sprint 3, cuyo estado al cierre muestra la figura siguiente.
 
-<p align="center"><em>Figura 146.</em> Historias del Sprint 3 en el tablero del Product Backlog al cierre del sprint.</p>
+<p align="center"><em>Figura 155.</em> Tareas del Sprint 3 en su tablero al cierre del sprint.</p>
 
-<p align="center"><img src="assets/product-backlog/trello-pb-sprint3.png" alt="Tablero del Product Backlog con 43 historias en Done, 21 en In Progress y US13 sin iniciar" width="700"></p>
+<p align="center"><img src="assets/product-backlog/trello-sprint-backlog-3.png" alt="Tablero del Sprint Backlog 3 con las 46 tareas en Done" width="700"></p>
 
-URL del tablero: https://trello.com/b/nn477GGQ
+URL del tablero: https://trello.com/b/W7rfLS0a
 
 **Tabla 4**
 
@@ -6332,53 +6425,59 @@ URL del tablero: https://trello.com/b/nn477GGQ
 
 | Sprint \# | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---: | :---- | :---- |
-| Sprint 3 | US03 | Conocer la aplicación móvil | T01 | Descarga y capturas en la Landing Page | Enlazar el inicio de sesión de la Web Application y la descarga del APK, y mostrar capturas reales de las aplicaciones. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T02 | Sección de la aplicación móvil | Describir la lista de salas, el histórico de tranquilidad por hora y la garantía de que no se graba audio. | — | Huarcaya, Gilbert | In-Process |
-|  | US05 | Consultar los planes disponibles | — | — | — | — | — | In-Process |
-|  | US06 | Solicitar una demostración | T03 | Recepción de solicitudes de demostración | Guardar en la Cloud API las solicitudes enviadas desde la Landing Page con validación, consentimiento y límite por dirección. | — | Huarcaya, Gilbert | In-Process |
-|  |  |  | T04 | Envío del formulario y redes sociales | Enviar el formulario de demostración a la Cloud API y agregar los enlaces a redes sociales. | — | Huarcaya, Gilbert | In-Process |
-|  | TS7 | Autenticación y emisión de tokens | T05 | Rechazo de credenciales y cuentas desactivadas | Responder 401 ante credenciales inválidas y rechazar el inicio de sesión y los tokens de cuentas desactivadas. | — | Huarcaya, Gilbert | Done |
-|  | US08 | Registrarse como administrador | — | — | — | — | — | In-Process |
-|  | US10 | Gestionar cuentas de miembros | T06 | Cierre de sesión de cuentas desactivadas | Mostrar el motivo del rechazo y cerrar la sesión en la Web Application y la Mobile Application cuando la cuenta está desactivada. | — | Huarcaya, Gilbert | Done |
-|  | TS11 | Gestión de alertas | T07 | Alertas en la Cloud API | Registrar los eventos de la Edge sin duplicados, listar y consultar alertas, reconocerlas con una acción correctiva y cerrarlas automáticamente. | — | Huarcaya, Gilbert | Done |
-|  | US20 | Recibir alertas por superación sostenida | T08 | Subida de alertas desde la Edge API | Enviar cada alerta abierta o cerrada a la Cloud API con una clave de origen y reintentar ante cortes de conexión. | — | Huarcaya, Gilbert | Done |
-|  | US21 | Reconocer alertas y registrar la acción correctiva | T09 | Atención de alertas en la Web Application | Pantalla de alertas con contador, filtros y diálogo para registrar la acción correctiva. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T10 | Atención de alertas en la Mobile Application | Lista de alertas con contador y registro de la acción correctiva desde el celular. | — | Huarcaya, Gilbert | Done |
-|  | US22 | Cierre automático de alertas normalizadas | T11 | Cierre sostenido de alertas | Cerrar una alerta solo después de una ventana continua de minutos normales según el umbral de la sala. | — | Huarcaya, Gilbert | In-Process |
-|  | US36 | Consultar el historial de alertas | T12 | Historial de alertas | Consultar las alertas atendidas y cerradas con filtros por sala y fechas en la web y en el móvil. | — | Huarcaya, Gilbert | Done |
-|  | US37 | Consultar acciones correctivas realizadas | T13 | Responsable de la atención | Mostrar el nombre de quien atendió cada alerta junto con la acción correctiva. | — | Huarcaya, Gilbert | In-Process |
-|  | TS13 | Registro y consulta de reportes de disconfort | T14 | Reportes de incomodidad en la Cloud API | Registrar el reporte con la lectura de la sala en ese momento, listar, resumir por sala y limitar los envíos repetidos. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T15 | Marca de discrepancia | Señalar los reportes cuya lectura se encuentra dentro de los umbrales vigentes. | — | Huarcaya, Gilbert | In-Process |
-|  | US27 | Reportar una molestia ambiental | T16 | Envío de reportes de incomodidad | Permitir que el miembro reporte ruido, calor o frío desde la Web Application y la Mobile Application. | — | Huarcaya, Gilbert | Done |
-|  | US28 | Consultar los reportes de disconfort del local | T17 | Consulta de reportes del local | Mostrar al administrador los reportes y el resumen por sala en la web y en el móvil. | — | Huarcaya, Gilbert | Done |
-|  | US19 | Consultar la serie por minuto de una sala | T18 | Selector de rango de la serie | Elegir el rango de la serie por minuto en el detalle de una sala, con la línea del umbral. | — | Huarcaya, Gilbert | In-Process |
-|  | US26 | Generar reportes históricos por sala | T19 | Comparación contra umbrales en el reporte | Incluir en el reporte histórico los minutos y el porcentaje sobre el umbral. | — | Huarcaya, Gilbert | In-Process |
-|  | TS25 | Registro de eventos de procesamiento | T20 | Registro de eventos de procesamiento | Registrar cada lote procesado, fallido o rechazado con su sala y su minuto. | — | Huarcaya, Gilbert | In-Process |
-|  | TS1 | Captura de mediciones en el dispositivo | T21 | Lotes alineados del firmware | Publicar seis lotes por minuto alineados a la hora UTC, conservar el lote ante una lectura fallida y documentar la lista de aceptación del dispositivo. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T22 | Prueba del dispositivo físico | Armar y probar el dispositivo según la lista de aceptación, con registro fotográfico y en video. | — | — | In-Process |
-|  | TS8 | Gestión de locales, salas y dispositivos | — | — | — | — | — | In-Process |
-|  | TS10 | Consulta de mediciones y series por minuto | — | — | — | — | — | In-Process |
-|  | TS24 | Consulta del estado de los dispositivos | — | — | — | — | — | In-Process |
-|  | US11 | Registrar locales y salas | — | — | — | — | — | In-Process |
-|  | US23 | Detección de dispositivos fuera de línea | — | — | — | — | — | In-Process |
-|  | US29 | Consultar la ocupación de una sala | — | — | — | — | — | In-Process |
-|  | US33 | Supervisar la ocupación del local | — | — | — | — | — | In-Process |
-|  | Transversal | Tareas generales de las aplicaciones | T23 | Textos de los hallazgos | Mostrar en inglés y en español cada hallazgo y veredicto del análisis de una sala. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T24 | Estado de sala con alerta activa | Impedir que una sala con una alerta activa aparezca como óptima y ajustar las pantallas del sprint a la guía de estilos. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T25 | Correcciones de la Mobile Application | Corregir el motivo de atención, las unidades de los reportes, el diálogo de atención y la hora local. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T26 | Publicación de la Mobile Application | Publicar el APK como release del repositorio, apuntando a la Cloud API desplegada. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T27 | Idioma por defecto | Iniciar las aplicaciones en inglés (en_US) y conservar el idioma que elija el usuario. | — | Huarcaya, Gilbert | In-Process |
-|  | Transversal | Tareas generales de la Edge API y el dispositivo | T28 | Límite de temperatura al dispositivo | Enviar a cada dispositivo el límite de temperatura según los umbrales de su sala. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T29 | Ejecución en el local | Instalar la Edge API en el equipo del local con su credencial de máquina y verificar la subida a Azure. | — | — | In-Process |
-|  | Transversal | Tareas generales de documentación y pruebas | T30 | Guías de ejecución por repositorio | Documentar la ejecución, las variables de entorno y el contrato de alertas en los README. | — | Huarcaya, Gilbert | Done |
-|  |  |  | T31 | Pruebas de aceptación | Verificar los escenarios Gherkin de las historias sobre las versiones publicadas. | — | — | In-Process |
-| | | | | **Total** | | — | | |
+| Sprint 3 | US03 | Conocer la aplicación móvil | T01 | Descarga y capturas en la Landing Page | Enlazar el inicio de sesión de la Web Application y la descarga del APK, y mostrar capturas reales de las aplicaciones (zenroom-landing #1). | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T02 | Sección de la aplicación móvil | Describir la lista de salas, el histórico de tranquilidad por hora y la garantía de que no se graba audio (zenroom-landing #2). | 2 | Huarcaya, Gilbert | Done |
+|  | US05 | Conocer el modelo de contratación | T03 | Modelo de contratación | Mostrar el modelo de contratación por acuerdo comercial por local y lo que incluye el servicio (zenroom-landing #5). | 3 | Llamccaya, Juan Paul | Done |
+|  | US06 | Solicitar una demostración | T04 | Enlaces a redes sociales | Enlazar en el pie de la Landing Page la organización de GitHub del equipo y el canal de YouTube del video del producto (zenroom-landing #3 y #4). | 1 | Huarcaya, Gilbert | Done |
+|  |  |  | T05 | Enlaces a las redes de SenseWork | Enlazar en el pie de la Landing Page las redes sociales de SenseWork (zenroom-landing #5). | 2 | Llamccaya, Juan Paul | Done |
+|  | TS7 | Autenticación y emisión de tokens | T06 | Rechazo de credenciales y cuentas desactivadas | Responder 401 ante credenciales inválidas y rechazar el inicio de sesión y los tokens de cuentas desactivadas (cloud-api #30). | 3 | Huarcaya, Gilbert | Done |
+|  | US08 | Registrarse como administrador | T07 | Aceptación del registro | Verificar sobre la versión desplegada los dos escenarios de la historia: registro exitoso con acceso al panel y registro rechazado con su causa, con el registro de administrador en POST /api/v1/auth/sign-up/admin (cloud-api #35 y zenroom-web-app #19). | 2 | Solis, Giancarlo | Done |
+|  | US10 | Gestionar cuentas de miembros | T08 | Cierre de sesión de cuentas desactivadas | Mostrar el motivo del rechazo y cerrar la sesión en la Web Application y la Mobile Application cuando la cuenta está desactivada. | 4 | Huarcaya, Gilbert | Done |
+|  | TS11 | Gestión de alertas | T09 | Alertas en la Cloud API | Registrar los eventos de la Edge sin duplicados, listar y consultar alertas, reconocerlas con una acción correctiva y cerrarlas automáticamente (cloud-api #29). | 8 | Huarcaya, Gilbert | Done |
+|  | US20 | Recibir alertas por superación sostenida | T10 | Subida de alertas desde la Edge API | Enviar cada alerta abierta o cerrada a la Cloud API con una clave de origen y reintentar ante cortes de conexión (edge-api #11). | 5 | Huarcaya, Gilbert | Done |
+|  | US21 | Reconocer alertas y registrar la acción correctiva | T11 | Atención de alertas en la Web Application | Pantalla de alertas con contador, filtros y diálogo para registrar la acción correctiva (zenroom-web-app #11). | 5 | Huarcaya, Gilbert | Done |
+|  |  |  | T12 | Atención de alertas en la Mobile Application | Lista de alertas con contador y registro de la acción correctiva desde el celular (zenroom-mobile-app #7). | 4 | Huarcaya, Gilbert | Done |
+|  | US22 | Cierre automático de alertas normalizadas | T13 | Cierre sostenido de alertas | Cerrar una alerta solo después de una ventana continua de minutos normales igual a la ventana sostenida del umbral de la sala (edge-api #13). | 4 | Huarcaya, Gilbert | Done |
+|  | US36 | Consultar el historial de alertas | T14 | Historial de alertas | Consultar las alertas atendidas y cerradas con filtros por sala y fechas en la web y en el móvil. | 4 | Huarcaya, Gilbert | Done |
+|  | US37 | Consultar acciones correctivas realizadas | T15 | Responsable de la atención | Exponer en la Cloud API el nombre de quien atendió cada alerta y mostrarlo junto con la acción correctiva en la web y en el móvil (cloud-api #32, zenroom-web-app #14 y zenroom-mobile-app #9). | 4 | Huarcaya, Gilbert | Done |
+|  | TS13 | Registro y consulta de reportes de disconfort | T16 | Reportes de incomodidad en la Cloud API | Registrar el reporte con la lectura de la sala en ese momento, listar, resumir por sala y limitar los envíos repetidos (cloud-api #29). | 6 | Huarcaya, Gilbert | Done |
+|  |  |  | T17 | Marca de discrepancia en la Cloud API | Calcular al consultar si la lectura del reporte está dentro de los umbrales vigentes del tipo de sala, filtrar por discrepancia y contarlas en el resumen por sala (cloud-api #32). | 4 | Huarcaya, Gilbert | Done |
+|  | US27 | Reportar una molestia ambiental | T18 | Envío de reportes de incomodidad | Permitir que el miembro reporte ruido, calor o frío desde la Web Application y la Mobile Application. | 4 | Huarcaya, Gilbert | Done |
+|  | US28 | Consultar los reportes de disconfort del local | T19 | Consulta de reportes del local | Mostrar al administrador los reportes y el resumen por sala en la web y en el móvil. | 4 | Huarcaya, Gilbert | Done |
+|  |  |  | T20 | Discrepancias en las aplicaciones | Señalar en la Web Application y la Mobile Application los reportes que la lectura del momento no respalda (zenroom-web-app #14 y zenroom-mobile-app #9). | 3 | Huarcaya, Gilbert | Done |
+|  | US19 | Consultar la serie por minuto de una sala | T21 | Selector de rango de la serie | Elegir el rango de la serie por minuto en el detalle de una sala, con la línea del umbral (zenroom-web-app #14). | 3 | Huarcaya, Gilbert | Done |
+|  | US26 | Generar reportes históricos por sala | T22 | Comparación contra umbrales en el reporte | Incluir en el reporte histórico los minutos y el porcentaje sobre el umbral (zenroom-web-app #14). | 3 | Huarcaya, Gilbert | Done |
+|  | TS25 | Registro de eventos de procesamiento | T23 | Registro de eventos de procesamiento | Registrar cada lote procesado, fallido o rechazado con su sala y su minuto (edge-api #13). | 3 | Huarcaya, Gilbert | Done |
+|  | TS1 | Captura de mediciones en el dispositivo | T24 | Lotes alineados del firmware | Publicar seis lotes por minuto alineados a la hora UTC, conservar el lote ante una lectura fallida y documentar la lista de aceptación del dispositivo (zenroom-embedded-app #9). | 4 | Huarcaya, Gilbert | Done |
+|  |  |  | T25 | Prueba del dispositivo físico | Armar y probar el dispositivo según la lista de aceptación, con registro fotográfico y en video. | 6 | Luyo, Sandra | Done |
+|  | TS8 | Gestión de locales, salas y dispositivos | T26 | Alta manual de salas y dispositivos | Exponer POST /api/v1/rooms con 201, 400 ante datos inválidos, 404 ante un local inexistente y 409 ante un nombre repetido en el local; PATCH /api/v1/rooms/{id} con capacity igual a las personas registradas cuando la sala está ocupada; y POST /api/v1/devices y PATCH /api/v1/devices/{id} con 409 y la sala actual si el dispositivo está vinculado a otra sala, con confirmación mediante confirm_reassign (cloud-api #35). | 6 | Espino, Alejandro | Done |
+|  | TS10 | Consulta de mediciones y series por minuto | T27 | Escenarios de aceptación de la serie por minuto | Automatizar con Cucumber los tres escenarios de la historia: consulta exitosa, rango invertido con 400 y sala inexistente con 404 (cloud-api #37). | 3 | Solis, Giancarlo | Done |
+|  | TS24 | Consulta del estado de los dispositivos | T28 | Estado de los dispositivos por local | Filtrar GET /api/v1/devices?siteId= por local y responder 404 cuando el local no existe (cloud-api #35). | 2 | Espino, Alejandro | Done |
+|  | US11 | Registrar locales y salas | T29 | Registro manual de salas | Registrar las salas de un local desde la Web Application y rechazar con 409 un nombre repetido dentro del mismo local (zenroom-web-app #19). | 4 | Luyo, Sandra | Done |
+|  | US23 | Detección de dispositivos fuera de línea | T30 | Aviso de dispositivo fuera de línea | Abrir en la Edge API la alerta device_offline cuando llega el testamento MQTT del dispositivo y cerrarla cuando se reconecta, con la subida de alertas existente hacia la Cloud API y la etiqueta Device offline en las aplicaciones (edge-api #15, zenroom-web-app #19 y zenroom-mobile-app #13). | 4 | Luyo, Sandra | Done |
+|  | US29 | Consultar la ocupación de una sala | T31 | Ocupación de una sala en la Mobile Application | Informar al miembro la cantidad de personas que el administrador registró cuando la sala está ocupada, o que la ocupación no está disponible o no está vigente. El dispositivo registra el porcentaje del minuto con presencia, no un conteo de personas (zenroom-mobile-app #13). | 5 | Llamccaya, Juan Paul | Done |
+|  | US33 | Supervisar la ocupación del local | T32 | Ocupación del local en la Web Application | Mostrar en el detalle de la sala y en el resumen del local la cantidad de personas que el administrador registró cuando la sala está ocupada, y marcar la ocupación que no está vigente (zenroom-web-app #19). | 5 | Luyo, Sandra | Done |
+|  | US13 | Registrar dispositivos y asociarlos a salas | T33 | Registro de dispositivos | El dispositivo queda registrado y asociado a su sala con su primera lectura. También se da de alta a mano desde la Web Application y se reasigna a otra sala con aviso previo cuando ya está vinculado a una (cloud-api #35 y zenroom-web-app #19). | 4 | Luyo, Sandra | Done |
+|  | Transversal | Tareas generales de las aplicaciones | T34 | Textos de los hallazgos | Mostrar en inglés y en español cada hallazgo y veredicto del análisis de una sala. | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T35 | Estado de sala con alerta activa | Impedir que una sala con una alerta activa aparezca como óptima. | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T36 | Revisión de la guía de estilos | Ajustar los filtros, los contadores de resumen y la cabecera de las pantallas del Sprint 3 a la guía de estilos (zenroom-web-app #12). | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T37 | Correcciones de la Mobile Application | Corregir el motivo de atención, las unidades de los reportes, el diálogo de atención y la hora local. | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T38 | Publicación de la Mobile Application | Publicar el APK como release del repositorio, apuntando a la Cloud API desplegada. | 2 | Huarcaya, Gilbert | Done |
+|  |  |  | T39 | Idioma por defecto | Iniciar las aplicaciones en inglés (en_US) y conservar el idioma que elija el usuario (zenroom-web-app #15 y zenroom-mobile-app #10). | 2 | Huarcaya, Gilbert | Done |
+|  |  |  | T40 | Términos del Servicio y Política de Privacidad | Reemplazar el texto provisional por los documentos completos, en inglés y en español, en la Web Application y la Mobile Application (zenroom-web-app #17 y zenroom-mobile-app #11). | 4 | Huarcaya, Gilbert | Done |
+|  |  |  | T41 | Actualización silenciosa | Actualizar los datos de la Web Application en cada ciclo sin mostrar la barra de carga ni redibujar la pantalla (zenroom-web-app #16). | 2 | Huarcaya, Gilbert | Done |
+|  | Transversal | Tareas generales de la Edge API y el dispositivo | T42 | Límite de temperatura al dispositivo | Enviar a cada dispositivo el límite de temperatura según los umbrales de su sala (edge-api #10). | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T43 | Ejecución en el local | Instalar la Edge API en el equipo del local con su credencial de máquina y verificar la subida a Azure. | 4 | Lang, Werner | Done |
+|  | Transversal | Tareas generales de la Cloud API | T44 | Credencial de la Edge y versión de la Cloud API | Emitir en Azure la credencial de máquina de la Edge del local con el permiso alerts:write y publicar la versión de la Cloud API que integra `develop` en `main`. | 2 | Espino, Alejandro | Done |
+|  | Transversal | Tareas generales de documentación y pruebas | T45 | Guías de ejecución por repositorio | Documentar la ejecución, las variables de entorno y el contrato de alertas en los README. | 3 | Huarcaya, Gilbert | Done |
+|  |  |  | T46 | Pruebas de aceptación | Verificar los escenarios Gherkin de las historias sobre las versiones publicadas. | 6 | Solis, Giancarlo | Done |
+| | | | | **Total** | | **167** | | |
 
-De las 31 tareas, 18 están en **Done** y 13 en **In-Process**. En el tablero, 5 historias del sprint quedaron en Done y 21 en In Progress. US13, el registro de dispositivos por el administrador, no formó parte del sprint.
+De las 46 tareas, las 46 están en **Done**. Por historia, las 26 quedaron en Done (93 Story Points).
 
 #### 6.2.3.4. Development Evidence for Sprint Review.
 
-En el Sprint 3 el desarrollo se concentró en las alertas, los reportes de incomodidad y la autenticación. En la Cloud API se creó el ciclo de una alerta y el registro de reportes con la lectura del momento. La Edge API empezó a subir las alertas que abre y cierra, la Web Application y la Mobile Application incorporaron sus pantallas, el firmware alineó sus lotes y la Landing Page enlazó las dos aplicaciones. La tabla siguiente muestra los commits de contenido desde el 12 de noviembre de 2026 integrados en la rama `main` de cada repositorio. La Edge API incluye además el envío del límite de temperatura a los dispositivos, confirmado el 11 de noviembre e integrado en este sprint.
+En el Sprint 3 el desarrollo se concentró en las alertas, los reportes de incomodidad y la autenticación. En la Cloud API se creó el ciclo de una alerta y el registro de reportes con la lectura del momento. La Edge API empezó a subir las alertas que abre y cierra, la Web Application y la Mobile Application incorporaron sus pantallas, el firmware alineó sus lotes y la Landing Page enlazó las dos aplicaciones. La tabla siguiente muestra los commits de contenido del sprint integrados en la rama `main` de cada repositorio y publicados en sus versiones. La Edge API incluye además el envío del límite de temperatura a los dispositivos, confirmado el 11 de noviembre e integrado en este sprint.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
@@ -6406,51 +6505,74 @@ En el Sprint 3 el desarrollo se concentró en las alertas, los reportes de incom
 | Grupo03-IOT/zenroom-embedded-app | fix/sprint-3-batches-and-acceptance | `43a7f55` | fix(sketch): keep the 10-second batch on a single failed DHT22 read | — | 26/11/2026 |
 | Grupo03-IOT/zenroom-embedded-app | fix/sprint-3-batches-and-acceptance | `3b834df` | docs: add the real-device acceptance checklist and build and flash steps | — | 26/11/2026 |
 | Grupo03-IOT/zenroom-landing | feature/sprint-3-app-download | `cf7e1eb` | feat(landing): add web app login, Android app download and real app screenshots | — | 26/11/2026 |
+| Grupo03-IOT/zenroom-landing | feature/sprint-3-r2-app-section | `d4a2c33` | feat(landing): describe room map, hourly quiet history and no-audio guarantee in mobile app section | — | 27/11/2026 |
+| Grupo03-IOT/zenroom-landing | feature/sprint-3-r2-app-section | `158caeb` | fix(landing): describe the mobile room list accurately | — | 27/11/2026 |
+| Grupo03-IOT/zenroom-landing | feature/sprint-3-demo-form-social | `1c379d8` | feat(landing): send demo requests to the Cloud API and add social links | The footer links the GitHub organization and the YouTube channel of the product video. | 27/11/2026 |
+| Grupo03-IOT/zenroom-landing | fix/demo-form-local-only | `77834fd` | fix(landing): keep the demo request local and keep the social links | The demo request is generated as a local download. | 28/11/2026 |
 
-Los commits siguientes pertenecen a pull requests en revisión al 27 de noviembre de 2026 y todavía no forman parte de una versión publicada.
+Los commits siguientes forman la segunda ronda del sprint y llegaron a `main` con las versiones `v1.6.0` de cloud-api, `v1.4.0` de edge-api, `v1.1.0` de zenroom-web-app y `v1.2.0` de zenroom-mobile-app.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
 | Grupo03-IOT/cloud-api | feature/sprint-3-r2-acknowledger-discrepancy-report | `ca09342` | feat(alerting): expose the name of who acknowledged an alert | Alert resources carry acknowledged_by_name. | 27/11/2026 |
 | Grupo03-IOT/cloud-api | feature/sprint-3-r2-acknowledger-discrepancy-report | `0d3df71` | feat(monitoring): flag discomfort reports that the reading does not back | Reports carry discrepancy and discrepancy_reason. | 27/11/2026 |
-| Grupo03-IOT/cloud-api | feature/sprint-3-demo-requests | `88927b1` | feat(iam): accept public demo requests from the landing page | POST /api/v1/demo-requests stores the request. | 27/11/2026 |
 | Grupo03-IOT/edge-api | feature/sprint-3-r2-sustained-close-and-log | `44cb81c` | feat(edge): close alerts after a sustained normal window and log processing events | Processing events carry room_id and the measurement minute. | 27/11/2026 |
-| Grupo03-IOT/edge-api | feature/sprint-3-r2-sustained-close-and-log | `5083390` | fix(edge): close alerts with the room's sustained window | The close window follows the room threshold. | 27/11/2026 |
+| Grupo03-IOT/edge-api | feature/sprint-3-r2-sustained-close-and-log | `5083390` | fix(edge): close alerts with the room's sustained window | The close window follows the room threshold sustained_minutes. | 27/11/2026 |
 | Grupo03-IOT/zenroom-web-app | feature/sprint-3-r2-range-acknowledger-discrepancy | `fb9a5f5` | feat: add series range selector, alert acknowledger, discrepancies and threshold comparison | — | 27/11/2026 |
 | Grupo03-IOT/zenroom-web-app | feature/sprint-3-r2-range-acknowledger-discrepancy | `a8a4f0c` | fix(web): word alert acknowledgement as "Atendida" like mobile | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-web-app | fix/default-language-en | `0db0426` | fix(i18n): use English as the default interface language | — | 27/11/2026 |
+| Grupo03-IOT/zenroom-web-app | fix/default-language-en | `0db0426` | fix(i18n): use English as the default interface language | Ignores the browser locale unless the user chose Spanish. | 27/11/2026 |
+| Grupo03-IOT/zenroom-web-app | fix/silent-refresh | `591e074` | fix(web): refresh data silently without flashing the screen | — | 28/11/2026 |
+| Grupo03-IOT/zenroom-web-app | feature/legal-pages | `0316a6d` | feat(web): add Terms of Service and Privacy Policy pages | Full documents in English and Spanish, readable without a session. | 28/11/2026 |
 | Grupo03-IOT/zenroom-mobile-app | feature/sprint-3-r2-acknowledger-discrepancy | `b4e54b5` | feat: show alert acknowledger name and flag discomfort discrepancies | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-mobile-app | fix/default-language-en | `7b5d9bb` | fix(i18n): use en_US as the default app language | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-landing | feature/sprint-3-r2-app-section | `d4a2c33` | feat(landing): describe room map, hourly quiet history and no-audio guarantee in mobile app section | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-landing | feature/sprint-3-r2-app-section | `158caeb` | fix(landing): describe the mobile room list accurately | — | 27/11/2026 |
-| Grupo03-IOT/zenroom-landing | feature/sprint-3-demo-form-social | `1c379d8` | feat(landing): send demo requests to the Cloud API and add social links | — | 27/11/2026 |
+| Grupo03-IOT/zenroom-mobile-app | fix/default-language-en | `7b5d9bb` | fix(i18n): use en_US as the default app language | Persists the language chosen by the user. | 27/11/2026 |
+| Grupo03-IOT/zenroom-mobile-app | feature/legal-pages | `0e8da20` | feat(mobile): complete Terms of Service and Privacy Policy screens | Same text file as the web application. | 28/11/2026 |
 
-Las versiones publicadas en el sprint son `v1.5.0` de cloud-api, `v1.3.0` de edge-api, `v1.0.0` de zenroom-web-app, `v1.0.0` y `v1.1.0` de zenroom-mobile-app y `v1.0.0` de zenroom-embedded-app.
+Los commits siguientes forman la tercera ronda del sprint y llegaron a `main` con las versiones `v1.7.0` de cloud-api, `v1.5.0` de edge-api, `v1.2.0` de zenroom-web-app y `v1.3.0` de zenroom-mobile-app, y con el pull request #5 de zenroom-landing.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| Grupo03-IOT/cloud-api | feature/sprint-3-r3-admin-catalog | `97677fd` | feat: alta de salas y dispositivos, registro de administrador y ocupación por sala | Registro público de administrador, POST /rooms con 409 por nombre duplicado, PATCH /rooms con capacity opcional, POST y PATCH /devices con confirmación de reasignación, filtro siteId en GET /devices y ingesta que respeta la sala asignada al dispositivo. | 28/11/2026 |
+| Grupo03-IOT/cloud-api | test/sprint-3-r3-ts10-acceptance | `374fac1` | test: escenarios de aceptación de TS10 | — | 28/11/2026 |
+| Grupo03-IOT/edge-api | feature/sprint-3-r3-device-offline-alert | `6640db3` | feat(edge): open and close device_offline alert from the MQTT last will | — | 28/11/2026 |
+| Grupo03-IOT/zenroom-web-app | feature/sprint-3-r3-admin-catalog-occupancy | `1752f90` | Admin sign-up, add room, device reassignment and occupancy in people | — | 28/11/2026 |
+| Grupo03-IOT/zenroom-web-app | feature/sprint-3-r3-admin-catalog-occupancy | `33b8a36` | fix: usar los códigos de error con prefijo del contexto | — | 28/11/2026 |
+| Grupo03-IOT/zenroom-mobile-app | feature/sprint-3-r3-occupancy-people | `94155cf` | feat: occupancy in people on room detail and device_offline alert label | — | 28/11/2026 |
+| Grupo03-IOT/zenroom-landing | feature/sprint-3-r3-contracting-demo-mail | `3106944` | Contracting section, demo requests by email, startup social links | — | 28/11/2026 |
+
+La Landing Page presenta la contratación por acuerdo comercial por local, recibe la solicitud de demostración por correo con un mensaje prellenado y enlaza las redes sociales de SenseWork en el pie.
+
+Las versiones publicadas en el sprint son `v1.5.0`, `v1.6.0` y `v1.7.0` de cloud-api, `v1.3.0`, `v1.4.0` y `v1.5.0` de edge-api, `v1.0.0`, `v1.1.0` y `v1.2.0` de zenroom-web-app, `v1.0.0`, `v1.1.0`, `v1.2.0` y `v1.3.0` de zenroom-mobile-app y `v1.0.0` de zenroom-embedded-app. La Landing Page se publica desde su rama `main`.
 
 #### 6.2.3.5. Testing Suite Evidence for Sprint Review.
 
-Cada función del Sprint 3 se integró con sus pruebas. En la Cloud API las pruebas unitarias cubren las reglas de las alertas, de los reportes de incomodidad y de la autenticación, y las de integración levantan los controladores con su seguridad real y comprueban el ciclo de una alerta y el registro de un reporte sobre PostgreSQL. La suite de la versión `v1.5.0` tiene 157 pruebas y todas aprobaron en la integración continua, incluidos los tres escenarios de aceptación de US11. La Edge API tiene 41 pruebas aprobadas en `v1.3.0` y la Mobile Application 41 en `v1.1.0`. La Web Application se verifica con la comprobación de tipos y la compilación de producción (`npm run build`), que terminó sin errores en `v1.0.0`.
+Cada función del Sprint 3 se integró con sus pruebas. En la Cloud API las pruebas unitarias cubren las reglas de las alertas, de los reportes de incomodidad y de la autenticación, y las de integración levantan los controladores con su seguridad real y comprueban el ciclo de una alerta y el registro de un reporte sobre PostgreSQL. La suite de la versión `v1.5.0` tenía 157 pruebas y la de `v1.7.0` tiene 232, todas aprobadas en la integración continua, incluidos los tres escenarios de aceptación de US11 y los tres de TS10. La Edge API pasó de 41 pruebas en `v1.3.0` a 67 en `v1.5.0` y la Mobile Application de 41 en `v1.1.0` a 64 en `v1.3.0`. La Web Application se verifica con la comprobación de tipos y la compilación de producción (`npm run build`), que terminó sin errores en `v1.0.0`, `v1.1.0` y `v1.2.0`.
 
-| Producto | Herramienta | Pruebas en la versión | Pruebas incorporadas en el Sprint 3 |
-|---|---|---:|---:|
-| Cloud API `v1.5.0` | JUnit 5 y Cucumber | 157 | 69 |
-| Edge API `v1.3.0` | unittest y pytest | 41 | 21 |
-| Mobile Application `v1.1.0` | flutter test | 41 | 34 |
-| Web Application `v1.0.0` | TypeScript y Vite (compilación) | — | — |
+| Producto | Herramienta | Pruebas en la primera versión del sprint | Pruebas en la versión final | Pruebas añadidas durante el sprint |
+|---|---|---:|---:|---:|
+| Cloud API `v1.5.0` y `v1.7.0` | JUnit 5 y Cucumber | 157 | 232 | 75 |
+| Edge API `v1.3.0` y `v1.5.0` | unittest y pytest | 41 | 67 | 26 |
+| Mobile Application `v1.1.0` y `v1.3.0` | flutter test | 41 | 64 | 23 |
+| Web Application `v1.0.0` y `v1.2.0` | TypeScript y Vite (compilación) | — | — | — |
+
+La Web Application no tiene una suite de pruebas automatizadas: la integración continua ejecuta la comprobación de tipos y la compilación de producción.
+
+En la segunda ronda, la integración continua de la Cloud API ejecutó 186 pruebas sin fallos sobre el commit `268b0c7`, que llegó a producción con `v1.6.0`. Las 29 nuevas comprueban el nombre de quien atendió una alerta y la marca de discrepancia, en `ExternalAlertingServiceTest`, `ComfortThresholdsTest` y casos nuevos de las clases de alertas y de reportes de incomodidad. La Edge API suma 19 pruebas en `tests/test_sustained_close_and_log.py`, para el cierre sostenido y el registro de eventos, y la Mobile Application suma 17 para el idioma por defecto, los términos y la privacidad, el responsable de la atención y las discrepancias. La compilación de producción de la Web Application terminó sin errores en la vista previa de Vercel de cada pull request y en la publicación de `v1.1.0`.
+
+En la tercera ronda, la Cloud API llegó a 232 pruebas con `v1.7.0`, 46 más que en `v1.6.0`, entre ellas los tres escenarios Cucumber de TS10: consulta exitosa, rango invertido con 400 y sala inexistente con 404. La Edge API llegó a 67 pruebas con `v1.5.0`, 7 más, por la alerta de dispositivo fuera de línea, y la Mobile Application a 64 con `v1.3.0`, 6 más, por la ocupación en personas y la etiqueta Device offline. La compilación de producción de la Web Application terminó sin errores en `v1.2.0`. Sobre la Cloud API desplegada en `v1.7.0`, el 28 de noviembre de 2026 se ejecutaron 19 escenarios de aceptación de US08, US11, TS8, US13, TS24, TS10, US29 y US33, y todos pasaron.
 
 Las clases de prueba incorporadas en la Cloud API son las siguientes.
 
 | Nivel | Clase de prueba | Qué comprueba | Historias | Pruebas |
 |---|---|---|---|---:|
 | Unitaria | AlertTest | Estados de la alerta, reconocimiento, cierre y eventos repetidos | US20, US21, US22 | 10 |
-| Unitaria | AlertUseCasesTest | Registro, consulta y atención de alertas con un repositorio en memoria | TS11 | 7 |
+| Unitaria | AlertUseCasesTest | Registro, consulta y atención de alertas con un repositorio en memoria | TS11 | 10 |
 | Integración | AlertLifecycleIntegrationTest | Ciclo de una alerta sobre PostgreSQL | US20, US21, US22 | 2 |
 | Integración | AlertEventsControllerTest | Recepción de eventos de la Edge y permisos de máquina | TS11 | 6 |
 | Integración | AlertsControllerTest | Listado, consulta y reconocimiento por el administrador | TS11, US36 | 9 |
 | Unitaria | DiscomfortReportTest | Lectura copiada y límite de envíos repetidos | US27, TS13 | 6 |
-| Unitaria | DiscomfortReportUseCasesTest | Registro y listado de reportes | US27, US28 | 4 |
-| Integración | DiscomfortReportIntegrationTest | Reportes sobre PostgreSQL | US27, US28 | 1 |
-| Integración | DiscomfortReportsControllerTest | Códigos de respuesta por rol | TS13 | 10 |
+| Unitaria | DiscomfortReportUseCasesTest | Registro y listado de reportes | US27, US28 | 8 |
+| Integración | DiscomfortReportIntegrationTest | Reportes sobre PostgreSQL | US27, US28 | 2 |
+| Integración | DiscomfortReportsControllerTest | Códigos de respuesta por rol | TS13 | 11 |
 | Unitaria | AuthenticateUserUseCaseImplTest | Credenciales inválidas y cuentas desactivadas | TS7, US10 | 6 |
 | Unitaria | UserStatusCacheTest | Caché del estado de las cuentas | US10 | 2 |
 | Integración | AuthControllerTest (casos nuevos) | Respuestas del inicio de sesión | TS7 | 3 |
@@ -6458,9 +6580,49 @@ Las clases de prueba incorporadas en la Cloud API son las siguientes.
 
 En la Edge API, `tests/test_alert_upload.py` (14 pruebas) comprueba la subida de alertas, los reintentos y los rechazos definitivos, y `tests/test_device_commands.py` (7 pruebas) el envío del límite de temperatura. En la Mobile Application, las pruebas nuevas cubren las alertas, los reportes de incomodidad, los errores de inicio de sesión y la conversión a la hora local.
 
-<p align="center"><em>Figura 147.</em> Informe de pruebas de la Cloud API v1.5.0 en la integración continua.</p>
+Los escenarios de aceptación de la Cloud API se escriben en Gherkin y los ejecuta Cucumber con JUnit desde `RunCucumberTest`. Los archivos `.feature` están en `src/test/resources/features` del repositorio `cloud-api` (https://github.com/Grupo03-IOT/cloud-api/tree/v1.7.0/src/test/resources/features), y los dos de la versión `v1.7.0` se relacionan con estas historias:
 
-<p align="center"><img src="assets/testing/sprint3-cloud-api-test-report.png" alt="Informe de Gradle con 157 pruebas, cero fallos y 100 % de éxito" width="900"></p>
+| Historia | Archivo `.feature` | Escenarios | Commit | Resultado en `v1.7.0` |
+|---|---|---|---|---|
+| US11, Registrar locales y salas | `us11_register_sites.feature` | Registro de un local nuevo con 201; código de local repetido con 409; miembro sin permiso con 403 | `43b84e3` | 3 aprobados |
+| TS10, Consulta de mediciones y series por minuto | `ts10_consulta_mediciones.feature` | Consulta exitosa de la serie por minuto; rango temporal inválido con 400; sala inexistente con 404 | `374fac1` | 3 aprobados |
+
+El archivo de TS10, escrito en el Sprint 3, es el siguiente:
+
+```gherkin
+# language: es
+Característica: TS10 - Consulta de mediciones y series por minuto
+  Como cliente autenticado de la plataforma
+  Quiero consultar las mediciones de una sala en un rango de tiempo
+  Para ver su serie por minuto
+
+  Escenario: Consulta exitosa de la serie por minuto
+    Dado un cliente autenticado como "MEMBER"
+    Y una sala existente con lecturas a las "2026-11-10T09:59:00Z", "2026-11-10T10:00:00Z", "2026-11-10T10:01:00Z" y "2026-11-10T10:05:00Z"
+    Cuando consulto las lecturas de la sala desde "2026-11-10T10:00:00Z" hasta "2026-11-10T10:02:00Z"
+    Entonces la respuesta de lecturas tiene estado 200
+    Y la serie devuelta contiene solo los minutos "2026-11-10T10:00:00Z" y "2026-11-10T10:01:00Z"
+
+  Escenario: Rango temporal inválido
+    Dado un cliente autenticado como "MEMBER"
+    Y una sala existente con lecturas a las "2026-11-10T10:00:00Z", "2026-11-10T10:01:00Z", "2026-11-10T10:02:00Z" y "2026-11-10T10:03:00Z"
+    Cuando consulto las lecturas de la sala desde "2026-11-10T11:00:00Z" hasta "2026-11-10T10:00:00Z"
+    Entonces la respuesta de lecturas tiene estado 400
+    Y el código de error de lecturas es "MONITORING_RANGE_INVERTED"
+
+  Escenario: Sala inexistente
+    Dado un cliente autenticado como "MEMBER"
+    Y una sala que no existe
+    Cuando consulto las lecturas de la sala desde "2026-11-10T10:00:00Z" hasta "2026-11-10T10:02:00Z"
+    Entonces la respuesta de lecturas tiene estado 404
+    Y el código de error de lecturas es "MONITORING_ROOM_NOT_FOUND"
+```
+
+Las historias de alertas, de reportes de incomodidad y de autenticación del sprint se comprueban con las clases de prueba de la tabla anterior, cada una asociada a su historia, y con los 19 escenarios de aceptación ejecutados el 28 de noviembre sobre la versión desplegada.
+
+<p align="center"><em>Figura 156.</em> Informe de pruebas de la Cloud API v1.7.0 (232 pruebas), el reporte de Gradle generado a partir del artefacto de la integración continua.</p>
+
+<p align="center"><img src="assets/testing/sprint3-cloud-api-test-report.png" alt="Informe de Gradle con 232 pruebas, cero fallos y 100 % de éxito" width="900"></p>
 
 | Repository | Branch | Commit Id | Message | Message Body | Committed on |
 |---|---|---|---|---|---|
@@ -6469,40 +6631,50 @@ En la Edge API, `tests/test_alert_upload.py` (14 pruebas) comprueba la subida de
 | cloud-api | fix/sprint-3-auth-gaps | `fcf98c8` | fix(iam): answer 401 to bad sign-ins and reject tokens of deactivated accounts | Unit and web layer tests. | 27/11/2026 |
 | edge-api | feature/sprint-3-alert-upload | `a2e43da` | feat(edge): upload opened and closed alerts to Cloud with source_key idempotency | — | 26/11/2026 |
 | zenroom-mobile-app | feature/sprint-3-alerts-and-discomfort | `e1d779c` | feat: add Cloud alerts and discomfort reports | — | 26/11/2026 |
+| cloud-api | feature/sprint-3-r2-acknowledger-discrepancy-report | `ca09342` | feat(alerting): expose the name of who acknowledged an alert | Use case, anti-corruption layer and web layer tests. | 27/11/2026 |
+| cloud-api | feature/sprint-3-r2-acknowledger-discrepancy-report | `0d3df71` | feat(monitoring): flag discomfort reports that the reading does not back | Threshold, use case, web layer and PostgreSQL tests. | 27/11/2026 |
+| edge-api | feature/sprint-3-r2-sustained-close-and-log | `44cb81c` | feat(edge): close alerts after a sustained normal window and log processing events | — | 27/11/2026 |
+| zenroom-mobile-app | feature/sprint-3-r2-acknowledger-discrepancy | `b4e54b5` | feat: show alert acknowledger name and flag discomfort discrepancies | — | 27/11/2026 |
+| zenroom-mobile-app | fix/default-language-en | `7b5d9bb` | fix(i18n): use en_US as the default app language | — | 27/11/2026 |
+| zenroom-mobile-app | feature/legal-pages | `0e8da20` | feat(mobile): complete Terms of Service and Privacy Policy screens | — | 28/11/2026 |
+| cloud-api | feature/sprint-3-r3-admin-catalog | `97677fd` | feat: alta de salas y dispositivos, registro de administrador y ocupación por sala | — | 28/11/2026 |
+| cloud-api | test/sprint-3-r3-ts10-acceptance | `374fac1` | test: escenarios de aceptación de TS10 | Tres escenarios Cucumber. | 28/11/2026 |
+| edge-api | feature/sprint-3-r3-device-offline-alert | `6640db3` | feat(edge): open and close device_offline alert from the MQTT last will | — | 28/11/2026 |
+| zenroom-mobile-app | feature/sprint-3-r3-occupancy-people | `94155cf` | feat: occupancy in people on room detail and device_offline alert label | — | 28/11/2026 |
 
 #### 6.2.3.6. Execution Evidence for Sprint Review.
 
 La evidencia de ejecución del Sprint 3 corresponde a las aplicaciones en funcionamiento con dispositivos de prueba. Recorre el ciclo de una alerta, desde que aparece en el resumen del local hasta que se atiende y se cierra, y el de un reporte de incomodidad, desde que el miembro lo envía hasta que el administrador lo consulta.
 
-<p align="center"><em>Figura 148.</em> Resumen del local en la Web Application con una alerta activa en una sala.</p>
+<p align="center"><em>Figura 157.</em> Resumen del local en la Web Application con una alerta activa en una sala.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-resumen.png" alt="Resumen del local con una sala marcada por una alerta de ruido" width="900"></p>
 
-<p align="center"><em>Figura 149.</em> Alertas activas con su sala, regla, severidad y valor medido.</p>
+<p align="center"><em>Figura 158.</em> Alertas activas con su sala, regla, severidad y valor medido.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-alertas.png" alt="Pantalla de alertas activas" width="900"></p>
 
-<p align="center"><em>Figura 150.</em> Alerta reconocida con su acción correctiva.</p>
+<p align="center"><em>Figura 159.</em> Alerta reconocida con su acción correctiva.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-alerta-atendida.png" alt="Alerta reconocida con la acción correctiva registrada" width="900"></p>
 
-<p align="center"><em>Figura 151.</em> Historial de alertas cerradas automáticamente.</p>
+<p align="center"><em>Figura 160.</em> Historial de alertas cerradas automáticamente.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-alerta-cerrada.png" alt="Historial con una alerta cerrada" width="900"></p>
 
-<p align="center"><em>Figura 152.</em> Reporte de incomodidad del miembro y la lista de sus reportes.</p>
+<p align="center"><em>Figura 161.</em> Reporte de incomodidad del miembro y la lista de sus reportes.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-reporte-miembro.png" alt="Formulario de reporte de incomodidad del miembro" width="900"></p>
 
-<p align="center"><em>Figura 153.</em> Reportes de incomodidad del local con el resumen por sala y la lectura de cada momento.</p>
+<p align="center"><em>Figura 162.</em> Reportes de incomodidad del local con el resumen por sala y la lectura de cada momento.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-reportes-admin.png" alt="Reportes de incomodidad con resumen por sala" width="900"></p>
 
-<p align="center"><em>Figura 154.</em> Rechazo del inicio de sesión de una cuenta desactivada.</p>
+<p align="center"><em>Figura 163.</em> Rechazo del inicio de sesión de una cuenta desactivada.</p>
 
 <p align="center"><img src="assets/execution/sprint3-web-cuenta-desactivada.png" alt="Mensaje de cuenta desactivada en el inicio de sesión" width="900"></p>
 
-<p align="center"><em>Figura 155.</em> Alertas en la Mobile Application: activa, atendida y cerrada.</p>
+<p align="center"><em>Figura 164.</em> Alertas en la Mobile Application: activa, atendida y cerrada.</p>
 
 <p align="center">
   <img src="assets/execution/sprint3-mobile-alerta-activa.png" alt="Alerta activa en la aplicación móvil" width="230">
@@ -6510,7 +6682,7 @@ La evidencia de ejecución del Sprint 3 corresponde a las aplicaciones en funcio
   <img src="assets/execution/sprint3-mobile-alertas-cerradas.png" alt="Alertas cerradas" width="230">
 </p>
 
-<p align="center"><em>Figura 156.</em> Detalle de una sala y reportes de incomodidad en la Mobile Application.</p>
+<p align="center"><em>Figura 165.</em> Detalle de una sala y reportes de incomodidad en la Mobile Application.</p>
 
 <p align="center">
   <img src="assets/execution/sprint3-mobile-detalle.png" alt="Detalle de una sala" width="230">
@@ -6518,11 +6690,41 @@ La evidencia de ejecución del Sprint 3 corresponde a las aplicaciones en funcio
   <img src="assets/execution/sprint3-mobile-reporte-repetido.png" alt="Aviso de reporte repetido" width="230">
 </p>
 
+En la tercera ronda, la Web Application incorporó el registro de administrador, el alta de salas y la edición y el alta de dispositivos, con un aviso antes de reasignar un dispositivo que ya está vinculado a otra sala. La ocupación se muestra en personas, la que registra el administrador cuando la sala está ocupada, en el detalle de la sala y en el resumen del local. Tanto la Web Application como la Mobile Application muestran la etiqueta Device offline en la alerta de un dispositivo que dejó de responder.
+
+<p align="center"><em>Figura 166.</em> Registro de una cuenta de administrador.</p>
+
+<p align="center"><img src="assets/execution/sprint3-r3-registro-admin.png" alt="Registro de una cuenta de administrador" width="800"></p>
+
+<p align="center"><em>Figura 167.</em> Alta de una sala en la Web Application.</p>
+
+<p align="center"><img src="assets/execution/sprint3-r3-alta-sala.png" alt="Alta de una sala en la Web Application" width="800"></p>
+
+<p align="center"><em>Figura 168.</em> Aviso de nombre repetido al registrar una sala en el mismo local.</p>
+
+<p align="center"><img src="assets/execution/sprint3-r3-sala-duplicada.png" alt="Aviso de nombre de sala repetido" width="800"></p>
+
+<p align="center"><em>Figura 169.</em> Edición de un dispositivo en la Web Application.</p>
+
+<p align="center"><img src="assets/execution/sprint3-r3-editar-dispositivo.png" alt="Edición de un dispositivo" width="800"></p>
+
+<p align="center"><em>Figura 170.</em> Aviso antes de reasignar un dispositivo vinculado a otra sala.</p>
+
+<p align="center"><img src="assets/execution/sprint3-r3-reasignacion.png" alt="Aviso antes de reasignar un dispositivo" width="800"></p>
+
+<p align="center"><em>Figura 171.</em> Ocupación en personas en el detalle de una sala.</p>
+
+<p align="center"><img src="assets/execution/sprint3-r3-ocupacion-sala.png" alt="Ocupación en personas en el detalle de una sala" width="800"></p>
+
+<p align="center"><em>Figura 172.</em> Ocupación por sala en el resumen del local.</p>
+
+<p align="center"><img src="assets/execution/sprint3-r3-ocupacion-resumen.png" alt="Ocupación por sala en el resumen del local" width="800"></p>
+
 Video de navegación del sprint: —
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review.
 
-La versión `v1.5.0` del RESTful API añade los servicios de alertas y de reportes de incomodidad. La documentación OpenAPI publicada junto con el servicio describe 29 rutas y 35 operaciones.
+La versión `v1.5.0` del RESTful API añade los servicios de alertas y de reportes de incomodidad. La documentación OpenAPI (OpenAPI Initiative, 2021) publicada junto con el servicio describía 29 rutas y 35 operaciones en `v1.5.0` y describe 31 rutas y 39 operaciones en `v1.7.0`, la versión desplegada.
 
 - **Documentación desplegada:** https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io/swagger-ui.html
 - **Especificación OpenAPI:** https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io/v3/api-docs
@@ -6539,7 +6741,20 @@ La versión `v1.5.0` del RESTful API añade los servicios de alertas y de report
 | GET | `/api/v1/discomfort-reports/mine` | Lista los reportes del usuario autenticado | — | ADMIN, MEMBER | 200 con la lista; 401 |
 | GET | `/api/v1/discomfort-reports/summary` | Cuenta los reportes por sala y categoría | Consulta: `from`, `to` (opcionales) | ADMIN | 200 con las salas con más reportes primero; 400, 403 |
 
-Además, el inicio de sesión cambió: un correo desconocido o una contraseña incorrecta responden 401 con `IAM_INVALID_CREDENTIALS`, y una cuenta desactivada recibe 401 con `IAM_ACCOUNT_DISABLED`. Con las operaciones de las secciones 6.2.1.7 y 6.2.2.7 y `PATCH /api/v1/users/{userId}`, que desactiva o reactiva una cuenta, se completan las 35 operaciones.
+Además, el inicio de sesión cambió: un correo desconocido o una contraseña incorrecta responden 401 con `IAM_INVALID_CREDENTIALS`, y una cuenta desactivada recibe 401 con `IAM_ACCOUNT_DISABLED`. El servicio responde solo con el código de error: la Web Application y la Mobile Application lo convierten en un mensaje y lo muestran en el idioma que eligió el usuario, de modo que `IAM_INVALID_CREDENTIALS` se ve como *Invalid email or password.* o como *Correo o contraseña incorrectos.* Con las operaciones de las secciones 6.2.1.7 y 6.2.2.7 y `PATCH /api/v1/users/{userId}`, que desactiva o reactiva una cuenta, se completan las 35 operaciones de `v1.5.0`.
+
+La versión `v1.6.0` del RESTful API, desplegada al cierre del sprint, agrega campos a estas respuestas. Cada alerta incluye `acknowledged_by_name`, el nombre de quien la atendió, que es `null` mientras la alerta no se atiende o si la cuenta ya no existe. Cada reporte de incomodidad incluye `discrepancy` y `discrepancy_reason`, que se calculan al consultar con los umbrales vigentes del tipo de sala: un reporte de ruido es discrepante si el LAeq está dentro del valor de advertencia, uno de calor si la temperatura está dentro del suyo y uno de frío si la temperatura está en el mínimo de confort o por encima. `GET /api/v1/discomfort-reports` acepta el filtro `discrepancy`, y el resumen por sala cuenta las discrepancias.
+
+La versión `v1.7.0` del RESTful API, desplegada el 28 de noviembre de 2026, agrega las operaciones siguientes sin migraciones nuevas. Las lecturas se guardan en la sala asignada al dispositivo, y `PATCH /api/v1/rooms/{id}` acepta `capacity`, que representa las personas registradas cuando la sala está ocupada.
+
+| Verbo | Endpoint | Acción | Parámetros | Acceso | Respuesta |
+|---|---|---|---|---|---|
+| POST | `/api/v1/auth/sign-up/admin` | Registra un administrador | Cuerpo: `email`, `password` (8 a 72 caracteres), `display_name` (opcional) | Público | 201 con la cuenta creada; 400; 409 si el correo ya está registrado |
+| POST | `/api/v1/rooms` | Da de alta una sala en un local | Cuerpo: `site_id` y `display_name`; opcionales `code`, `room_type_id` y `capacity` | ADMIN | 201; 400; 404 si el local no existe; 409 si el nombre se repite en el local |
+| PATCH | `/api/v1/rooms/{id}` | Actualiza una sala, incluida `capacity` cuando está ocupada | Ruta: `id`; cuerpo: `room_type_id` o `capacity` (de 1 a 500), al menos uno | ADMIN | 200 con la sala; 400 si no se envía ninguno o `capacity` está fuera del rango; 404; 422 si el tipo de sala es de otro local |
+| POST | `/api/v1/devices` | Da de alta un dispositivo y lo asocia a una sala | Cuerpo: `code` y `room_id` | ADMIN | 201 con el dispositivo; 404 si la sala no existe; 409 si el código ya está registrado |
+| PATCH | `/api/v1/devices/{id}` | Reasigna un dispositivo a otra sala | Ruta: `id`; cuerpo: `room_id` y `confirm_reassign` | ADMIN | 200 con el dispositivo; 404; 409 con la sala actual si ya está vinculado a otra y no se confirma |
+| GET | `/api/v1/devices` | Lista los dispositivos con su estado | Consulta: `siteId` (opcional) | ADMIN | 200 con la lista; 404 si el local no existe |
 
 Una alerta cerrada se consulta así:
 
@@ -6577,102 +6792,110 @@ El registro de un reporte responde 201 con la lectura de la sala, y un segundo e
 
 Las figuras siguientes muestran la documentación publicada de cada operación nueva.
 
-<p align="center"><em>Figura 157.</em> Registro de eventos de alerta de la Edge API.</p>
+<p align="center"><em>Figura 173.</em> Registro de eventos de alerta de la Edge API.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-events.png" alt="Documentación publicada: registro de eventos de alerta de la edge api" width="800"></p>
 
-<p align="center"><em>Figura 158.</em> Listado de alertas con sus filtros.</p>
+<p align="center"><em>Figura 174.</em> Listado de alertas con sus filtros.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-list.png" alt="Documentación publicada: listado de alertas con sus filtros" width="800"></p>
 
-<p align="center"><em>Figura 159.</em> Consulta de una alerta.</p>
+<p align="center"><em>Figura 175.</em> Consulta de una alerta.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-get.png" alt="Documentación publicada: consulta de una alerta" width="800"></p>
 
-<p align="center"><em>Figura 160.</em> Reconocimiento de una alerta con su acción correctiva.</p>
+<p align="center"><em>Figura 176.</em> Reconocimiento de una alerta con su acción correctiva.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-ack.png" alt="Documentación publicada: reconocimiento de una alerta con su acción correctiva" width="800"></p>
 
-<p align="center"><em>Figura 161.</em> Registro de un reporte de incomodidad.</p>
+<p align="center"><em>Figura 177.</em> Registro de un reporte de incomodidad.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-dpost.png" alt="Documentación publicada: registro de un reporte de incomodidad" width="800"></p>
 
-<p align="center"><em>Figura 162.</em> Listado de reportes de incomodidad.</p>
+<p align="center"><em>Figura 178.</em> Listado de reportes de incomodidad.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-dlist.png" alt="Documentación publicada: listado de reportes de incomodidad" width="800"></p>
 
-<p align="center"><em>Figura 163.</em> Reportes del usuario autenticado.</p>
+<p align="center"><em>Figura 179.</em> Reportes del usuario autenticado.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-dmine.png" alt="Documentación publicada: reportes del usuario autenticado" width="800"></p>
 
-<p align="center"><em>Figura 164.</em> Resumen de reportes por sala y categoría.</p>
+<p align="center"><em>Figura 180.</em> Resumen de reportes por sala y categoría.</p>
 
 <p align="center"><img src="assets/services/sprint3-swagger-dsum.png" alt="Documentación publicada: resumen de reportes por sala y categoría" width="800"></p>
 
-Los commits que documentan estas operaciones son `129b284`, `fdca09a`, `087b24d`, `cf31b8e` y `fcf98c8`.
+Los commits que documentan estas operaciones son `129b284`, `fdca09a`, `087b24d`, `cf31b8e` y `fcf98c8`, los de los campos nuevos, `ca09342` y `0d3df71`, y los de la tercera ronda, `97677fd` y `374fac1`.
 
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review.
 
-En el Sprint 3 se publicó una versión de cada producto. La tabla resume el destino de cada una.
+En el Sprint 3 se publicaron las versiones de cada producto. La tabla resume el destino de la versión final de cada uno.
 
 | Producto | Versión | Publicación | Dirección |
 |---|---|---|---|
-| Cloud API | `v1.5.0` | Azure Container Apps | https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io |
-| Web Application | `v1.0.0` | Vercel | https://zenroom-web-app.vercel.app |
-| Mobile Application | `v1.1.0` | GitHub Releases y Firebase App Distribution | https://github.com/Grupo03-IOT/zenroom-mobile-app/releases/tag/v1.1.0 |
+| Cloud API | `v1.7.0` | Azure Container Apps | https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io |
+| Web Application | `v1.2.0` | Vercel | https://zenroom-web-app.vercel.app |
+| Mobile Application | `v1.3.0` | GitHub Releases y Firebase App Distribution | https://github.com/Grupo03-IOT/zenroom-mobile-app/releases/tag/v1.3.0 |
 | Landing Page | rama `main` | GitHub Pages | https://grupo03-iot.github.io/zenroom-landing/ |
-| Edge API | `v1.3.0` | Release para el equipo del local | https://github.com/Grupo03-IOT/edge-api/releases/tag/v1.3.0 |
+| Edge API | `v1.5.0` | Release para el equipo del local | https://github.com/Grupo03-IOT/edge-api/releases/tag/v1.5.0 |
 | Embedded Application | `v1.0.0` | Release para la placa ESP32 | https://github.com/Grupo03-IOT/zenroom-embedded-app/releases/tag/v1.0.0 |
 
 Las actividades realizadas fueron las siguientes:
 
 1. **Integración.** Cada repositorio integró su trabajo del sprint en la rama `main` mediante un pull request.
-2. **Cloud API.** La publicación del release `v1.5.0` ejecutó el flujo `deploy.yml`, que construyó la imagen, la subió a Azure Container Registry, actualizó la Container App y esperó a que el servicio respondiera `UP`. La versión incorpora las migraciones `V2__alerts` de Alerting y `V5__discomfort_reports` de Monitoring.
+2. **Cloud API.** La publicación de cada release ejecutó el flujo `deploy.yml`, que construyó la imagen, la subió a Azure Container Registry, actualizó la Container App y esperó a que el servicio respondiera `UP`. La versión `v1.5.0` incorporó las migraciones `V2__alerts` de Alerting y `V5__discomfort_reports` de Monitoring, la `v1.6.0` agregó el nombre de quien atendió cada alerta y la marca de discrepancia sin migraciones nuevas, y la `v1.7.0`, publicada el 28 de noviembre de 2026, agregó el registro de administrador, el alta de salas y dispositivos y la ocupación en personas, también sin migraciones. Después del despliegue, `/actuator/health` respondió `UP` y `/v3/api-docs` incluyó los campos nuevos. Sobre la versión `v1.7.0` desplegada se ejecutaron 19 escenarios de aceptación de US08, US11, TS8, US13, TS24, TS10, US29 y US33, y todos pasaron.
 3. **Credenciales de la Edge.** La subida de alertas exige el permiso `alerts:write`, por lo que las credenciales emitidas antes de esta versión deben volver a crearse.
-4. **Web Application.** Vercel publicó la rama `main` con la versión `v1.0.0`, que consume la Cloud API a través de la ruta `/cloud`.
-5. **Mobile Application.** El APK se compiló con el modo de demostración desactivado y apuntando a la Cloud API desplegada, se adjuntó al release `v1.1.0` y se distribuye a los testers con Firebase App Distribution. La versión mínima es Android 7.0.
-6. **Landing Page.** GitHub Pages publicó la rama `main`, con el acceso a la Web Application y la descarga del APK.
-7. **Edge API y firmware.** Las versiones `v1.3.0` y `v1.0.0` quedaron publicadas como releases, con las guías de instalación en cada repositorio.
+4. **Web Application.** Vercel publicó la rama `main` con la versión `v1.0.0` y después con la `v1.1.0` y la `v1.2.0`, que consume la Cloud API a través de la ruta `/cloud`.
+5. **Mobile Application.** El APK se compiló con el modo de demostración desactivado y apuntando a la Cloud API desplegada y se adjuntó a los releases `v1.0.0`, `v1.1.0`, `v1.2.0` y `v1.3.0`, enlazados desde la Landing Page. Cada versión se distribuyó a los testers del equipo con Firebase App Distribution, en el proyecto `zenroom-sensework`. La versión mínima es Android 7.0.
+6. **Landing Page.** GitHub Pages publicó la rama `main`, con el acceso a la Web Application, la descarga del APK, la sección de la aplicación móvil y la contratación por acuerdo comercial por local, los enlaces a la organización de GitHub, al canal de YouTube del video del producto y a las redes sociales de SenseWork, y la solicitud de demostración por correo con un mensaje prellenado.
+7. **Edge API y firmware.** Las versiones `v1.3.0`, `v1.4.0` y `v1.5.0` de la Edge API y `v1.0.0` del firmware quedaron publicadas como releases, con las guías de instalación en cada repositorio.
 
-<p align="center"><em>Figura 165.</em> Flujo de despliegue en Azure disparado por el release v1.5.0.</p>
+<p align="center"><em>Figura 181.</em> Flujo de despliegue en Azure disparado por el release v1.7.0.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-cloud-api-deploy.png" alt="Ejecución correcta del flujo Deploy to Azure" width="800"></p>
 
-<p align="center"><em>Figura 166.</em> Release v1.5.0 de la Cloud API.</p>
+<p align="center"><em>Figura 182.</em> Release v1.7.0 de la Cloud API.</p>
 
-<p align="center"><img src="assets/deployment/sprint3-release-cloud-api.png" alt="Release Cloud API v1.5.0" width="800"></p>
+<p align="center"><img src="assets/deployment/sprint3-release-cloud-api.png" alt="Release Cloud API v1.7.0" width="800"></p>
 
-<p align="center"><em>Figura 167.</em> Web Application publicada en Vercel.</p>
+<p align="center"><em>Figura 183.</em> Web Application publicada en Vercel.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-web-app-vercel.png" alt="Pantalla de inicio de sesión de la Web Application publicada" width="800"></p>
 
-<p align="center"><em>Figura 168.</em> Release v1.0.0 de la Web Application.</p>
+<p align="center"><em>Figura 184.</em> Release v1.2.0 de la Web Application.</p>
 
-<p align="center"><img src="assets/deployment/sprint3-release-web-app.png" alt="Release ZenRoom Web App v1.0.0" width="800"></p>
+<p align="center"><img src="assets/deployment/sprint3-release-web-app.png" alt="Release ZenRoom Web App v1.2.0" width="800"></p>
 
-<p align="center"><em>Figura 169.</em> Release v1.1.0 de la Mobile Application con las instrucciones de instalación.</p>
+<p align="center"><em>Figura 185.</em> Release v1.3.0 de la Mobile Application con el APK y las instrucciones de instalación.</p>
 
-<p align="center"><img src="assets/deployment/sprint3-release-mobile-app.png" alt="Release ZenRoom Mobile v1.1.0" width="800"></p>
+<p align="center"><img src="assets/deployment/sprint3-release-mobile-app.png" alt="Release ZenRoom Mobile v1.3.0" width="800"></p>
 
-<p align="center"><em>Figura 170.</em> Landing Page publicada en GitHub Pages.</p>
+<p align="center"><em>Figura 186.</em> Landing Page publicada en GitHub Pages.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-landing.png" alt="Landing Page de ZenRoom con la descarga de la aplicación" width="800"></p>
 
-<p align="center"><em>Figura 171.</em> Sección de la aplicación móvil con el enlace de descarga.</p>
+<p align="center"><em>Figura 187.</em> Sección de contratación de la Landing Page.</p>
+
+<p align="center"><img src="assets/execution/landing-contratacion.png" alt="Sección de contratación de la Landing Page" width="800"></p>
+
+<p align="center"><em>Figura 188.</em> Pie de la Landing Page con los enlaces a las redes sociales y al proyecto.</p>
+
+<p align="center"><img src="assets/execution/landing-footer-redes.png" alt="Pie de la Landing Page con los enlaces a las redes sociales y al proyecto" width="800"></p>
+
+<p align="center"><em>Figura 189.</em> Sección de la aplicación móvil con el enlace de descarga.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-landing-mobile.png" alt="Sección de la aplicación móvil de la Landing Page" width="800"></p>
 
-<p align="center"><em>Figura 172.</em> Release v1.3.0 de la Edge API.</p>
+<p align="center"><em>Figura 190.</em> Release v1.5.0 de la Edge API.</p>
 
-<p align="center"><img src="assets/deployment/sprint3-release-edge-api.png" alt="Release Edge API v1.3.0" width="800"></p>
+<p align="center"><img src="assets/deployment/sprint3-release-edge-api.png" alt="Release Edge API v1.5.0" width="800"></p>
 
-<p align="center"><em>Figura 173.</em> Release v1.0.0 del firmware del dispositivo.</p>
+<p align="center"><em>Figura 191.</em> Release v1.0.0 del firmware del dispositivo.</p>
 
 <p align="center"><img src="assets/deployment/sprint3-release-embedded-app.png" alt="Release ZenRoom Embedded v1.0.0" width="800"></p>
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint.
 
-En el Sprint 3 el trabajo de código siguió el mismo flujo de los sprints anteriores: una rama por unidad de trabajo, pull request hacia `develop` y, al cierre, un pull request de `develop` a `main` en cada repositorio antes de publicar la versión. La Landing Page integra directamente en `main`. La tabla cuenta los commits de contenido de cada integrante entre el 12 y el 27 de noviembre de 2026, sin fusiones, en todas las ramas publicadas de cada repositorio, incluidas las de los pull requests en revisión.
+En el Sprint 3 el trabajo de código siguió el mismo flujo de los sprints anteriores: una rama por unidad de trabajo, pull request hacia `develop` y, al cierre, un pull request de `develop` a `main` en cada repositorio antes de publicar la versión. La Landing Page integra directamente en `main`. La tabla cuenta los commits de contenido de cada integrante entre el 18 y el 28 de noviembre de 2026, sin fusiones, en la rama `main` de cada repositorio y en la rama del informe.
 
 **Tabla 5**
 
@@ -6681,29 +6904,79 @@ En el Sprint 3 el trabajo de código siguió el mismo flujo de los sprints anter
 | Integrante | Report | cloud-api | edge-api | Web | Móvil | embedded | Landing | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Espino Flores, Alejandro | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Huarcaya Matias, Gilbert Alonso | 8 | 9 | 4 | 10 | 7 | 3 | 4 | 45 |
+| Huarcaya Matias, Gilbert Alonso | 20 | 10 | 5 | 14 | 9 | 3 | 6 | 67 |
 | Lang Nassi, Werner Khalil | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Llamccaya Arone, Juan Paul | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Luyo Correa, Sandra Paula | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| Solis Santa Cruz, Giancarlo Rafael | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| **Total** | **12** | **9** | **4** | **10** | **7** | **3** | **4** | **49** |
+| Luyo Correa, Sandra Paula | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Solis Santa Cruz, Giancarlo Rafael | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **20** | **10** | **5** | **14** | **9** | **3** | **6** | **67** |
 
-<p align="center"><em>Figura 174.</em> Commits por integrante y repositorio durante el Sprint 3, obtenidos del historial de cada repositorio.</p>
+<p align="center"><em>Figura 192.</em> Commits por integrante y repositorio durante el Sprint 3, obtenidos del historial de cada repositorio.</p>
 
 <p align="center"><img src="assets/collaboration/tb2-commits-por-integrante.png" alt="Gráfico de barras con los commits de cada integrante por repositorio en el Sprint 3" width="800"></p>
 
-Los 37 commits de los repositorios de código del sprint son de Huarcaya Matias, y los pull requests del sprint no registran revisiones de otros integrantes. En el repositorio del informe, Luyo Correa y Solis Santa Cruz cerraron el 12 de noviembre las secciones About-the-Team y de evaluación heurística, y Huarcaya Matias integró el informe final. La concentración del código en un integrante es el punto que el equipo debe corregir: repartir las historias según la matriz de la sección 6.2.3.2 y revisar cada pull request desde otra cuenta haría visible la participación de todos en cada producto.
+Los 47 commits de los repositorios de código del sprint y los 20 del repositorio del informe son de Huarcaya Matias, y los pull requests del sprint no registran revisiones de otros integrantes. La matriz de la sección 6.2.3.2 asigna líderes y colaboradores en los seis aspectos, pero el historial de código del sprint tiene un solo autor en todos los repositorios. Las tareas de campo del Sprint Backlog 3, como la prueba del dispositivo físico, la instalación de la Edge API en el local y las pruebas de aceptación, figuran asignadas a otros integrantes en la sección 6.2.3.3.
 
 Los pull requests del sprint fueron los siguientes:
 
-| Repositorio | Pull request integrado | Pull request en revisión |
-|---|---|---|
-| cloud-api | #29, #30, #31 | #32, #33 |
-| edge-api | #10, #11, #12 | #13 |
-| zenroom-web-app | #10, #11, #12, #13 | #14, #15 |
-| zenroom-mobile-app | #7, #8 | #9, #10 |
-| zenroom-embedded-app | #9, #10 | — |
-| zenroom-landing | #1 | #2, #3 |
+| Repositorio | Pull requests de funcionalidad | Pull requests de release a `main` | Versión publicada |
+|---|---|---|---|
+| cloud-api | #29, #30, #32, #35, #37 | #31, #34, #36 | v1.5.0, v1.6.0, v1.7.0 |
+| edge-api | #10, #11, #13, #15 | #12, #14, #16 | v1.3.0, v1.4.0, v1.5.0 |
+| zenroom-web-app | #10, #11, #12, #14, #15, #16, #17, #19 | #13, #18, #20 | v1.0.0, v1.1.0, v1.2.0 |
+| zenroom-mobile-app | #7, #9, #10, #11, #13 | #8, #12, #14 | v1.0.0, v1.1.0, v1.2.0, v1.3.0 |
+| zenroom-embedded-app | #9 | #10 | v1.0.0 |
+| zenroom-landing | #1, #2, #3, #4, #5 | — | — |
+
+Las capturas siguientes son los analíticos de colaboración de GitHub para el periodo del sprint y la lista de pull requests integrados en cada repositorio de código.
+
+<p align="center"><em>Figura 193.</em> Analíticos de colaboración del repositorio cloud-api en GitHub entre el 18 y el 28 de noviembre de 2026.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-cloud-api-contributors.png" alt="Analíticos de colaboración del repositorio cloud-api en GitHub durante el Sprint 3" width="700"></p>
+
+<p align="center"><em>Figura 194.</em> Pull requests integrados en el repositorio cloud-api durante el Sprint 3.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-cloud-api-pulls.png" alt="Pull requests integrados en el repositorio cloud-api durante el Sprint 3" width="800"></p>
+
+<p align="center"><em>Figura 195.</em> Analíticos de colaboración del repositorio edge-api en GitHub entre el 18 y el 28 de noviembre de 2026.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-edge-api-contributors.png" alt="Analíticos de colaboración del repositorio edge-api en GitHub durante el Sprint 3" width="700"></p>
+
+<p align="center"><em>Figura 196.</em> Pull requests integrados en el repositorio edge-api durante el Sprint 3.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-edge-api-pulls.png" alt="Pull requests integrados en el repositorio edge-api durante el Sprint 3" width="800"></p>
+
+<p align="center"><em>Figura 197.</em> Analíticos de colaboración del repositorio zenroom-web-app en GitHub entre el 18 y el 28 de noviembre de 2026.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-web-app-contributors.png" alt="Analíticos de colaboración del repositorio zenroom-web-app en GitHub durante el Sprint 3" width="700"></p>
+
+<p align="center"><em>Figura 198.</em> Pull requests integrados en el repositorio zenroom-web-app durante el Sprint 3.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-web-app-pulls.png" alt="Pull requests integrados en el repositorio zenroom-web-app durante el Sprint 3" width="800"></p>
+
+<p align="center"><em>Figura 199.</em> Analíticos de colaboración del repositorio zenroom-mobile-app en GitHub entre el 18 y el 28 de noviembre de 2026.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-mobile-app-contributors.png" alt="Analíticos de colaboración del repositorio zenroom-mobile-app en GitHub durante el Sprint 3" width="700"></p>
+
+<p align="center"><em>Figura 200.</em> Pull requests integrados en el repositorio zenroom-mobile-app durante el Sprint 3.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-mobile-app-pulls.png" alt="Pull requests integrados en el repositorio zenroom-mobile-app durante el Sprint 3" width="800"></p>
+
+<p align="center"><em>Figura 201.</em> Analíticos de colaboración del repositorio zenroom-embedded-app en GitHub entre el 18 y el 28 de noviembre de 2026.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-embedded-app-contributors.png" alt="Analíticos de colaboración del repositorio zenroom-embedded-app en GitHub durante el Sprint 3" width="700"></p>
+
+<p align="center"><em>Figura 202.</em> Pull requests integrados en el repositorio zenroom-embedded-app durante el Sprint 3.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-embedded-app-pulls.png" alt="Pull requests integrados en el repositorio zenroom-embedded-app durante el Sprint 3" width="800"></p>
+
+<p align="center"><em>Figura 203.</em> Analíticos de colaboración del repositorio zenroom-landing en GitHub entre el 18 y el 28 de noviembre de 2026.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-landing-contributors.png" alt="Analíticos de colaboración del repositorio zenroom-landing en GitHub durante el Sprint 3" width="700"></p>
+
+<p align="center"><em>Figura 204.</em> Pull requests integrados en el repositorio zenroom-landing durante el Sprint 3.</p>
+
+<p align="center"><img src="assets/collaboration/tb2-zenroom-landing-pulls.png" alt="Pull requests integrados en el repositorio zenroom-landing durante el Sprint 3" width="800"></p>
 
 <a id="63--Validation-Interviews"></a>
 ## 6.3. Validation Interviews.
@@ -6732,6 +7005,8 @@ Validar la usabilidad, comprensión y utilidad de ZenRoom mediante la interacci�
 8. ¿Qué tan confiable te parece el monitoreo ambiental considerando que se utilizan sensores de sonido?
 9. ¿Qué mejorarías de la aplicación para utilizarla habitualmente?
 
+**User flows de la sección 5.4.4 que se validan con este segmento:** el User Flow 3, *Member Invitation to Discomfort Report* (5.4.4.3), que recorre el envío de un reporte de incomodidad desde la Mobile Application, junto con la consulta de las salas y del semáforo y la descarga de la aplicación desde la Landing Page.
+
 **Segmento Objetivo #2: Administradores y Gestores de Coworking**
 
 **Preguntas de presentación**
@@ -6748,6 +7023,8 @@ Validar la usabilidad, comprensión y utilidad de ZenRoom mediante la interacci�
 7. Si recibieras una alerta de ruido o temperatura, ¿qué acción tomarías con la información presentada?
 8. ¿Los indicadores y las opciones de configuración te resultan claros para gestionar las condiciones de las salas?
 9. ¿Qué mejorarías de la plataforma para implementarla en tu coworking?
+
+**User flows de la sección 5.4.4 que se validan con este segmento:** el User Flow 1, *Admin Onboarding* (5.4.4.1), con el registro de la sede y sus salas; el User Flow 2, *Admin Handles a Comfort Alert* (5.4.4.2), con la atención de una alerta; y el User Flow 4, *Admin Manages Members* (5.4.4.4), con la gestión de las cuentas de miembros, todos en la Web Application, además de la Landing Page para los planes y la solicitud de una demostración.
 
 <a id="632-registro-de-entrevistas"></a>
 ### 6.3.2. Registro de entrevistas.
@@ -6797,6 +7074,7 @@ Validar la usabilidad, comprensión y utilidad de ZenRoom mediante la interacci�
 | Edad | 25 años |
 | Cargo | Desarrollador de software |
 | Distrito | Miraflores / San Isidro |
+| Fecha | 11/11/2026 |
 | Duración | 06:24 |
 | Captura de la sesión | <img src="./assets/entrevistas-validacion/entrevista3-seg1.png" alt="Captura de la entrevista de validación con Franklin Segovia" width="250" /> |
 | Enlace de la grabación | [Ver video en YouTube](https://youtu.be/PM8U96r0DIk?si=sAW8AcfWuoa7MJdM) |
@@ -6836,7 +7114,7 @@ Ante una alerta, revisaría el indicador afectado y la hora de la última lectur
 | Edad | 41 años                                                                                                    |
 | Cargo | Administrador de sede de coworking                                                                            |
 | Distrito | Miraflores / San Isidro                                                                                    |
-| Fecha | 13/09/2026                                                                                                 |
+| Fecha | 10/11/2026 |
 | Duración | 09:05 |
 | Captura de la sesión | <img src="./assets/entrevistas-needfinding/entrevista5-seg2.png" alt="Captura de la sesión" width="250" /> |
 | Enlace de la grabación | [Ver video en YouTube](https://youtu.be/PM8U96r0DIk?si=sAW8AcfWuoa7MJdM) |
@@ -6853,6 +7131,7 @@ Ante una alerta, revisaría el indicador afectado y la hora de la última lectur
 | Edad | 29 años |
 | Cargo | Coordinadora administrativa |
 | Distrito | Pueblo Libre |
+| Fecha | 10/11/2026 |
 | Duración | 12:10 |
 | Captura de la sesión | <img src="./assets/entrevistas-validacion/entrevista6-fiorella-seg2.png" alt="Captura de la entrevista de validación con Fiorella Grisel Cordova Pinchi" width="250" /> |
 | Enlace de la grabación | [Ver video en YouTube](https://youtu.be/PM8U96r0DIk?si=sAW8AcfWuoa7MJdM) |
@@ -6888,7 +7167,7 @@ La evaluación se realizó a partir de las entrevistas de validación con Mathia
 El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas:
 
 1. Comprender la propuesta de valor de ZenRoom mediante la landing page.
-2. Consultar los planes disponibles y encontrar la opción para solicitar una demostración.
+2. Conocer el modelo de contratación y encontrar la opción para solicitar una demostración.
 3. Registrar una sede de coworking y configurar sus respectivas salas.
 4. Consultar los indicadores de ruido y temperatura mediante el panel de monitoreo.
 5. Interpretar los estados ambientales de las salas a través de colores y métricas.
@@ -6950,6 +7229,11 @@ Se recomienda reemplazar los términos técnicos por expresiones sencillas y rel
 
 Asimismo, se sugiere incorporar pequeños íconos de ayuda junto a las métricas, que permitan consultar una explicación breve cuando sea necesario. De esta manera, los administradores podrán interpretar la información con mayor facilidad y tomar decisiones sin requerir conocimientos técnicos.
 
+<p align="center"><em>Figura 205.</em> Detalle de sala con términos sencillos, como el ruido habitual por hora.</p>
+
+<p align="center"><img src="assets/heuristics/propuesta-terminos-sencillos.png" alt="Detalle de una sala con el ruido habitual por hora" width="260"></p>
+
+
 
 
 ---
@@ -6978,6 +7262,11 @@ Se recomienda mejorar la sección de planes de la landing page incorporando info
 Sería conveniente especificar si la tarifa corresponde a una sede completa, a una cantidad determinada de salas o a los sensores utilizados. También se sugiere mostrar precios referenciales, cuando estén definidos, e incluir ejemplos sencillos que permitan estimar el costo de implementación según las necesidades de cada coworking.
 
 De esta manera, los administradores podrán comprender mejor la propuesta comercial y tomar decisiones con mayor confianza.
+
+<p align="center"><em>Figura 206.</em> Sección de planes y contratación de la Landing Page.</p>
+
+<p align="center"><img src="assets/execution/landing-contratacion.png" alt="Sección de planes y contratación de la Landing Page" width="700"></p>
+
 
 
 ---
@@ -7011,11 +7300,26 @@ Finalmente, se sugiere incluir una explicación del parámetro "minutos sostenid
 
 Estas mejoras facilitarían la configuración inicial de la plataforma y reducirían la posibilidad de establecer parámetros incorrectos.
 
+<p align="center"><em>Figura 207.</em> Pantalla de configuración Comfort Thresholds de la Web Application, donde se configuran los límites de aviso y crítico.</p>
+
+<p align="center"><img src="assets/execution/web-umbrales-real.png" alt="Pantalla de configuración Comfort Thresholds de la Web Application con los umbrales de ruido y disconfort de una sala de reuniones" width="700"></p>
+
+
+---
+
+**CAMBIOS REALIZADOS A PARTIR DE LOS HALLAZGOS**
+
+| Problema | Cambio en el producto | Repositorio y commit |
+|:---|:---|:---|
+| #1 Términos técnicos poco comprensibles | Cada hallazgo y cada veredicto del análisis de una sala se muestra con su texto en inglés y en español. | zenroom-web-app, `943a617` |
+| #2 Precios y modelo de contratación poco claros | La Landing Page presenta el modelo de contratación por acuerdo comercial por local y lo que incluye el servicio. | zenroom-landing, `3106944` |
+| #3 Límites de ruido y condiciones de alerta difíciles de configurar | La pantalla Comfort thresholds explica en su cabecera que una alerta se abre cuando un valor se mantiene sobre su nivel durante el tiempo sostenido. | zenroom-web-app, pantalla Comfort thresholds de la versión `v1.2.0` |
+
 ---
 
 **CONCLUSIONES DE LA EVALUACIÓN**
 
-A partir de los cinco resúmenes de entrevistas de validación disponibles, se identificó que ZenRoom presenta una percepción general favorable en términos de facilidad de navegación, organización visual y utilidad de sus funcionalidades.
+A partir de los seis resúmenes de entrevistas de validación disponibles, se identificó que ZenRoom presenta una percepción general favorable en términos de facilidad de navegación, organización visual y utilidad de sus funcionalidades.
 
 Los participantes destacaron especialmente el uso de colores para identificar las condiciones ambientales, la posibilidad de monitorear las salas sin necesidad de desplazarse físicamente y la gestión de alertas para atender inconvenientes de manera oportuna.
 
@@ -7034,7 +7338,7 @@ El video About-the-Product de ZenRoom está dirigido a los visitantes de la Land
 
 El video se organiza en seis intervenciones de los miembros del equipo: el problema ambiental, la solución de monitoreo, los beneficios de consultar y comparar salas desde la aplicación móvil, la revisión de mediciones, historial y límites de confort desde el panel web, el modelo comercial y la invitación a solicitar una demostración. La propuesta comercial combina dispositivos por sala con una suscripción mensual según los espacios monitoreados y destaca la privacidad mediante la medición del nivel de ruido sin grabar conversaciones. También contempla testimonios de un miembro y un administrador participantes en las entrevistas de validación, ambos brindan una opinión positiva sobre la utilidad de la solución.
 
-**Figura 175**
+**Figura 208**
 
 *Participación del equipo SenseWork en el video About-the-Product de ZenRoom*
 
@@ -7051,46 +7355,36 @@ El video se organiza en seis intervenciones de los miembros del equipo: el probl
 <a id="conclusiones"></a>
 # Conclusiones
 
-Al cierre de AV2, SenseWork consolidó el segundo incremento de ZenRoom mediante la integración del prototipo IoT, la Edge API, los servicios en la nube y las aplicaciones web y móvil. La entrega articuló la implementación, las pruebas, el despliegue y la validación con usuarios, dando continuidad a los artefactos de diseño y arquitectura desarrollados en las entregas anteriores.
+Al cierre de TB2, SenseWork tiene publicados los seis productos de ZenRoom: el dispositivo, la Edge API, la Cloud API en Azure, la Web Application, la Mobile Application y la Landing Page. Las 26 historias del Sprint 3 y las 46 tareas del sprint terminaron en Done, el Product Backlog tiene sus 65 historias en Done y las suites automatizadas suman 232 pruebas en la Cloud API, 67 en la Edge API y 64 en la Mobile Application, aprobadas en la integración continua.
 
-En relación con los Problem Statements, ZenRoom proporcionó al administrador una visión centralizada de las condiciones ambientales y al miembro una forma de comparar las salas antes de elegir dónde trabajar. El procesamiento de las mediciones y su presentación mediante indicadores visuales conectaron la información técnica con las tareas de ambos segmentos. La medición del nivel de ruido sin grabar conversaciones atendió la preocupación por la privacidad identificada durante el needfinding.
+Frente al primer Problem Statement, el administrador deja de enterarse por la queja. La Edge API detecta que una condición supera el umbral de una sala de forma sostenida, la Cloud API la registra con su sala, su valor y su estado, y el administrador la ve en la web y en el celular, la atiende con una acción correctiva y la consulta después en el historial. Cuando la sala vuelve a la normalidad, la alerta se cierra sola.
 
-El contraste entre los assumptions y los resultados de validación respaldó la importancia de la claridad visual, la facilidad de navegación y la privacidad en la aceptación de la propuesta. Daniela Gómez valoró la consulta de las condiciones de las salas y el recorrido para reportar incomodidades; Ayrton Briceño destacó el monitoreo y el historial de acciones para apoyar la gestión. Estas respuestas aportaron evidencia favorable sobre los mecanismos de valor planteados en las hipótesis de Lean UX: facilitar la elección de espacios y apoyar decisiones de gestión mediante datos.
+Frente al segundo, el miembro descarga la aplicación desde la Landing Page, consulta el semáforo de cada sala y reporta ruido, calor o frío. El administrador ve ese reporte junto con la lectura que tenía la sala al enviarlo y con una marca cuando la lectura no lo respalda. El tercero se mantiene resuelto desde el diseño, porque el dispositivo solo envía niveles e histogramas calculados en la placa y la política de privacidad lo declara. El cuarto se sostiene con un montaje de componentes de venta local, con un costo estimado de S/ 150 por módulo, y con una Edge API que evalúa los umbrales sin internet y encola lo que no puede subir.
 
-Las entrevistas también definieron oportunidades de evolución del producto. La sugerencia de guardar salas favoritas mostró el interés por agilizar las consultas recurrentes, mientras que las observaciones sobre los umbrales y los términos técnicos permitieron identificar mejoras en la comprensión del panel. La preferencia de Ayrton por una tarifa por local aportó un criterio concreto para el desarrollo comercial de ZenRoom.
+Los assumptions sobre la claridad visual, la facilidad de navegación y la privacidad se contrastaron con las seis entrevistas de validación. Los participantes entendieron el semáforo, valoraron el historial de acciones y la posibilidad de reportar una molestia, y la privacidad del audio fue un argumento a favor de la adopción. Las hipótesis de Lean UX plantean resultados de negocio, como el aumento de las renovaciones, el uso diario de la aplicación y la reducción del costo de ancho de banda, que solo se pueden medir con un piloto en operación. Lo que sí respaldan las entrevistas es el mecanismo que cada hipótesis propone: el centro de alertas para el administrador, los indicadores visuales para el miembro y el procesamiento en el borde.
 
-Las evidencias de desarrollo, pruebas, ejecución y despliegue del Sprint 2 sustentaron el incremento presentado en AV2. El despliegue de los servicios REST en Azure, la documentación OpenAPI y la automatización de pruebas facilitaron la integración y la revisión técnica de la solución. La actualización de la Landing Page y de las aplicaciones permitió presentar la propuesta y sus funcionalidades a los segmentos definidos.
+La evaluación de la sección 6.3.3 señaló tres problemas: los términos técnicos, la poca claridad de los planes y la dificultad para configurar los límites de ruido. El Sprint 3 incorporó los textos de los hallazgos en inglés y en español, la sección de contratación de la Landing Page y la explicación del tiempo sostenido en la pantalla de umbrales. Las sugerencias sobre ejemplos de decibeles y límites predeterminados por tipo de sala no se implementaron. La preferencia de un administrador por una tarifa por local se recogió en el modelo de contratación de la Landing Page.
 
-La distribución de responsabilidades mediante la matriz de líderes y colaboradores y el Sprint Backlog 2 organizó el trabajo del equipo y relacionó los aportes con los resultados de la entrega. Las entrevistas y las evaluaciones de usabilidad vincularon el desarrollo con la experiencia de los usuarios, mientras que los videos About-the-Product y About-the-Team comunicaron el valor de ZenRoom y el proceso de colaboración de SenseWork.
+La matriz de líderes y colaboradores y los Sprint Backlogs organizaron el trabajo de los tres sprints. Cada producto se versionó con SemVer, se integró por GitFlow y se desplegó con las versiones `v1.7.0` de la Cloud API, `v1.5.0` de la Edge API, `v1.2.0` de la Web Application y `v1.3.0` de la Mobile Application. Los videos About-the-Product y About-the-Team comunican el valor de ZenRoom y el proceso de colaboración de SenseWork.
 
-Al cierre de TB2, ZenRoom completó el ciclo que motivó el proyecto: una condición que supera el umbral de una sala de forma sostenida se convierte en una alerta que el administrador ve en la web y en el celular, atiende con una acción correctiva y consulta después en el historial, y la alerta se cierra cuando la sala vuelve a la normalidad. El miembro puede informar ruido, calor o frío, y el administrador ve ese reporte junto con la lectura de la sala en ese momento.
-
-Frente al primer Problem Statement, el administrador deja de enterarse por la queja: la Edge API detecta la superación y la Cloud API la muestra con su sala, su valor y su estado. Frente al segundo, el miembro descarga la aplicación desde la Landing Page, consulta el semáforo de cada sala y reporta lo que percibe. El tercero se mantiene resuelto desde el diseño, porque el dispositivo solo envía niveles e histogramas calculados en la placa. El cuarto se sostiene con un montaje de componentes de venta local; su aceptación sobre la placa sigue en curso con la lista de comprobación del repositorio del firmware.
-
-Las hipótesis de Lean UX plantean resultados de negocio, como el aumento de las renovaciones o el uso diario de la aplicación, que solo se pueden medir con un piloto en operación. Lo que sí respaldan las entrevistas de validación es el mecanismo: los participantes entendieron el semáforo, valoraron el historial de acciones y la posibilidad de reportar una molestia, y la privacidad del audio fue un argumento a favor de la adopción. Las funciones del Sprint 3 responden a esas observaciones.
-
-La entrega se cerró con versiones publicadas de los seis productos, 157 pruebas automatizadas en la Cloud API, 41 en la Edge API y 41 en la Mobile Application, y el despliegue continuo en Azure. Quedaron en curso historias que el Product Backlog conserva para el siguiente release, como la marca de discrepancia de los reportes, el cierre sostenido de las alertas en la Edge API, la invitación de miembros y el registro de dispositivos por el administrador.
+El Product Backlog no conserva historias abiertas. Quedan fuera de lo construido las notificaciones de las alertas por correo y en el celular, las salas favoritas, la recuperación de contraseña y la rotación de las credenciales de máquina, que se plantean como evolución del producto.
 
 <hr>
 
 <a id="recomendaciones"></a>
 # Recomendaciones
 
-Para las siguientes iteraciones del roadmap, priorizar las mejoras de experiencia identificadas en la validación, especialmente las salas favoritas y las notificaciones en el celular. Organizar estas funcionalidades según su valor para miembros y administradores, manteniendo la sencillez de los recorridos de consulta y gestión.
+Para las siguientes iteraciones del roadmap, priorizar las mejoras que la validación pidió y el Sprint 3 no cubrió: las salas favoritas, las notificaciones de las alertas en el celular y por correo, y la recuperación de contraseña. Organizarlas según su valor para miembros y administradores y mantener la sencillez de los recorridos de consulta y de atención de alertas.
 
-Perfeccionar la configuración de umbrales mediante ejemplos, referencias comprensibles de los niveles de ruido y explicaciones sobre la duración de una condición ambiental. Mantener un lenguaje uniforme en español y evaluar las nuevas interfaces con usuarios de ambos segmentos para orientar su evolución.
+Mejorar la configuración de umbrales con ejemplos, referencias comprensibles de los niveles de ruido, valores predeterminados por tipo de sala y una explicación de la duración de una condición ambiental. Conservar el inglés como idioma por defecto de las aplicaciones y de la Landing Page, con el español latinoamericano como alternativa, y evaluar las nuevas interfaces con usuarios de ambos segmentos.
 
-Extender la evaluación de ZenRoom a pilotos de mayor duración y a coworkings con distintas características. Incorporar indicadores de frecuencia de uso, satisfacción, renovación de membresías y consumo de recursos para contrastar, en condiciones de operación sostenida, los resultados de negocio previstos en las hipótesis de Lean UX.
+Extender la evaluación de ZenRoom a pilotos de mayor duración en un local real y a coworkings con distintas características. Incorporar indicadores de frecuencia de uso, satisfacción, renovación de membresías y consumo de recursos para contrastar, en condiciones de operación sostenida, los resultados de negocio previstos en las hipótesis de Lean UX.
 
 Evaluar alternativas comerciales por local y por cantidad de salas monitoreadas, considerando las observaciones de los administradores sobre el precio y su capacidad de aprobación. Utilizar los resultados de nuevos pilotos para definir planes que relacionen el costo del servicio con el valor que cada tipo de coworking obtiene.
 
-Fortalecer la escalabilidad y la facilidad de mantenimiento del ecosistema IoT conforme aumenten las sedes y los dispositivos. Ampliar las pruebas en diferentes condiciones de ocupación, revisar periódicamente la consistencia de las mediciones y mejorar la instalación y supervisión del hardware para acompañar la expansión del producto.
+Fortalecer la escalabilidad y la facilidad de mantenimiento del ecosistema IoT conforme aumenten las sedes y los dispositivos. Ampliar las pruebas en diferentes condiciones de ocupación, revisar periódicamente la consistencia de las mediciones, sustituir el broker público de la simulación por uno privado con TLS y rotar las credenciales de máquina.
 
-Mantener la automatización de pruebas y despliegues como parte de la evolución de ZenRoom. En cada nueva versión, ampliar la cobertura de los escenarios incorporados, conservar la trazabilidad entre funcionalidades y evidencias y actualizar de manera coordinada la documentación, la Landing Page y los materiales de comunicación del producto.
-
-Para el siguiente release, cerrar primero las historias que quedaron en In Progress y que ya tienen su pull request: el nombre de quien atiende una alerta, la marca de discrepancia de los reportes, el cierre sostenido en la Edge API, el selector de rango de la serie por minuto, la solicitud de demostración desde la Landing Page y el inglés como idioma por defecto de las aplicaciones. Cada pull request debe pasar por la revisión de otro integrante antes de integrarse.
-
-Completar la aceptación del dispositivo sobre la placa e instalar la Edge API en el equipo de un local real, para medir durante varias semanas con sensores del diseño y contrastar las hipótesis de negocio con datos de operación. Después, incorporar las notificaciones por correo de las alertas (TS27), la recuperación de contraseña (US41 y TS28) y la rotación de credenciales de máquina (TS29).
+Mantener la automatización de pruebas y despliegues. En cada nueva versión, ampliar la cobertura de los escenarios Gherkin, conservar la trazabilidad entre historias y evidencias y actualizar de manera coordinada la documentación, la Landing Page y los materiales de comunicación del producto.
 
 <hr>
 
@@ -7099,7 +7393,7 @@ Completar la aceptación del dispositivo sobre la placa e instalar la Edge API e
 
 El video About-the-Team presenta el proceso de trabajo de SenseWork durante el desarrollo de ZenRoom y los aprendizajes alcanzados como equipo. Se organiza en una retroalimentación grupal, narrada por Sandra Paula Luyo Correa, seguida de los testimonios individuales de los seis integrantes en orden alfabético de apellido. Las intervenciones describen las actividades realizadas, el liderazgo compartido, la colaboración y el desarrollo de competencias vinculadas con el Student Outcome 5.
 
-**Figura 176**
+**Figura 209**
 
 *Reunión grupal de SenseWork incluida en el video About-the-Team*
 
@@ -7178,6 +7472,10 @@ Berglund, B., Lindvall, T., & Schwela, D. H. (Eds.). (1999). *Guidelines for com
 
 Binswanger Perú. (2026). *Reporte de mercado de oficinas y espacios flexibles en Lima Metropolitana*. Binswanger.
 
+Conventional Commits. (s. f.). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/en/v1.0.0/
+
+Driessen, V. (2010). *A successful Git branching model*. https://nvie.com/posts/a-successful-git-branching-model/
+
 Eclipse Foundation. (2026). *Eclipse Mosquitto: An open source MQTT broker*. https://mosquitto.org/
 
 Espressif Systems. (2026). *ESP32 series datasheet*. https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf
@@ -7209,6 +7507,8 @@ OpenWeather. (2026). *Current weather data API*. https://openweathermap.org/curr
 Pallets Projects. (2026). *Flask documentation*. https://flask.palletsprojects.com/
 
 Presidencia del Consejo de Ministros. (2003). *Decreto Supremo N.º 085-2003-PCM. Reglamento de Estándares Nacionales de Calidad Ambiental para Ruido*. Diario Oficial El Peruano.
+
+Preston-Werner, T. (2013). *Semantic Versioning 2.0.0*. https://semver.org/spec/v2.0.0.html
 
 Spring. (2026). *Spring Boot reference documentation*. https://docs.spring.io/spring-boot/
 
@@ -7265,4 +7565,4 @@ La relación de videos se amplía con cada entrega del proyecto.
 | Documentación de la Cloud API | [https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io/swagger-ui.html](https://cafecito-app.icywater-8ce04e92.northcentralus.azurecontainerapps.io/swagger-ui.html) |
 | Simulación del dispositivo | [https://wokwi.com/projects/481710853765583873](https://wokwi.com/projects/481710853765583873) |
 | Product Backlog | [https://trello.com/b/nn477GGQ](https://trello.com/b/nn477GGQ) |
-| Sprint Backlog 2 | [https://trello.com/b/WcwRBQlk](https://trello.com/b/WcwRBQlk) |
+| Sprint Backlog 2 | [https://trello.com/b/Eyjh2ztP](https://trello.com/b/Eyjh2ztP) |
